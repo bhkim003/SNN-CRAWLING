@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-11-29T00:29:18.742694+00:00",
+  "generated_at_utc": "2026-11-30T00:29:28.408092+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30652,
+  "total_papers": 30654,
   "categories": {
     "LLM": [
       {
@@ -19908,7 +19908,7 @@
       {
         "first_author": "Jiaxuan Chen",
         "title": "Spectral dynamics reservoir computing: High-performance neuromorphic computation from coarse spectra",
-        "abstract": "Physical reservoir computing (PRC) uses material dynamics to perform non–von Neumann neuromorphic computation, yet how to exploit information in the materials remains critical for advancing real-time practical applications. Although many physical materials intrinsically exhibit nonlinear oscillatory dynamics whose frequency-domain features have been shown to support powerful neuromorphic computation, accessing this information at high processing speeds yields only coarse spectra due to the time-frequency trade-off. Here, we present spectral dynamics reservoir computing (SDRC), a framework based on selective filtering and envelope detection, which leverages coarse spectra of material responses to achieve high-speed, high-performance computation with hardware-efficient implementation. We experimentally demonstrate SDRC applied to spin waves using passive analog filters and diodes. Our system achieves strong benchmark performance and 98.0% accuracy in real-world speech recognition without cochleagram preprocessing, substantially reducing the required number of readout channels while outperforming conventional time-multiplexing approaches. Our work establishes a hardware-efficient framework for harnessing high-speed spectral dynamics in computation, paving the way for real-time neuromorphic processors.",
+        "abstract": "Physical reservoir computing (PRC) uses material dynamics to perform non-von Neumann neuromorphic computation, yet how to exploit information in the materials remains critical for advancing real-time practical applications. Although many physical materials intrinsically exhibit nonlinear oscillatory dynamics whose frequency-domain features have been shown to support powerful neuromorphic computation, accessing this information at high processing speeds yields only coarse spectra due to the time-frequency trade-off. Here, we present spectral dynamics reservoir computing (SDRC), a framework based on selective filtering and envelope detection, which leverages coarse spectra of material responses to achieve high-speed, high-performance computation with hardware-efficient implementation. We experimentally demonstrate SDRC applied to spin waves using passive analog filters and diodes. Our system achieves strong benchmark performance and 98.0% accuracy in real-world speech recognition without cochleagram preprocessing, substantially reducing the required number of readout channels while outperforming conventional time-multiplexing approaches. Our work establishes a hardware-efficient framework for harnessing high-speed spectral dynamics in computation, paving the way for real-time neuromorphic processors.",
         "venue": "Science Advances",
         "link": "https://doi.org/10.1126/sciadv.aei3204",
         "published": "2026-11-27",
@@ -114510,6 +114510,235 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Triaxial Shapes Angular": [
+      {
+        "first_author": "Hadi Mehrabpour",
+        "title": "Triaxial shapes and the angular structure of nuclear three-body correlations",
+        "abstract": "Relativistic nuclear collisions have emerged as a new tool for probing many-body correlations of nucleons in the ground states of atomic nuclei. Here, we investigate the connection between three-nucleon correlations inside nuclei and three-particle correlations measured in collider final states. We work within a classical rigid-rotor picture of the colliding ions, whereby correlations in the lab frame arise solely from the averaging over orientations of an intrinsic-frame nucleon density with a triaxial quadrupole deformation, characterized by Bohr parameters β 2 and γ . With a Gaussian Ansatz for the density, we derive the leading-order form of the resulting two- and three-body nucleon distributions and perform a detailed analysis of their harmonic structure. With this, we provide an analytical understanding of empirical results linking shape parameters to final-state observables, notably, the fact that in the deformation-dominated limit, where 1/ A background fluctuations are subdominant, the covariance of the squared elliptic flow ( v 2 2 ) with the mean transverse momentum ([ p T ]), as well as the skewness of [ p T ] fluctuations, are to leading order proportional to β 2 3 cos ( 3 γ ) . This elucidates the connection between three-nucleon densities, nuclear triaxiality, and three-particle correlations in high-energy nuclear collisions.",
+        "venue": "Physics Letters B",
+        "link": "https://doi.org/10.1016/j.physletb.2026.141213",
+        "published": "2026-11-27",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Artificial Intelligence": [
+      {
+        "first_author": "Pablo Negre",
+        "title": "Systematic Mapping Study On Violence Detection in Video by Means of Trustworthy Artificial Intelligence",
+        "abstract": "Physical aggression is a serious and widespread problem in society. Studies show that in 2015 alone, at least 50% of children living in Asia, Africa\\rev{,} and North America experienced violence. Real-time violence detection, powered by artificial intelligence, offers a direct and efficient solution that can save lives \\rev{while} reducing the need for extensive human supervision. There is a growing concern regarding the development of trustworthy artificial intelligence and this is reflected in the reports of the organizations of the European Union. Thus, this systematic mapping study delves into violence detection in videos by means of trustworthy artificial intelligence, with a specific focus on physical aggression. An extensive analysis of 86 selected articles published between June 2020 and September 2024 has been carried out and the findings have been compiled, including the 25 challenges associated with violence detection, 28 datasets on physical aggression, and 13 evaluation methods. Furthermore, the optimal results of algorithms based on convolutional neural networks are exemplified. Finally, it is evidenced that the trustworthiness of violence detection algorithms is still limited, despite the fact that robust and explainable algorithms are available.",
+        "venue": "International Journal of Interactive Multimedia and Artificial Intelligence",
+        "link": "https://doi.org/10.9781/ijimai.2026.2237",
+        "published": "2026-11-27",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Yongmin Baek",
+        "title": "Edge intelligence through in-sensor and near-sensor computing for the artificial intelligence of things",
+        "abstract": "Artificial intelligence technology transforms traditional sensors from passive data collectors into active computing nodes, performing data processing at the edge. This paradigm shift toward in- and near-sensor computing mitigates inherent inefficiencies associated with data traversal between sensing, memory, and processing units. We introduce emerging device technologies, circuit architectures, algorithmic frameworks, and applications implementing artificial intelligence of things. Our perspective presents technical capabilities, implementation challenges, and strategic roadmaps for edge intelligence.",
+        "venue": "npj Unconventional Computing",
+        "link": "https://doi.org/10.1038/s44335-025-00040-6",
+        "published": "2025-10-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Yong Xie",
+        "title": "A multiscale brain emulation-based artificial intelligence framework for dynamic environments",
+        "abstract": "Achieving general artificial intelligence (AGI) has long been a grand challenge in the field of AI, and brain-inspired computing is widely acknowledged as one of the most promising approaches to realize this goal. This paper introduces a novel brain-inspired AI framework, Orangutan. It simulates the structure and computational mechanisms of biological brains on multiple scales, encompassing multi-compartment neuron architectures, diverse synaptic connection modalities, neural microcircuits, cortical columns, and brain regions, as well as biochemical processes including facilitation, feedforward inhibition, short-term potentiation, and short-term depression, all grounded in solid neuroscience. Building upon these highly integrated brain-like mechanisms, I have developed a sensorimotor model that simulates human saccadic eye movements during object observation. The model's algorithmic efficacy was validated through testing with the observation of handwritten digit images.",
+        "venue": "Scientific Reports",
+        "link": "https://doi.org/10.1038/s41598-025-01431-2",
+        "published": "2025-05-21",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Salvatore Benfatto",
+        "title": "Explainable artificial intelligence of DNA methylation-based brain tumor diagnostics",
+        "abstract": "We have recently developed a machine learning classifier that enables fast, accurate, and affordable classification of brain tumors based on genome-wide DNA methylation profiles that is widely employed in the clinic. Neuro-oncology research would benefit greatly from understanding the underlying artificial intelligence decision process, which currently remains unclear. Here, we describe an interpretable framework to explain the classifier's decisions. We show that functional genomic regions of various sizes are predominantly employed to distinguish between different tumor classes, ranging from enhancers and CpG islands to large-scale heterochromatic domains. We detect a high degree of genomic redundancy, with many genes distinguishing individual tumor classes, explaining the robustness of the classifier and revealing potential targets for further therapeutic investigation. We anticipate that our resource will build up trust in machine learning in clinical settings, foster biomarker discovery and development of compact point-of-care assays, and enable further epigenome research of brain tumors. Our interpretable framework is accessible to the research community via an interactive web application ( https://hovestadtlab.shinyapps.io/shinyMNP/ ).",
+        "venue": "Nature Communications",
+        "link": "https://doi.org/10.1038/s41467-025-57078-0",
+        "published": "2025-02-20",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Nima Dehghani",
+        "title": "Bio-inspired AI: Integrating Biological Complexity into Artificial Intelligence",
+        "abstract": "The pursuit of creating artificial intelligence (AI) mirrors our longstanding fascination with understanding our own intelligence. From the myths of Talos to Aristotelian logic and Heron's inventions, we have sought to replicate the marvels of the mind. While recent advances in AI hold promise, singular approaches often fall short in capturing the essence of intelligence. This paper explores how fundamental principles from biological computation--particularly context-dependent, hierarchical information processing, trial-and-error heuristics, and multi-scale organization--can guide the design of truly intelligent systems. By examining the nuanced mechanisms of biological intelligence, such as top-down causality and adaptive interaction with the environment, we aim to illuminate potential limitations in artificial constructs. Our goal is to provide a framework inspired by biological systems for designing more adaptable and robust artificial intelligent systems.",
+        "venue": "arXiv (Cornell University)",
+        "link": "https://doi.org/10.48550/arxiv.2411.15243",
+        "published": "2024-11-22",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Johannes Leugering",
+        "title": "Neuromorphic engineering: Artificial brains for artificial intelligence",
+        "abstract": "Neuromorphic engineering is a research discipline that tries to bridge the gaps between neuroscience and engineering, cognition and algorithms, and natural and artificial intelligence. Neuromorphic engineering promises revolutionary breakthroughs that could rapidly advance our understanding of the brain and pave the way toward more human-like and sustainable artificial intelligence. But first, it will have to find its way out of the laboratory.",
+        "venue": "Annals of the New York Academy of Sciences",
+        "link": "https://doi.org/10.1111/nyas.15256",
+        "published": "2024-11-20",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Kathrin Cresswell",
+        "title": "Evaluating Artificial Intelligence in Clinical Settings—Let Us Not Reinvent the Wheel",
+        "abstract": "Given the requirement to minimize the risks and maximize the benefits of technology applications in health care provision, there is an urgent need to incorporate theory-informed health IT (HIT) evaluation frameworks into existing and emerging guidelines for the evaluation of artificial intelligence (AI). Such frameworks can help developers, implementers, and strategic decision makers to build on experience and the existing empirical evidence base. We provide a pragmatic conceptual overview of selected concrete examples of how existing theory-informed HIT evaluation frameworks may be used to inform the safe development and implementation of AI in health care settings. The list is not exhaustive and is intended to illustrate applications in line with various stakeholder requirements. Existing HIT evaluation frameworks can help to inform AI-based development and implementation by supporting developers and strategic decision makers in considering relevant technology, user, and organizational dimensions. This can facilitate the design of technologies, their implementation in user and organizational settings, and the sustainability and scalability of technologies.",
+        "venue": "Journal of Medical Internet Research",
+        "link": "https://doi.org/10.2196/46407",
+        "published": "2024-03-02",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Saeed Asgary",
+        "title": "Artificial Intelligence in Endodontics: A Scoping Review.",
+        "abstract": "Artificial intelligence (AI) is transforming the diagnostic methods and treatment approaches in the constantly evolving field of endodontics. The current review discusses the recent advancements in AI; with a specific focus on convolutional and artificial neural networks. Apparently, AI models have proved to be highly beneficial in the analysis of root canal anatomy, detecting periapical lesions in early stages as well as providing accurate working-length determination. Moreover, they seem to be effective in predicting the treatment success next to identifying various conditions e.g., dental caries, pulpal inflammation, vertical root fractures, and expression of second opinions for non-surgical root canal treatments. Furthermore, AI has demonstrated an exceptional ability to recognize landmarks and lesions in cone-beam computed tomography scans with consistently high precision rates. While AI has significantly promoted the accuracy and efficiency of endodontic procedures, it is of high importance to continue validating the reliability and practicality of AI for possible widespread integration into daily clinical practice. Additionally, ethical considerations related to patient privacy, data security, and potential bias should be carefully examined to ensure the ethical and responsible implementation of AI in endodontics.",
+        "venue": "PubMed",
+        "link": "https://doi.org/10.22037/iej.v19i2.44842",
+        "published": "2024-01-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Sabina Szymoniak",
+        "title": "Trustworthy Artificial Intelligence Methods for Users’ Physical and Environmental Security: A Comprehensive Review",
+        "abstract": "Artificial Intelligence is an indispensable element of the modern world, constantly evolving and contributing to the emergence of new technologies. We meet it in everyday applications, primarily using intelligent systems that aim to improve our lives. Artificial Intelligence techniques must inspire users’ trust because they significantly impact virtually every industry and person. For this reason, systems using Artificial Intelligence are subject to many requirements to verify their trustworthiness in various aspects. This review focused on users’ physical and environmental security, considering the safety and robustness dimensions of Trustworthy Artificial Intelligence. We examined these Trustworthy Artificial Intelligence solutions and dimensions because security is one of the most-critical aspects of human life and can be considered in many different contexts. We examined the trustworthiness of Artificial Intelligence techniques in systems supporting road safety and securing computer network users. Also, we analyzed the challenges and requirements of the newly designed solutions using Trustworthy Artificial Intelligence methods. Verifying Trustworthy Artificial Intelligence solutions and their practical use will increase users’ physical and environmental security.",
+        "venue": "Applied Sciences",
+        "link": "https://doi.org/10.3390/app132112068",
+        "published": "2023-11-06",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Eva Hariyanti",
+        "title": "Implementations of Artificial Intelligence in Various Domains of IT Governance: A Systematic Literature Review",
+        "abstract": "Background: Artificial intelligence (AI) has become increasingly prevalent in various industries, including IT governance. By integrating AI into the governance environment, organizations can benefit from the consolidation of frameworks and best practices. However, the adoption of AI across different stages of the governance process is unevenly distributed. Objective: The primary objective of this study is to perform a systematic literature review on applying artificial intelligence (AI) in IT governance processes, explicitly focusing on the Deming cycle. This study overlooks the specific details of the AI methods used in the various stages of IT governance processes. Methods: The search approach acquires relevant papers from Elsevier, Emerald, Google Scholar, Springer, and IEEE Xplore. The obtained results were then filtered using predefined inclusion and exclusion criteria to ensure the selection of relevant studies. Results: The search yielded 359 papers. Following our inclusion and exclusion criteria, we pinpointed 42 primary studies that discuss how AI is implemented in every domain of IT Governance related to the Deming cycle. Conclusion: We found that AI implementation is more dominant in the plan, do, and check stages of the Deming cycle, with a particular emphasis on domains such as risk management, strategy alignment, and performance measurement since most AI applications are not able to perform well in different contexts as well as the other usage driven by its unique capabilities. Keywords: Artificial Intelligence, Deming cycle, Governance, IT Governance domain, Systematic literature review",
+        "venue": "Journal of Information Systems Engineering and Business Intelligence",
+        "link": "https://doi.org/10.20473/jisebi.9.2.305-319",
+        "published": "2023-11-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Ianislav Trendafilov",
+        "title": "Neuromorphic Neurons and Networks for Artificial Intelligence Built Using Temporal Space Calculations",
+        "abstract": "We deigned a spiking neural network that computes network weights in the temporal dimension. Such a network can be used for artificial intelligence and deep learning. We demonstrate circuits implementing blocks for building such a network and then a training model. This enables creation of efficient Hessenstein-Reichardt detectors observed in motion detection networks in the nature. The proposed network allows reconfiguration across network layers algorithmically.",
+        "venue": "",
+        "link": "https://doi.org/10.1109/et59121.2023.10279371",
+        "published": "2023-09-13",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Kevin Mcdonnell",
+        "title": "Leveraging the Academic Artificial Intelligence Silecosystem to Advance the Community Oncology Enterprise",
+        "abstract": "Over the last 75 years, artificial intelligence has evolved from a theoretical concept and novel paradigm describing the role that computers might play in our society to a tool with which we daily engage. In this review, we describe AI in terms of its constituent elements, the synthesis of which we refer to as the AI Silecosystem. Herein, we provide an historical perspective of the evolution of the AI Silecosystem, conceptualized and summarized as a Kuhnian paradigm. This manuscript focuses on the role that the AI Silecosystem plays in oncology and its emerging importance in the care of the community oncology patient. We observe that this important role arises out of a unique alliance between the academic oncology enterprise and community oncology practices. We provide evidence of this alliance by illustrating the practical establishment of the AI Silecosystem at the City of Hope Comprehensive Cancer Center and its team utilization by community oncology providers.",
+        "venue": "Journal of Clinical Medicine",
+        "link": "https://doi.org/10.3390/jcm12144830",
+        "published": "2023-07-21",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Imran Shafi",
+        "title": "A Comprehensive Review of Recent Advances in Artificial Intelligence for Dentistry E-Health",
+        "abstract": "Artificial intelligence has made substantial progress in medicine. Automated dental imaging interpretation is one of the most prolific areas of research using AI. X-ray and infrared imaging systems have enabled dental clinicians to identify dental diseases since the 1950s. However, the manual process of dental disease assessment is tedious and error-prone when diagnosed by inexperienced dentists. Thus, researchers have employed different advanced computer vision techniques, and machine- and deep-learning models for dental disease diagnoses using X-ray and near-infrared imagery. Despite the notable development of AI in dentistry, certain factors affect the performance of the proposed approaches, including limited data availability, imbalanced classes, and lack of transparency and interpretability. Hence, it is of utmost importance for the research community to formulate suitable approaches, considering the existing challenges and leveraging findings from the existing studies. Based on an extensive literature review, this survey provides a brief overview of X-ray and near-infrared imaging systems. Additionally, a comprehensive insight into challenges faced by researchers in the dental domain has been brought forth in this survey. The article further offers an amalgamative assessment of both performances and methods evaluated on public benchmarks and concludes with ethical considerations and future research avenues.",
+        "venue": "Diagnostics",
+        "link": "https://doi.org/10.3390/diagnostics13132196",
+        "published": "2023-06-28",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Hongming Mou",
+        "title": "A magnetic-field-driven neuristor for spiking neural networks",
+        "abstract": "Artificial intelligence has been widely deployed in many fields with remarkable success. Among various artificial neural network structures in artificial intelligence, the spiking neural network, as the next-generation artificial neural network, closely mimics the natural neural networks. It contains the all-or-nothing and diverse periodic spiking, which is an analogy to the behavior of natural neurons. Artificial devices that perform the function of neurons are called neuristors. Most existing neuristors are driven by electrical signals, which suffer the problem of impedance mismatch between input and output neuristors. By exploiting the S-shape negative differential resistances element that is sensitive to the external magnetic field, we constructed a magnetic-field-driven neuristor. Magnetic fields can stimulate all-or nothing spiking, and its shape and frequency can be modulated through capacitances in the circuit. As magnetic fields serve as the information carrier, the cascading of our neuristors can get rid of the electrical impedance mismatch, promising a scalable hardware platform for spiking neural networks.",
+        "venue": "Applied Physics Letters",
+        "link": "https://doi.org/10.1063/5.0158341",
+        "published": "2023-06-19",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Dorian Skrobek",
+        "title": "Artificial Intelligence for Energy Processes and Systems: Applications and Perspectives",
+        "abstract": "In recent years, artificial intelligence has become increasingly popular and is more often used by scientists and entrepreneurs. The rapid development of electronics and computer science is conducive to developing this field of science. Man needs intelligent machines to create and discover new relationships in the world, so AI is beginning to reach various areas of science, such as medicine, economics, management, and the power industry. Artificial intelligence is one of the most exciting directions in the development of computer science, which absorbs a considerable amount of human enthusiasm and the latest achievements in computer technology. This article was dedicated to the practical use of artificial neural networks. The article discusses the development of neural networks in the years 1940–2022, presenting the most important publications from these years and discussing the latest achievements in the use of artificial intelligence. One of the chapters focuses on the use of artificial intelligence in energy processes and systems. The article also discusses the possible directions for the future development of neural networks.",
+        "venue": "Energies",
+        "link": "https://doi.org/10.3390/en16083441",
+        "published": "2023-04-14",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Yucan Chen",
+        "title": "How far is brain-inspired artificial intelligence away from brain?",
+        "abstract": "Fueled by the development of neuroscience and artificial intelligence (AI), recent advances in the brain-inspired AI have manifested a tipping-point in the collaboration of the two fields. AI began with the inspiration of neuroscience, but has evolved to achieve a remarkable performance with little dependence upon neuroscience. However, in a recent collaboration, research into neurobiological explainability of AI models found that these highly accurate models may resemble the neurobiological representation of the same computational processes in the brain, although these models have been developed in the absence of such neuroscientific references. In this perspective, we review the cooperation and separation between neuroscience and AI, and emphasize on the current advance, that is, a new cooperation, the neurobiological explainability of AI. Under the intertwined development of the two fields, we propose a practical framework to evaluate the brain-likeness of AI models, paving the way for their further improvements.",
+        "venue": "Frontiers in Neuroscience",
+        "link": "https://doi.org/10.3389/fnins.2022.1096737",
+        "published": "2022-12-09",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Jian Zhao",
+        "title": "Cognitive psychology-based artificial intelligence review",
+        "abstract": "Most of the current development of artificial intelligence is based on brain cognition, however, this replication of biology cannot simulate the subjective emotional and mental state changes of human beings. Due to the imperfections of existing artificial intelligence, this manuscript summarizes and clarifies that artificial intelligence system combined with cognitive psychology is the research direction of artificial intelligence. It aims to promote the development of artificial intelligence and give computers human advanced cognitive abilities, so that computers can recognize emotions, understand human feelings, and eventually achieve dialog and empathy with humans and other artificial intelligence. This paper emphasizes the development potential and importance of artificial intelligence to understand, possess and discriminate human mental states, and argues its application value with three typical application examples of human-computer interaction: face attraction, affective computing, and music emotion, which is conducive to the further and higher level of artificial intelligence research.",
+        "venue": "Frontiers in Neuroscience",
+        "link": "https://doi.org/10.3389/fnins.2022.1024316",
+        "published": "2022-10-06",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Lingmei Cao",
+        "title": "Analysis of the Factors Influencing the Adaptability of College English Learning Based on Artificial Intelligence Teaching Assistance",
+        "abstract": "Good learning adaptability is the key to ensure students’ learning quality. Learning maladjustment not only affects students’ learning effect but also affects the effectiveness of AI-enabled English learning. Although some studies have found that there is a certain degree of poor learning adaptability in the practice of artificial intelligence (AI) supporting English teaching, most studies only describe the phenomenon and do not further explore the causes of poor learning adaptability. Therefore, the research intends to understand the current situation of college students’ English learning adaptability under the support of AI through the investigation and analysis of college students’ English learning adaptability under the support of AI and clarifies the impact of various influencing factors on learning adaptability as well as the relationship between learning adaptability and various factors, and put forward strategies to improve students’ learning adaptability. This research is a new exploration of learning adaptability in the field of AI English learning. At the same time, it is also an extension of the research environment of learning adaptability in information-based learning and a supplement to the research results. This paper combs the composition structure of college students’ English learning adaptability under the support of AI and constructs the influencing factor model of college students’ English learning adaptability under the support of AI. The research has certain theoretical significance and practical value.",
+        "venue": "Mathematical Problems in Engineering",
+        "link": "https://doi.org/10.1155/2022/8543492",
+        "published": "2022-09-23",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Gao Bo",
+        "title": "Research and Implementation of Intelligent Evaluation System of Teaching Quality in Universities Based on Artificial Intelligence Neural Network Model",
+        "abstract": "Scientific and objective education quality assessment is an important demand in the current education industry. Artificial intelligence empowering various industries has become an inevitable trend for future social development. The education quality assessment system combines big data and artificial intelligence technology. The system uses various human intelligence algorithms to analyze the collected image. Text data are related to teachers’ teaching quality and can give objective results for education quality evaluation. This paper introduces the research and implementation methods of constructing the quantitative evaluation index system of university teachers’ teaching quality and its quantitative processing method as well as the intelligent quantitative evaluation system of teaching quality and explores the technical ways to discover the effectiveness of measurable factors on the evaluation of teaching quality, and the obtained results have important practical significance for the scientific evaluation of teaching quality.",
+        "venue": "Mathematical Problems in Engineering",
+        "link": "https://doi.org/10.1155/2022/8224184",
+        "published": "2022-03-16",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Xingmin Zhu",
+        "title": "[Retracted] Artificial Intelligence in Recording the Number of Times the Ball Has Crossed the Net in a Badminton Game",
+        "abstract": "In today’s intelligent age, the research and development of intelligent equipment are now an important direction, and the combination of artificial intelligence and sports is also a very popular research nowadays. This article uses the current popular artificial intelligence technology to record the number of times the ball crosses the net in a badminton game and provide real‐time feedback to ensure the fairness and justice of the game. In this paper, artificial intelligence technology is the center. Experiments were conducted to record the number of times badminton crossed the net in official competitions, and the very popular artificial intelligence technology was analyzed. The algorithm we designed was first applied to amateur competitions. Recording real‐time data lays a solid foundation for subsequent research and will be used in professional competitions later. The experimental results of this article have developed a function based on artificial intelligence to record the number of times the ball has crossed the net in a badminton game. We have studied traditional games and found that badminton has an average of more than 3000 times over the net in a game, and there are also some in amateur competitions. Nearly 2,000 times, and more than 50% of people like this sport in our daily lives, so our research is very meaningful and can be implemented in concrete terms.",
+        "venue": "Wireless Communications and Mobile Computing",
+        "link": "https://doi.org/10.1155/2022/3464161",
+        "published": "2022-01-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Lorenzo Colantonio",
+        "title": "A Systematic Literature Review of Cutting Tool Wear Monitoring in Turning by Using Artificial Intelligence Techniques",
+        "abstract": "In turning operations, the wear of cutting tools is inevitable. As workpieces produced with worn tools may fail to meet specifications, the machining industries focus on replacement policies that mitigate the risk of losses due to scrap. Several strategies, from empiric laws to more advanced statistical models, have been proposed in the literature. More recently, many monitoring systems based on Artificial Intelligence (AI) techniques have been developed. Due to the scope of different artificial intelligence approaches, having a holistic view of the state of the art on this subject is complex, in part due to a lack of recent comprehensive reviews. This literature review therefore presents 20 years of literature on this subject obtained following a Systematic Literature Review (SLR) methodology. This SLR aims to answer the following research question: “How is the AI used in the framework of monitoring/predicting the condition of tools in stable turning condition?” To answer this research question, the “Scopus” database was consulted in order to gather relevant publications published between 1 January 2000 and 1 January 2021. The systematic approach yielded 8426 articles among which 102 correspond to the inclusion and exclusion criteria which limit the application of AI to stable turning operation and online prediction. A bibliometric analysis performed on these articles highlighted the growing interest of this subject in the recent years. A more in-depth analysis of the articles is also presented, mainly focusing on six AI techniques that are highly represented in the literature: Artificial Neural Network (ANN), fuzzy logic, Support Vector Machine (SVM), Self-Organizing Map (SOM), Hidden Markov Model (HMM), and Convolutional Neural Network (CNN). For each technique, the trends in the inputs, pre-processing techniques, and outputs of the AI are presented. The trends highlight the early and continuous importance of ANN, and the emerging interest of CNN for tool condition monitoring. The lack of common benchmark database for evaluating models performance does not allow clear comparisons of technique performance.",
+        "venue": "Machines",
+        "link": "https://doi.org/10.3390/machines9120351",
+        "published": "2021-12-10",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Joel Serey",
+        "title": "Artificial Intelligence Methodologies for Data Management",
+        "abstract": "This study analyses the main challenges, trends, technological approaches, and artificial intelligence methods developed by new researchers and professionals in the field of machine learning, with an emphasis on the most outstanding and relevant works to date. This literature review evaluates the main methodological contributions of artificial intelligence through machine learning. The methodology used to study the documents was content analysis; the basic terminology of the study corresponds to machine learning, artificial intelligence, and big data between the years 2017 and 2021. For this study, we selected 181 references, of which 120 are part of the literature review. The conceptual framework includes 12 categories, four groups, and eight subgroups. The study of data management using AI methodologies presents symmetry in the four machine learning groups: supervised learning, unsupervised learning, semi-supervised learning, and reinforced learning. Furthermore, the artificial intelligence methods with more symmetry in all groups are artificial neural networks, Support Vector Machines, K-means, and Bayesian Methods. Finally, five research avenues are presented to improve the prediction of machine learning.",
+        "venue": "Symmetry",
+        "link": "https://doi.org/10.3390/sym13112040",
+        "published": "2021-10-29",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Hsiao-Ying Lin",
+        "title": "Colors of Artificial Intelligence",
+        "abstract": "On the color spectrum, energy-hungry artificial intelligence (AI) is red, and energy-efficient AI is green. How will the colors of AI be represented in the future?",
+        "venue": "Computer",
+        "link": "https://doi.org/10.1109/mc.2021.3102359",
+        "published": "2021-10-25",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Kai Guo",
+        "title": "Artificial intelligence and machine learning in design of mechanical materials",
+        "abstract": "Artificial intelligence, especially machine learning (ML) and deep learning (DL) algorithms, is becoming an important tool in the fields of materials and mechanical engineering, attributed to its power to predict materials properties, design de novo materials and discover new mechanisms beyond intuitions. As the structural complexity of novel materials soars, the material design problem to optimize mechanical behaviors can involve massive design spaces that are intractable for conventional methods. Addressing this challenge, ML models trained from large material datasets that relate structure, properties and function at multiple hierarchical levels have offered new avenues for fast exploration of the design spaces. The performance of a ML-based materials design approach relies on the collection or generation of a large dataset that is properly preprocessed using the domain knowledge of materials science underlying chemical and physical concepts, and a suitable selection of the applied ML model. Recent breakthroughs in ML techniques have created vast opportunities for not only overcoming long-standing mechanics problems but also for developing unprecedented materials design strategies. In this review, we first present a brief introduction of state-of-the-art ML models, algorithms and structures. Then, we discuss the importance of data collection, generation and preprocessing. The applications in mechanical property prediction, materials design and computational methods using ML-based approaches are summarized, followed by perspectives on opportunities and open challenges in this emerging and exciting field.",
+        "venue": "Materials Horizons",
+        "link": "https://doi.org/10.1039/d0mh01451f",
+        "published": "2020-12-17",
+        "is_arxiv": false
+      }
+    ],
     "Diffusion Models": [
       {
         "first_author": "Aaron Flötotto",
@@ -114518,6 +114747,15 @@
         "venue": "ACS Materials Letters",
         "link": "https://doi.org/10.1021/acsmaterialslett.6c00965",
         "published": "2026-11-27",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Ankit Kumar",
+        "title": "Spin relaxation of heavy quarks from momentum diffusion in the quark-gluon plasma",
+        "abstract": "Heavy-quark spin dynamics in the quark-gluon plasma provides a potential probe of the interaction between heavy quarks and the medium. We develop a stochastic framework in which the random momentum kicks responsible for heavy-quark diffusion also induce spin rotation through Thomas precession. Starting from the Thomas-Bargmann-Michel-Telegdi equation and a Langevin equation for heavy-quark momentum, we derive a novel coupled spin-momentum Fokker-Planck equation. In the heavy-quark limit, where momentum equilibrates faster than spin, the momentum degrees of freedom can be integrated out, yielding a rotational Fokker-Planck equation for the spin orientation. This establishes a direct relation between the Thomas precession contribution to the spin-relaxation time τ s and the heavy-quark momentum-diffusion coefficient κ . In the non-relativistic limit, we find τ s = 2 τ p ( m Q / T ) 2 , with τ p being the momentum relaxation time. Using recent determinations of κ from lattice QCD, strong-coupling estimates, T -matrix calculations, and heavy-flavor phenomenology, we obtain the corresponding Thomas precession contribution to spin relaxation times for charm and bottom quarks. Relativistic kinematics modify the result by only a modest amount over the temperature range relevant for heavy-ion collisions, while the uncertainty is dominated by that of κ . We emphasize that the result represents the Thomas precession contribution to heavy-quark spin relaxation; direct coupling to the chromomagnetic field provides an additional channel.",
+        "venue": "Physics Letters B",
+        "link": "https://doi.org/10.1016/j.physletb.2026.141190",
+        "published": "2026-11-20",
         "is_arxiv": false
       },
       {
@@ -114536,15 +114774,6 @@
         "venue": "Physics Letters B",
         "link": "https://doi.org/10.1016/j.physletb.2026.141157",
         "published": "2026-11-12",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Ankit Kumar",
-        "title": "Spin relaxation of heavy quarks from momentum diffusion in the quark-gluon plasma",
-        "abstract": "Heavy-quark spin dynamics in the quark-gluon plasma provides a potential probe of the interaction between heavy quarks and the medium. We develop a stochastic framework in which the random momentum kicks responsible for heavy-quark diffusion also induce spin rotation through Thomas precession. Starting from the Thomas-Bargmann-Michel-Telegdi equation and a Langevin equation for heavy-quark momentum, we derive a novel coupled spin-momentum Fokker-Planck equation. In the heavy-quark limit, where momentum equilibrates faster than spin, the momentum degrees of freedom can be integrated out, yielding a rotational Fokker-Planck equation for the spin orientation. This establishes a direct relation between the Thomas precession contribution to the spin-relaxation time τ s and the heavy-quark momentum-diffusion coefficient κ . In the non-relativistic limit, we find τ s = 2 τ p ( m Q / T ) 2 , with τ p being the momentum relaxation time. Using recent determinations of κ from lattice QCD, strong-coupling estimates, T -matrix calculations, and heavy-flavor phenomenology, we obtain the corresponding Thomas precession contribution to spin relaxation times for charm and bottom quarks. Relativistic kinematics modify the result by only a modest amount over the temperature range relevant for heavy-ion collisions, while the uncertainty is dominated by that of κ . We emphasize that the result represents the Thomas precession contribution to heavy-quark spin relaxation; direct coupling to the chromomagnetic field provides an additional channel.",
-        "venue": "Physics Letters B",
-        "link": "https://doi.org/10.1016/j.physletb.2026.141190",
-        "published": "2026-11-01",
         "is_arxiv": false
       },
       {
@@ -115186,17 +115415,6 @@
         "venue": "International Journal of Modern Physics A",
         "link": "https://doi.org/10.1142/s0217751x26400051",
         "published": "2026-11-27",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Energy Fraction": [
-      {
-        "first_author": "Carlota Andrés",
-        "title": "Full energy fraction and angular dependence of medium-induced splittings in the large-Nc limit",
-        "abstract": "Jets produced in relativistic heavy-ion collisions are modified by their interactions with the quark-gluon plasma (QGP), making jet substructure observables sensitive probes of QGP dynamics. A quantitative description of these modifications requires understanding how the medium affects elementary parton splittings with full dependence on both their energy fraction z and splitting angle θ, beyond the widely used soft emitted-gluon approximation. Here, we study medium-induced 1 → 2 splittings double-differential in z and θ, with full resummation of multiple scatterings, and show that in the large- N c limit and under the harmonic oscillator (HO) approximation, all path integrals can be evaluated analytically for any splitting channel, providing a computationally efficient semi-analytical result. We also revisit the semi-hard approximation (SHA), extending it to include leading corrections in inverse powers of the partons energies, which we denote the improved semi-hard approximation (ISHA), and assess its validity through a comparison with the large- N c -HO results. Our analysis shows that while the SHA is found to be unreliable across most of phase space, even for high-energy emitters, the ISHA provides a robust approximation for splittings where all partons are sufficiently energetic.",
-        "venue": "Journal of High Energy Physics",
-        "link": "https://doi.org/10.1007/jhep11(2026)260",
-        "published": "2026-11-26",
         "is_arxiv": false
       }
     ],
@@ -120826,6 +121044,17 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Spatial Coherence": [
+      {
+        "first_author": "Guangyu Zheng",
+        "title": "Probing the Spatial Coherence of Chiral-Imbalance Fluctuations with Hyperon Spin Correlations",
+        "abstract": "Topological fluctuations in the quark-gluon plasma can generate local chiral imbalances whose spatial coherence remains difficult to access with conventional charge-separation measurements. We propose differential hyperon-pair spin correlations as a probe of both the strength and spatial organization of these fluctuations. Fluctuations of the axial chemical potential $μ_5$ can induce pair correlations even when the mean helicity polarization vanishes. Using the AMPT model, we find that the magnitude of the hyperon spin correlation probes the magnitude and spatial coherence scale of $μ_5$, while the ratio of short- and long-range correlations varies strongly with the spatial coherence scale, but only weakly with $μ_{5}$ over the range of explored parameters. These observables provide an experimentally testable strategy for constraining the spatial structure of chiral-imbalance fluctuations.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.04970",
+        "published": "2026-11-03",
+        "is_arxiv": true
+      }
+    ],
     "Recurrent Networks": [
       {
         "first_author": "Hanwen Liang",
@@ -122713,17 +122942,6 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Triaxial Shapes Angular": [
-      {
-        "first_author": "Hadi Mehrabpour",
-        "title": "Triaxial shapes and the angular structure of nuclear three-body correlations",
-        "abstract": "Relativistic nuclear collisions have emerged as a new tool for probing many-body correlations of nucleons in the ground states of atomic nuclei. Here, we investigate the connection between three-nucleon correlations inside nuclei and three-particle correlations measured in collider final states. We work within a classical rigid-rotor picture of the colliding ions, whereby correlations in the lab frame arise solely from the averaging over orientations of an intrinsic-frame nucleon density with a triaxial quadrupole deformation, characterized by Bohr parameters β 2 and γ . With a Gaussian Ansatz for the density, we derive the leading-order form of the resulting two- and three-body nucleon distributions and perform a detailed analysis of their harmonic structure. With this, we provide an analytical understanding of empirical results linking shape parameters to final-state observables, notably, the fact that in the deformation-dominated limit, where 1/ A background fluctuations are subdominant, the covariance of the squared elliptic flow ( v 2 2 ) with the mean transverse momentum ([ p T ]), as well as the skewness of [ p T ] fluctuations, are to leading order proportional to β 2 3 cos ( 3 γ ) . This elucidates the connection between three-nucleon densities, nuclear triaxiality, and three-particle correlations in high-energy nuclear collisions.",
-        "venue": "Physics Letters B",
-        "link": "https://doi.org/10.1016/j.physletb.2026.141213",
-        "published": "2026-11-01",
-        "is_arxiv": false
-      }
-    ],
     "Topic: Cell Types Adult": [
       {
         "first_author": "Andrew W. Kraft",
@@ -123330,28 +123548,6 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Sox Mutagenesis Reveals": [
-      {
-        "first_author": "Camden A. Hoover",
-        "title": "sox17 Mutagenesis Reveals Compounding Effects ofMaternal and Zygotic Contribution on Microglia Abundance",
-        "abstract": "Embryonic development is shaped by maternal and zygotic factors but how the interplay between these factors contributes to phenotypic variability and impacts specific populations of brain cells, and subsequently neurodevelopment, remains largely unknown. Here, we reveal a double hit phenomenon that impacts microglia and microglia precursors during development. Using zebrafish, we identified a mutation in sry-related HMG box gene-17 (sox17) that exhibits a maternal effect phenotype presenting as a reduction of microglia in the brain and precursors in the yolk sac. We demonstrate that microglia deficits are exacerbated in homozygous offspring from homozygous parents compared to homozygous offspring from heterozygous parents, suggesting a compounding effect of maternal and zygotic sox17 mutation on microglia abundance. We observe that sox17 is expressed in microglia and yolk sac precursors and is maternally contributed. Injections of sox17 RNA during embryogenesis are sufficient to rescue microglia and yolk sac cell abundance. To identify additional genes interacting with sox17, we perform a genetic screen using CRISPR mutagenesis and identify f11r.1, gas6, and mpp1 as microglia regulators, which we demonstrate are expressed in zebrafish microglia. Transcriptional and mutant analyses with these genes suggest sox17 positively regulates mpp1 transcription. These results demonstrate that microglia are susceptible to additive effects of maternal and zygotic sox17 mutation, and that offspring greatly differ in their susceptibility to microglia deficits depending on the mother's genotype. Our findings highlight that both the maternal and offspring genotype should be considered when examining neurodevelopmental disorders that could arise from microglia dysfunction.",
-        "venue": "Glia",
-        "link": "https://doi.org/10.1002/glia.70250",
-        "published": "2026-10-30",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Sparse Realization": [
-      {
-        "first_author": "Yunied Puig",
-        "title": "A Constructive Orbit-Based Theory of Learnability",
-        "abstract": "We develop a finite-dimensional orbit framework for constructing data-adapted dictionaries, sparse realizations, and predictive extensions. The method uses wrapped weighted shifts to generate orbit dictionaries and local interpolation maps from independent orbit representatives, turning the learning problem into three explicit tasks: scaffold discovery, sparse realization on the discovered dictionary, and prediction through learned sparse coordinates. We introduce CCDS as the main constructive ingredient: a deviation-controlled sparse realization procedure that recovers MP/OMP-type behavior at the minimal-deviation boundary while allowing feasible interior paths with prescribed residual geometry that is inaccessible to MP/OMP. We prove generic orbit independence, exact block interpolation with norm control, observable bounds on sparse approximation distortion, sparse realization guarantees on selected supports, and fixed-path stability under admissible perturbations of the block interpolants. These results connect sparse approximation, interpolation, and finite-dimensional operator dynamics through the construction and analysis of data-induced orbit dictionaries. Experiments on synthetic geometry, controlled realization tests, and standard classification benchmarks show that selected orbit scaffolds have substantially better matched-rank projection behavior than random orbit or unstructured alternatives, that CCDS attains near-zero realization error at the minimal-deviation boundary, and that predictors trained from the sparse CCDS certificates give competitive performance.",
-        "venue": "arXiv",
-        "link": "https://doi.org/10.48550/arxiv.2610.41641",
-        "published": "2026-10-30",
-        "is_arxiv": true
-      }
-    ],
     "Topic: World Modeling Visual": [
       {
         "first_author": "Shuhan Ye",
@@ -123493,6 +123689,39 @@
         "venue": "arXiv",
         "link": "https://arxiv.org/abs/2611.06940v1",
         "published": "2026-10-31T03:11:36Z",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Energy Fraction": [
+      {
+        "first_author": "Carlota Andrés",
+        "title": "Full energy fraction and angular dependence of medium-induced splittings in the large-Nc limit",
+        "abstract": "Jets produced in relativistic heavy-ion collisions are modified by their interactions with the quark-gluon plasma (QGP), making jet substructure observables sensitive probes of QGP dynamics. A quantitative description of these modifications requires understanding how the medium affects elementary parton splittings with full dependence on both their energy fraction z and splitting angle θ, beyond the widely used soft emitted-gluon approximation. Here, we study medium-induced 1 → 2 splittings double-differential in z and θ, with full resummation of multiple scatterings, and show that in the large- N c limit and under the harmonic oscillator (HO) approximation, all path integrals can be evaluated analytically for any splitting channel, providing a computationally efficient semi-analytical result. We also revisit the semi-hard approximation (SHA), extending it to include leading corrections in inverse powers of the partons energies, which we denote the improved semi-hard approximation (ISHA), and assess its validity through a comparison with the large- N c -HO results. Our analysis shows that while the SHA is found to be unreliable across most of phase space, even for high-energy emitters, the ISHA provides a robust approximation for splittings where all partons are sufficiently energetic.",
+        "venue": "Journal of High Energy Physics",
+        "link": "https://doi.org/10.1007/jhep11(2026)260",
+        "published": "2026-11-26",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Sox Mutagenesis Reveals": [
+      {
+        "first_author": "Camden A. Hoover",
+        "title": "sox17 Mutagenesis Reveals Compounding Effects ofMaternal and Zygotic Contribution on Microglia Abundance",
+        "abstract": "Embryonic development is shaped by maternal and zygotic factors but how the interplay between these factors contributes to phenotypic variability and impacts specific populations of brain cells, and subsequently neurodevelopment, remains largely unknown. Here, we reveal a double hit phenomenon that impacts microglia and microglia precursors during development. Using zebrafish, we identified a mutation in sry-related HMG box gene-17 (sox17) that exhibits a maternal effect phenotype presenting as a reduction of microglia in the brain and precursors in the yolk sac. We demonstrate that microglia deficits are exacerbated in homozygous offspring from homozygous parents compared to homozygous offspring from heterozygous parents, suggesting a compounding effect of maternal and zygotic sox17 mutation on microglia abundance. We observe that sox17 is expressed in microglia and yolk sac precursors and is maternally contributed. Injections of sox17 RNA during embryogenesis are sufficient to rescue microglia and yolk sac cell abundance. To identify additional genes interacting with sox17, we perform a genetic screen using CRISPR mutagenesis and identify f11r.1, gas6, and mpp1 as microglia regulators, which we demonstrate are expressed in zebrafish microglia. Transcriptional and mutant analyses with these genes suggest sox17 positively regulates mpp1 transcription. These results demonstrate that microglia are susceptible to additive effects of maternal and zygotic sox17 mutation, and that offspring greatly differ in their susceptibility to microglia deficits depending on the mother's genotype. Our findings highlight that both the maternal and offspring genotype should be considered when examining neurodevelopmental disorders that could arise from microglia dysfunction.",
+        "venue": "Glia",
+        "link": "https://doi.org/10.1002/glia.70250",
+        "published": "2026-10-30",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Sparse Realization": [
+      {
+        "first_author": "Yunied Puig",
+        "title": "A Constructive Orbit-Based Theory of Learnability",
+        "abstract": "We develop a finite-dimensional orbit framework for constructing data-adapted dictionaries, sparse realizations, and predictive extensions. The method uses wrapped weighted shifts to generate orbit dictionaries and local interpolation maps from independent orbit representatives, turning the learning problem into three explicit tasks: scaffold discovery, sparse realization on the discovered dictionary, and prediction through learned sparse coordinates. We introduce CCDS as the main constructive ingredient: a deviation-controlled sparse realization procedure that recovers MP/OMP-type behavior at the minimal-deviation boundary while allowing feasible interior paths with prescribed residual geometry that is inaccessible to MP/OMP. We prove generic orbit independence, exact block interpolation with norm control, observable bounds on sparse approximation distortion, sparse realization guarantees on selected supports, and fixed-path stability under admissible perturbations of the block interpolants. These results connect sparse approximation, interpolation, and finite-dimensional operator dynamics through the construction and analysis of data-induced orbit dictionaries. Experiments on synthetic geometry, controlled realization tests, and standard classification benchmarks show that selected orbit scaffolds have substantially better matched-rank projection behavior than random orbit or unstructured alternatives, that CCDS attains near-zero realization error at the minimal-deviation boundary, and that predictors trained from the sparse CCDS certificates give competitive performance.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2610.41641",
+        "published": "2026-10-30",
         "is_arxiv": true
       }
     ],
@@ -130069,215 +130298,6 @@
         "venue": "Nature Methods",
         "link": "https://doi.org/10.1038/s41592-025-02817-w",
         "published": "2025-10-01",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Artificial Intelligence": [
-      {
-        "first_author": "Yongmin Baek",
-        "title": "Edge intelligence through in-sensor and near-sensor computing for the artificial intelligence of things",
-        "abstract": "Artificial intelligence technology transforms traditional sensors from passive data collectors into active computing nodes, performing data processing at the edge. This paradigm shift toward in- and near-sensor computing mitigates inherent inefficiencies associated with data traversal between sensing, memory, and processing units. We introduce emerging device technologies, circuit architectures, algorithmic frameworks, and applications implementing artificial intelligence of things. Our perspective presents technical capabilities, implementation challenges, and strategic roadmaps for edge intelligence.",
-        "venue": "npj Unconventional Computing",
-        "link": "https://doi.org/10.1038/s44335-025-00040-6",
-        "published": "2025-10-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Yong Xie",
-        "title": "A multiscale brain emulation-based artificial intelligence framework for dynamic environments",
-        "abstract": "Achieving general artificial intelligence (AGI) has long been a grand challenge in the field of AI, and brain-inspired computing is widely acknowledged as one of the most promising approaches to realize this goal. This paper introduces a novel brain-inspired AI framework, Orangutan. It simulates the structure and computational mechanisms of biological brains on multiple scales, encompassing multi-compartment neuron architectures, diverse synaptic connection modalities, neural microcircuits, cortical columns, and brain regions, as well as biochemical processes including facilitation, feedforward inhibition, short-term potentiation, and short-term depression, all grounded in solid neuroscience. Building upon these highly integrated brain-like mechanisms, I have developed a sensorimotor model that simulates human saccadic eye movements during object observation. The model's algorithmic efficacy was validated through testing with the observation of handwritten digit images.",
-        "venue": "Scientific Reports",
-        "link": "https://doi.org/10.1038/s41598-025-01431-2",
-        "published": "2025-05-21",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Salvatore Benfatto",
-        "title": "Explainable artificial intelligence of DNA methylation-based brain tumor diagnostics",
-        "abstract": "We have recently developed a machine learning classifier that enables fast, accurate, and affordable classification of brain tumors based on genome-wide DNA methylation profiles that is widely employed in the clinic. Neuro-oncology research would benefit greatly from understanding the underlying artificial intelligence decision process, which currently remains unclear. Here, we describe an interpretable framework to explain the classifier's decisions. We show that functional genomic regions of various sizes are predominantly employed to distinguish between different tumor classes, ranging from enhancers and CpG islands to large-scale heterochromatic domains. We detect a high degree of genomic redundancy, with many genes distinguishing individual tumor classes, explaining the robustness of the classifier and revealing potential targets for further therapeutic investigation. We anticipate that our resource will build up trust in machine learning in clinical settings, foster biomarker discovery and development of compact point-of-care assays, and enable further epigenome research of brain tumors. Our interpretable framework is accessible to the research community via an interactive web application ( https://hovestadtlab.shinyapps.io/shinyMNP/ ).",
-        "venue": "Nature Communications",
-        "link": "https://doi.org/10.1038/s41467-025-57078-0",
-        "published": "2025-02-20",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Nima Dehghani",
-        "title": "Bio-inspired AI: Integrating Biological Complexity into Artificial Intelligence",
-        "abstract": "The pursuit of creating artificial intelligence (AI) mirrors our longstanding fascination with understanding our own intelligence. From the myths of Talos to Aristotelian logic and Heron's inventions, we have sought to replicate the marvels of the mind. While recent advances in AI hold promise, singular approaches often fall short in capturing the essence of intelligence. This paper explores how fundamental principles from biological computation--particularly context-dependent, hierarchical information processing, trial-and-error heuristics, and multi-scale organization--can guide the design of truly intelligent systems. By examining the nuanced mechanisms of biological intelligence, such as top-down causality and adaptive interaction with the environment, we aim to illuminate potential limitations in artificial constructs. Our goal is to provide a framework inspired by biological systems for designing more adaptable and robust artificial intelligent systems.",
-        "venue": "arXiv (Cornell University)",
-        "link": "https://doi.org/10.48550/arxiv.2411.15243",
-        "published": "2024-11-22",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "Johannes Leugering",
-        "title": "Neuromorphic engineering: Artificial brains for artificial intelligence",
-        "abstract": "Neuromorphic engineering is a research discipline that tries to bridge the gaps between neuroscience and engineering, cognition and algorithms, and natural and artificial intelligence. Neuromorphic engineering promises revolutionary breakthroughs that could rapidly advance our understanding of the brain and pave the way toward more human-like and sustainable artificial intelligence. But first, it will have to find its way out of the laboratory.",
-        "venue": "Annals of the New York Academy of Sciences",
-        "link": "https://doi.org/10.1111/nyas.15256",
-        "published": "2024-11-20",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Kathrin Cresswell",
-        "title": "Evaluating Artificial Intelligence in Clinical Settings—Let Us Not Reinvent the Wheel",
-        "abstract": "Given the requirement to minimize the risks and maximize the benefits of technology applications in health care provision, there is an urgent need to incorporate theory-informed health IT (HIT) evaluation frameworks into existing and emerging guidelines for the evaluation of artificial intelligence (AI). Such frameworks can help developers, implementers, and strategic decision makers to build on experience and the existing empirical evidence base. We provide a pragmatic conceptual overview of selected concrete examples of how existing theory-informed HIT evaluation frameworks may be used to inform the safe development and implementation of AI in health care settings. The list is not exhaustive and is intended to illustrate applications in line with various stakeholder requirements. Existing HIT evaluation frameworks can help to inform AI-based development and implementation by supporting developers and strategic decision makers in considering relevant technology, user, and organizational dimensions. This can facilitate the design of technologies, their implementation in user and organizational settings, and the sustainability and scalability of technologies.",
-        "venue": "Journal of Medical Internet Research",
-        "link": "https://doi.org/10.2196/46407",
-        "published": "2024-03-02",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Saeed Asgary",
-        "title": "Artificial Intelligence in Endodontics: A Scoping Review.",
-        "abstract": "Artificial intelligence (AI) is transforming the diagnostic methods and treatment approaches in the constantly evolving field of endodontics. The current review discusses the recent advancements in AI; with a specific focus on convolutional and artificial neural networks. Apparently, AI models have proved to be highly beneficial in the analysis of root canal anatomy, detecting periapical lesions in early stages as well as providing accurate working-length determination. Moreover, they seem to be effective in predicting the treatment success next to identifying various conditions e.g., dental caries, pulpal inflammation, vertical root fractures, and expression of second opinions for non-surgical root canal treatments. Furthermore, AI has demonstrated an exceptional ability to recognize landmarks and lesions in cone-beam computed tomography scans with consistently high precision rates. While AI has significantly promoted the accuracy and efficiency of endodontic procedures, it is of high importance to continue validating the reliability and practicality of AI for possible widespread integration into daily clinical practice. Additionally, ethical considerations related to patient privacy, data security, and potential bias should be carefully examined to ensure the ethical and responsible implementation of AI in endodontics.",
-        "venue": "PubMed",
-        "link": "https://doi.org/10.22037/iej.v19i2.44842",
-        "published": "2024-01-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Sabina Szymoniak",
-        "title": "Trustworthy Artificial Intelligence Methods for Users’ Physical and Environmental Security: A Comprehensive Review",
-        "abstract": "Artificial Intelligence is an indispensable element of the modern world, constantly evolving and contributing to the emergence of new technologies. We meet it in everyday applications, primarily using intelligent systems that aim to improve our lives. Artificial Intelligence techniques must inspire users’ trust because they significantly impact virtually every industry and person. For this reason, systems using Artificial Intelligence are subject to many requirements to verify their trustworthiness in various aspects. This review focused on users’ physical and environmental security, considering the safety and robustness dimensions of Trustworthy Artificial Intelligence. We examined these Trustworthy Artificial Intelligence solutions and dimensions because security is one of the most-critical aspects of human life and can be considered in many different contexts. We examined the trustworthiness of Artificial Intelligence techniques in systems supporting road safety and securing computer network users. Also, we analyzed the challenges and requirements of the newly designed solutions using Trustworthy Artificial Intelligence methods. Verifying Trustworthy Artificial Intelligence solutions and their practical use will increase users’ physical and environmental security.",
-        "venue": "Applied Sciences",
-        "link": "https://doi.org/10.3390/app132112068",
-        "published": "2023-11-06",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Eva Hariyanti",
-        "title": "Implementations of Artificial Intelligence in Various Domains of IT Governance: A Systematic Literature Review",
-        "abstract": "Background: Artificial intelligence (AI) has become increasingly prevalent in various industries, including IT governance. By integrating AI into the governance environment, organizations can benefit from the consolidation of frameworks and best practices. However, the adoption of AI across different stages of the governance process is unevenly distributed. Objective: The primary objective of this study is to perform a systematic literature review on applying artificial intelligence (AI) in IT governance processes, explicitly focusing on the Deming cycle. This study overlooks the specific details of the AI methods used in the various stages of IT governance processes. Methods: The search approach acquires relevant papers from Elsevier, Emerald, Google Scholar, Springer, and IEEE Xplore. The obtained results were then filtered using predefined inclusion and exclusion criteria to ensure the selection of relevant studies. Results: The search yielded 359 papers. Following our inclusion and exclusion criteria, we pinpointed 42 primary studies that discuss how AI is implemented in every domain of IT Governance related to the Deming cycle. Conclusion: We found that AI implementation is more dominant in the plan, do, and check stages of the Deming cycle, with a particular emphasis on domains such as risk management, strategy alignment, and performance measurement since most AI applications are not able to perform well in different contexts as well as the other usage driven by its unique capabilities. Keywords: Artificial Intelligence, Deming cycle, Governance, IT Governance domain, Systematic literature review",
-        "venue": "Journal of Information Systems Engineering and Business Intelligence",
-        "link": "https://doi.org/10.20473/jisebi.9.2.305-319",
-        "published": "2023-11-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Ianislav Trendafilov",
-        "title": "Neuromorphic Neurons and Networks for Artificial Intelligence Built Using Temporal Space Calculations",
-        "abstract": "We deigned a spiking neural network that computes network weights in the temporal dimension. Such a network can be used for artificial intelligence and deep learning. We demonstrate circuits implementing blocks for building such a network and then a training model. This enables creation of efficient Hessenstein-Reichardt detectors observed in motion detection networks in the nature. The proposed network allows reconfiguration across network layers algorithmically.",
-        "venue": "",
-        "link": "https://doi.org/10.1109/et59121.2023.10279371",
-        "published": "2023-09-13",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Kevin Mcdonnell",
-        "title": "Leveraging the Academic Artificial Intelligence Silecosystem to Advance the Community Oncology Enterprise",
-        "abstract": "Over the last 75 years, artificial intelligence has evolved from a theoretical concept and novel paradigm describing the role that computers might play in our society to a tool with which we daily engage. In this review, we describe AI in terms of its constituent elements, the synthesis of which we refer to as the AI Silecosystem. Herein, we provide an historical perspective of the evolution of the AI Silecosystem, conceptualized and summarized as a Kuhnian paradigm. This manuscript focuses on the role that the AI Silecosystem plays in oncology and its emerging importance in the care of the community oncology patient. We observe that this important role arises out of a unique alliance between the academic oncology enterprise and community oncology practices. We provide evidence of this alliance by illustrating the practical establishment of the AI Silecosystem at the City of Hope Comprehensive Cancer Center and its team utilization by community oncology providers.",
-        "venue": "Journal of Clinical Medicine",
-        "link": "https://doi.org/10.3390/jcm12144830",
-        "published": "2023-07-21",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Imran Shafi",
-        "title": "A Comprehensive Review of Recent Advances in Artificial Intelligence for Dentistry E-Health",
-        "abstract": "Artificial intelligence has made substantial progress in medicine. Automated dental imaging interpretation is one of the most prolific areas of research using AI. X-ray and infrared imaging systems have enabled dental clinicians to identify dental diseases since the 1950s. However, the manual process of dental disease assessment is tedious and error-prone when diagnosed by inexperienced dentists. Thus, researchers have employed different advanced computer vision techniques, and machine- and deep-learning models for dental disease diagnoses using X-ray and near-infrared imagery. Despite the notable development of AI in dentistry, certain factors affect the performance of the proposed approaches, including limited data availability, imbalanced classes, and lack of transparency and interpretability. Hence, it is of utmost importance for the research community to formulate suitable approaches, considering the existing challenges and leveraging findings from the existing studies. Based on an extensive literature review, this survey provides a brief overview of X-ray and near-infrared imaging systems. Additionally, a comprehensive insight into challenges faced by researchers in the dental domain has been brought forth in this survey. The article further offers an amalgamative assessment of both performances and methods evaluated on public benchmarks and concludes with ethical considerations and future research avenues.",
-        "venue": "Diagnostics",
-        "link": "https://doi.org/10.3390/diagnostics13132196",
-        "published": "2023-06-28",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Hongming Mou",
-        "title": "A magnetic-field-driven neuristor for spiking neural networks",
-        "abstract": "Artificial intelligence has been widely deployed in many fields with remarkable success. Among various artificial neural network structures in artificial intelligence, the spiking neural network, as the next-generation artificial neural network, closely mimics the natural neural networks. It contains the all-or-nothing and diverse periodic spiking, which is an analogy to the behavior of natural neurons. Artificial devices that perform the function of neurons are called neuristors. Most existing neuristors are driven by electrical signals, which suffer the problem of impedance mismatch between input and output neuristors. By exploiting the S-shape negative differential resistances element that is sensitive to the external magnetic field, we constructed a magnetic-field-driven neuristor. Magnetic fields can stimulate all-or nothing spiking, and its shape and frequency can be modulated through capacitances in the circuit. As magnetic fields serve as the information carrier, the cascading of our neuristors can get rid of the electrical impedance mismatch, promising a scalable hardware platform for spiking neural networks.",
-        "venue": "Applied Physics Letters",
-        "link": "https://doi.org/10.1063/5.0158341",
-        "published": "2023-06-19",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Dorian Skrobek",
-        "title": "Artificial Intelligence for Energy Processes and Systems: Applications and Perspectives",
-        "abstract": "In recent years, artificial intelligence has become increasingly popular and is more often used by scientists and entrepreneurs. The rapid development of electronics and computer science is conducive to developing this field of science. Man needs intelligent machines to create and discover new relationships in the world, so AI is beginning to reach various areas of science, such as medicine, economics, management, and the power industry. Artificial intelligence is one of the most exciting directions in the development of computer science, which absorbs a considerable amount of human enthusiasm and the latest achievements in computer technology. This article was dedicated to the practical use of artificial neural networks. The article discusses the development of neural networks in the years 1940–2022, presenting the most important publications from these years and discussing the latest achievements in the use of artificial intelligence. One of the chapters focuses on the use of artificial intelligence in energy processes and systems. The article also discusses the possible directions for the future development of neural networks.",
-        "venue": "Energies",
-        "link": "https://doi.org/10.3390/en16083441",
-        "published": "2023-04-14",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Yucan Chen",
-        "title": "How far is brain-inspired artificial intelligence away from brain?",
-        "abstract": "Fueled by the development of neuroscience and artificial intelligence (AI), recent advances in the brain-inspired AI have manifested a tipping-point in the collaboration of the two fields. AI began with the inspiration of neuroscience, but has evolved to achieve a remarkable performance with little dependence upon neuroscience. However, in a recent collaboration, research into neurobiological explainability of AI models found that these highly accurate models may resemble the neurobiological representation of the same computational processes in the brain, although these models have been developed in the absence of such neuroscientific references. In this perspective, we review the cooperation and separation between neuroscience and AI, and emphasize on the current advance, that is, a new cooperation, the neurobiological explainability of AI. Under the intertwined development of the two fields, we propose a practical framework to evaluate the brain-likeness of AI models, paving the way for their further improvements.",
-        "venue": "Frontiers in Neuroscience",
-        "link": "https://doi.org/10.3389/fnins.2022.1096737",
-        "published": "2022-12-09",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Jian Zhao",
-        "title": "Cognitive psychology-based artificial intelligence review",
-        "abstract": "Most of the current development of artificial intelligence is based on brain cognition, however, this replication of biology cannot simulate the subjective emotional and mental state changes of human beings. Due to the imperfections of existing artificial intelligence, this manuscript summarizes and clarifies that artificial intelligence system combined with cognitive psychology is the research direction of artificial intelligence. It aims to promote the development of artificial intelligence and give computers human advanced cognitive abilities, so that computers can recognize emotions, understand human feelings, and eventually achieve dialog and empathy with humans and other artificial intelligence. This paper emphasizes the development potential and importance of artificial intelligence to understand, possess and discriminate human mental states, and argues its application value with three typical application examples of human-computer interaction: face attraction, affective computing, and music emotion, which is conducive to the further and higher level of artificial intelligence research.",
-        "venue": "Frontiers in Neuroscience",
-        "link": "https://doi.org/10.3389/fnins.2022.1024316",
-        "published": "2022-10-06",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Lingmei Cao",
-        "title": "Analysis of the Factors Influencing the Adaptability of College English Learning Based on Artificial Intelligence Teaching Assistance",
-        "abstract": "Good learning adaptability is the key to ensure students’ learning quality. Learning maladjustment not only affects students’ learning effect but also affects the effectiveness of AI-enabled English learning. Although some studies have found that there is a certain degree of poor learning adaptability in the practice of artificial intelligence (AI) supporting English teaching, most studies only describe the phenomenon and do not further explore the causes of poor learning adaptability. Therefore, the research intends to understand the current situation of college students’ English learning adaptability under the support of AI through the investigation and analysis of college students’ English learning adaptability under the support of AI and clarifies the impact of various influencing factors on learning adaptability as well as the relationship between learning adaptability and various factors, and put forward strategies to improve students’ learning adaptability. This research is a new exploration of learning adaptability in the field of AI English learning. At the same time, it is also an extension of the research environment of learning adaptability in information-based learning and a supplement to the research results. This paper combs the composition structure of college students’ English learning adaptability under the support of AI and constructs the influencing factor model of college students’ English learning adaptability under the support of AI. The research has certain theoretical significance and practical value.",
-        "venue": "Mathematical Problems in Engineering",
-        "link": "https://doi.org/10.1155/2022/8543492",
-        "published": "2022-09-23",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Gao Bo",
-        "title": "Research and Implementation of Intelligent Evaluation System of Teaching Quality in Universities Based on Artificial Intelligence Neural Network Model",
-        "abstract": "Scientific and objective education quality assessment is an important demand in the current education industry. Artificial intelligence empowering various industries has become an inevitable trend for future social development. The education quality assessment system combines big data and artificial intelligence technology. The system uses various human intelligence algorithms to analyze the collected image. Text data are related to teachers’ teaching quality and can give objective results for education quality evaluation. This paper introduces the research and implementation methods of constructing the quantitative evaluation index system of university teachers’ teaching quality and its quantitative processing method as well as the intelligent quantitative evaluation system of teaching quality and explores the technical ways to discover the effectiveness of measurable factors on the evaluation of teaching quality, and the obtained results have important practical significance for the scientific evaluation of teaching quality.",
-        "venue": "Mathematical Problems in Engineering",
-        "link": "https://doi.org/10.1155/2022/8224184",
-        "published": "2022-03-16",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Xingmin Zhu",
-        "title": "[Retracted] Artificial Intelligence in Recording the Number of Times the Ball Has Crossed the Net in a Badminton Game",
-        "abstract": "In today’s intelligent age, the research and development of intelligent equipment are now an important direction, and the combination of artificial intelligence and sports is also a very popular research nowadays. This article uses the current popular artificial intelligence technology to record the number of times the ball crosses the net in a badminton game and provide real‐time feedback to ensure the fairness and justice of the game. In this paper, artificial intelligence technology is the center. Experiments were conducted to record the number of times badminton crossed the net in official competitions, and the very popular artificial intelligence technology was analyzed. The algorithm we designed was first applied to amateur competitions. Recording real‐time data lays a solid foundation for subsequent research and will be used in professional competitions later. The experimental results of this article have developed a function based on artificial intelligence to record the number of times the ball has crossed the net in a badminton game. We have studied traditional games and found that badminton has an average of more than 3000 times over the net in a game, and there are also some in amateur competitions. Nearly 2,000 times, and more than 50% of people like this sport in our daily lives, so our research is very meaningful and can be implemented in concrete terms.",
-        "venue": "Wireless Communications and Mobile Computing",
-        "link": "https://doi.org/10.1155/2022/3464161",
-        "published": "2022-01-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Lorenzo Colantonio",
-        "title": "A Systematic Literature Review of Cutting Tool Wear Monitoring in Turning by Using Artificial Intelligence Techniques",
-        "abstract": "In turning operations, the wear of cutting tools is inevitable. As workpieces produced with worn tools may fail to meet specifications, the machining industries focus on replacement policies that mitigate the risk of losses due to scrap. Several strategies, from empiric laws to more advanced statistical models, have been proposed in the literature. More recently, many monitoring systems based on Artificial Intelligence (AI) techniques have been developed. Due to the scope of different artificial intelligence approaches, having a holistic view of the state of the art on this subject is complex, in part due to a lack of recent comprehensive reviews. This literature review therefore presents 20 years of literature on this subject obtained following a Systematic Literature Review (SLR) methodology. This SLR aims to answer the following research question: “How is the AI used in the framework of monitoring/predicting the condition of tools in stable turning condition?” To answer this research question, the “Scopus” database was consulted in order to gather relevant publications published between 1 January 2000 and 1 January 2021. The systematic approach yielded 8426 articles among which 102 correspond to the inclusion and exclusion criteria which limit the application of AI to stable turning operation and online prediction. A bibliometric analysis performed on these articles highlighted the growing interest of this subject in the recent years. A more in-depth analysis of the articles is also presented, mainly focusing on six AI techniques that are highly represented in the literature: Artificial Neural Network (ANN), fuzzy logic, Support Vector Machine (SVM), Self-Organizing Map (SOM), Hidden Markov Model (HMM), and Convolutional Neural Network (CNN). For each technique, the trends in the inputs, pre-processing techniques, and outputs of the AI are presented. The trends highlight the early and continuous importance of ANN, and the emerging interest of CNN for tool condition monitoring. The lack of common benchmark database for evaluating models performance does not allow clear comparisons of technique performance.",
-        "venue": "Machines",
-        "link": "https://doi.org/10.3390/machines9120351",
-        "published": "2021-12-10",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Joel Serey",
-        "title": "Artificial Intelligence Methodologies for Data Management",
-        "abstract": "This study analyses the main challenges, trends, technological approaches, and artificial intelligence methods developed by new researchers and professionals in the field of machine learning, with an emphasis on the most outstanding and relevant works to date. This literature review evaluates the main methodological contributions of artificial intelligence through machine learning. The methodology used to study the documents was content analysis; the basic terminology of the study corresponds to machine learning, artificial intelligence, and big data between the years 2017 and 2021. For this study, we selected 181 references, of which 120 are part of the literature review. The conceptual framework includes 12 categories, four groups, and eight subgroups. The study of data management using AI methodologies presents symmetry in the four machine learning groups: supervised learning, unsupervised learning, semi-supervised learning, and reinforced learning. Furthermore, the artificial intelligence methods with more symmetry in all groups are artificial neural networks, Support Vector Machines, K-means, and Bayesian Methods. Finally, five research avenues are presented to improve the prediction of machine learning.",
-        "venue": "Symmetry",
-        "link": "https://doi.org/10.3390/sym13112040",
-        "published": "2021-10-29",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Hsiao-Ying Lin",
-        "title": "Colors of Artificial Intelligence",
-        "abstract": "On the color spectrum, energy-hungry artificial intelligence (AI) is red, and energy-efficient AI is green. How will the colors of AI be represented in the future?",
-        "venue": "Computer",
-        "link": "https://doi.org/10.1109/mc.2021.3102359",
-        "published": "2021-10-25",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Kai Guo",
-        "title": "Artificial intelligence and machine learning in design of mechanical materials",
-        "abstract": "Artificial intelligence, especially machine learning (ML) and deep learning (DL) algorithms, is becoming an important tool in the fields of materials and mechanical engineering, attributed to its power to predict materials properties, design de novo materials and discover new mechanisms beyond intuitions. As the structural complexity of novel materials soars, the material design problem to optimize mechanical behaviors can involve massive design spaces that are intractable for conventional methods. Addressing this challenge, ML models trained from large material datasets that relate structure, properties and function at multiple hierarchical levels have offered new avenues for fast exploration of the design spaces. The performance of a ML-based materials design approach relies on the collection or generation of a large dataset that is properly preprocessed using the domain knowledge of materials science underlying chemical and physical concepts, and a suitable selection of the applied ML model. Recent breakthroughs in ML techniques have created vast opportunities for not only overcoming long-standing mechanics problems but also for developing unprecedented materials design strategies. In this review, we first present a brief introduction of state-of-the-art ML models, algorithms and structures. Then, we discuss the importance of data collection, generation and preprocessing. The applications in mechanical property prediction, materials design and computational methods using ML-based approaches are summarized, followed by perspectives on opportunities and open challenges in this emerging and exciting field.",
-        "venue": "Materials Horizons",
-        "link": "https://doi.org/10.1039/d0mh01451f",
-        "published": "2020-12-17",
         "is_arxiv": false
       }
     ],
