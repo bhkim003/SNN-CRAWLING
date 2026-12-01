@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-11-30T00:29:28.408092+00:00",
+  "generated_at_utc": "2026-12-01T00:38:31.468994+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30654,
+  "total_papers": 30656,
   "categories": {
     "LLM": [
       {
@@ -89,20 +89,20 @@
         "is_arxiv": false
       },
       {
-        "first_author": "Donghyun Lee",
-        "title": "SpikePool: Event-driven spiking transformer with pooling attention",
-        "abstract": "",
-        "venue": "Neurocomputing",
-        "link": "https://doi.org/10.1016/j.neucom.2026.135763",
-        "published": "2026-11-01",
-        "is_arxiv": false
-      },
-      {
         "first_author": "Huixin Zhan",
         "title": "Auditing the adversarial robustness of genomic foundation models with SafeGenes",
         "abstract": "Genomic foundation models (GFMs) such as evolutionary scale modeling (ESM) are increasingly applied to variant effect prediction in clinical genomics, yet their adversarial robustness remains underexplored. We present SafeGenes, an evaluation framework combining input-space attacks, a discrete single-nucleotide variant (SNV)-reachable HotFlip attack, and a soft-prompt-triggered backdoor. Across cardiomyopathy and arrhythmia datasets, iterative attacks severely degrade discrimination: projected gradient descent (PGD) reduces the area under the curve (AUC) by more than 30 percentage points, and the false-positive rate at 95% sensitivity collapses to nearly 1.0, misclassifying virtually all benign variants as pathogenic. The backdoor selectively elevates the pseudo-log-likelihood ratio (PLLR) scores of benign variants and transfers across ESM architectures. A single population-observed background substitution inverts pathogenicity ranking below chance, lowering the AUC from 0.76 to 0.39, showing that these vulnerabilities are biologically realizable. SafeGenes provides an open auditing framework for adversarial robustness in genomic AI.",
         "venue": "Cell Reports Methods",
         "link": "https://doi.org/10.1016/j.crmeth.2026.101667",
+        "published": "2026-11-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Donghyun Lee",
+        "title": "SpikePool: Event-driven spiking transformer with pooling attention",
+        "abstract": "",
+        "venue": "Neurocomputing",
+        "link": "https://doi.org/10.1016/j.neucom.2026.135763",
         "published": "2026-11-01",
         "is_arxiv": false
       },
@@ -98719,6 +98719,15 @@
     ],
     "Time Series": [
       {
+        "first_author": "Lev V. Takaishvili",
+        "title": "Electronic Bursting Neuron: Design, Equations and Hardware Implementation",
+        "abstract": "Electronic neurons are a keystone for construction of the spiking neural networks which have numerous applications in the fields of neuroprosthetics, artificial memory, intensive calculations etc. A number of concepts of electronic neurons have already been proposed with some of them implemented in hardware. However, new schemes are of significant interest since the existing ones do not meet all requirements: either they are too complex and expensive in realization, or they are not able to demonstrate all demanded regimes, or they do not have an appropriate mathematical description and, therefore, may be investigated only experimentally. In this study, we propose a new design of a bursting electronic neuron constructed as a circuit implementation of the equations of a phase-locked loop system. We start from the phenomenological equations of the original phase-locked loop system, then we adjust and modify these equations to simplify the implementation. We analyze the constructed equations and compare bifurcation mechanisms and possible regimes with those of the original system. Finally, we construct a hardware implementation and map time series of different modes obtained from the experimental device to those of the mathematical model. The resulting circuit is simple in implementation and can be used for description of not only a single neuron, but also small neural circuits.",
+        "venue": "Chaos Theory and Applications",
+        "link": "https://doi.org/10.51537/chaos.1948142",
+        "published": "2026-11-29",
+        "is_arxiv": false
+      },
+      {
         "first_author": "Yaseen Yaseen",
         "title": "Adaptive dimensionality reduction for efficient deep learning on temporal video datasets",
         "abstract": "In the domain of computer vision and its related research fields, especially in temporal data handling, the analysis and processing of high dimensional data is a huge problem. Challenges in deep learning-based high dimension data processing often arise from their variable length sequences and their complex data patterns. As the use of high dimensional data continues to grow, the demand for dimension reduction of complex data is growing rapidly. Dimensionality reduction is the process of reducing a high-dimensional matrix of a dataset into a lower dimension. Standard approaches based on principal component analysis, independent component analysis and others, including simple padding and truncation, can lead to data loss or unwanted computational overhead. To address this issue, we introduce a VidSqeOpt method for dimensionality reduction based on feature extraction which exploits statistical approaches with reduced dimension and optimal length finding. Our method is validated on several benchmark datasets that are based on temporal data with complex dimensionality. Cross comparison with the baseline methods shows that our proposed approach adapts to diverse tasks, achieving up to 2.0% higher accuracy while reducing per-frame processing time by at least 23.7%, down to ≤0.45 seconds.",
@@ -115946,6 +115955,17 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Photocatalytic Water Splitting": [
+      {
+        "first_author": "Jubair Hossan Abir",
+        "title": "Phase-switchable photocatalytic water splitting via a paraelectric–ferroelectric transition in a Zr 2 Ge 2 S 6 monolayer: comprehensive theoretical insights",
+        "abstract": "Photocatalytic water splitting (PWS) is a promising technology for addressing the global energy crisis and producing renewable and clean hydrogen fuel. Although numerous 2D materials have recently been proposed as potential photocatalysts, effective strategies for regulating photocatalytic reactions and improving energy-conversion efficiency remain limited due to performance regulation challenges. Here, using first-principles calculations, we demonstrate that the water-splitting reaction thermodynamics and energy-conversion efficiency of a Zr2Ge2S6 monolayer can be effectively tuned through a paraelectric-ferroelectric phase transition. The Zr2Ge2S6 monolayer exhibits excellent structural stability, favorable mechanical properties, a suitable band gap, optimal band edge positions and broad-spectrum light absorption. Moreover, the ferroelectric phase of Zr2Ge2S6 provides photogenerated holes with a higher oxidation potential and a greater band-edge driving force for the oxygen evolution reaction (OER). Although its photogenerated electrons also possess greater reducing power, the paraelectric phase exhibits more favorable hydrogen evolution reaction (HER) thermodynamics owing to its lower hydrogen adsorption free-energy cost. The solar-to-hydrogen conversion efficiency is also strongly influenced by this phase transition, increasing from 7.71% in the paraelectric phase to 15.31% in the ferroelectric phase because of improved carrier utilization. Our theoretical investigation not only highlights the crucial role of ferroelectric polarization in photocatalytic water splitting but also provides an effective strategy for tuning the photocatalytic properties of 2D ferroelectric materials through ferroelectric switching.",
+        "venue": "RSC Advances",
+        "link": "https://doi.org/10.1039/d6ra09059a",
+        "published": "2026-11-20",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Heavy-Ion Collisions": [
       {
         "first_author": "Luciano M. Abreu",
@@ -116098,17 +116118,6 @@
         "venue": "Chinese Science Bulletin (Chinese Version)",
         "link": "https://doi.org/10.1360/tb-2019-0543",
         "published": "2020-02-20",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Photocatalytic Water Splitting": [
-      {
-        "first_author": "Jubair Hossan Abir",
-        "title": "Phase-switchable photocatalytic water splitting via a paraelectric–ferroelectric transition in a Zr 2 Ge 2 S 6 monolayer: comprehensive theoretical insights",
-        "abstract": "Photocatalytic water splitting (PWS) is a promising technology for addressing the global energy crisis and producing renewable and clean hydrogen fuel. Although numerous 2D materials have recently been proposed as potential photocatalysts, effective strategies for regulating photocatalytic reactions and improving energy-conversion efficiency remain limited due to performance regulation challenges. Here, using first-principles calculations, we demonstrate that the water-splitting reaction thermodynamics and energy-conversion efficiency of a Zr2Ge2S6 monolayer can be effectively tuned through a paraelectric-ferroelectric phase transition. The Zr2Ge2S6 monolayer exhibits excellent structural stability, favorable mechanical properties, a suitable band gap, optimal band edge positions and broad-spectrum light absorption. Moreover, the ferroelectric phase of Zr2Ge2S6 provides photogenerated holes with a higher oxidation potential and a greater band-edge driving force for the oxygen evolution reaction (OER). Although its photogenerated electrons also possess greater reducing power, the paraelectric phase exhibits more favorable hydrogen evolution reaction (HER) thermodynamics owing to its lower hydrogen adsorption free-energy cost. The solar-to-hydrogen conversion efficiency is also strongly influenced by this phase transition, increasing from 7.71% in the paraelectric phase to 15.31% in the ferroelectric phase because of improved carrier utilization. Our theoretical investigation not only highlights the crucial role of ferroelectric polarization in photocatalytic water splitting but also provides an effective strategy for tuning the photocatalytic properties of 2D ferroelectric materials through ferroelectric switching.",
-        "venue": "RSC Advances",
-        "link": "https://doi.org/10.1039/d6ra09059a",
-        "published": "2026-11-20",
         "is_arxiv": false
       }
     ],
@@ -120173,17 +120182,6 @@
         "is_arxiv": true
       }
     ],
-    "Topic: Recent Standard": [
-      {
-        "first_author": "Gabriele Chiodini",
-        "title": "Recent Standard Model QCD results from ATLAS",
-        "abstract": "A selection of recent Standard Model QCD measurements performed by the ATLAS Collaboration at the LHC is presented. The results span both the hard and soft QCD regimes: a measurement of the inclusive dijet production cross-section at √s=13 Tev compared with next-to-next-to-leading-order (NNLO) QCD predictions including electroweak corrections; the observation of double parton scattering (DPS) in same-sign W ± W ± pair production and the resulting extraction of the effective DPS cross-section σ eff; a precision determination of the strong coupling constant α s (m Z) from initial-state soft-gluon radiation in the Drell–Yan process; and the first measurement of charged-particle production in proton–oxygen (p O) collisions at √sNN=9.62 Tev, motivated by ultra-high-energy cosmic-ray air-shower physics.",
-        "venue": "EPJ Web of Conferences",
-        "link": "https://doi.org/10.1051/epjconf/202639401003",
-        "published": "2026-11-10",
-        "is_arxiv": false
-      }
-    ],
     "Generative Models": [
       {
         "first_author": "Martin V. Butz",
@@ -120861,6 +120859,17 @@
         "link": "https://doi.org/10.48550/arxiv.2611.13985",
         "published": "2026-11-10",
         "is_arxiv": true
+      }
+    ],
+    "Topic: Recent Standard": [
+      {
+        "first_author": "Gabriele Chiodini",
+        "title": "Recent Standard Model QCD results from ATLAS",
+        "abstract": "A selection of recent Standard Model QCD measurements performed by the ATLAS Collaboration at the LHC is presented. The results span both the hard and soft QCD regimes: a measurement of the inclusive dijet production cross-section at √s=13 Tev compared with next-to-next-to-leading-order (NNLO) QCD predictions including electroweak corrections; the observation of double parton scattering (DPS) in same-sign W ± W ± pair production and the resulting extraction of the effective DPS cross-section σ eff; a precision determination of the strong coupling constant α s (m Z) from initial-state soft-gluon radiation in the Drell–Yan process; and the first measurement of charged-particle production in proton–oxygen (p O) collisions at √sNN=9.62 Tev, motivated by ultra-high-energy cosmic-ray air-shower physics.",
+        "venue": "EPJ Web of Conferences",
+        "link": "https://doi.org/10.1051/epjconf/202639401003",
+        "published": "2026-11-10",
+        "is_arxiv": false
       }
     ],
     "Topic: Nonlinear Charge Transport": [
@@ -122942,17 +122951,6 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Cell Types Adult": [
-      {
-        "first_author": "Andrew W. Kraft",
-        "title": "Mesoscale molecular architecture of the striatum across cell types and adult aging",
-        "abstract": "The human striatum governs diverse motor, cognitive, and affective behaviors yet lacks the obvious cytoarchitectural boundaries defining functional territories elsewhere in the brain. Using Slide-tags single-nucleus spatial transcriptomics, we profiled 1.1 million cells across 19 postmortem donors to uncover the striatum's spatial organization. These data revealed a consistent subdivision of the striatum into six zones, each defined by molecularly distinct populations of spiny projection neurons (SPNs) and featuring spatially coordinated neuron-astrocyte interaction networks. To determine their structural relevance, we generated a companion mouse spatial atlas that identified four homologous zones that aligned with territories defined by brain-wide afferent projections. Finally, imputing zonal identities onto a 131-donor single-nucleus RNA sequencing (snRNA-seq) cohort revealed that dorsal zones exhibit the greatest age-related transcriptional change and that the expression differences defining zonation attenuate with age. This resource establishes a conserved mesoscale spatial framework for the mammalian striatum, linking single-cell molecular identity to structural connectomics and aging.",
-        "venue": "Cell",
-        "link": "https://doi.org/10.1016/j.cell.2026.10.029",
-        "published": "2026-11-01",
-        "is_arxiv": false
-      }
-    ],
     "Topic: Programs Striatal Spiny": [
       {
         "first_author": "Guohua Yuan",
@@ -122960,6 +122958,17 @@
         "abstract": "",
         "venue": "Cell",
         "link": "https://doi.org/10.1016/j.cell.2026.10.027",
+        "published": "2026-11-01",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Cell Types Adult": [
+      {
+        "first_author": "Andrew W. Kraft",
+        "title": "Mesoscale molecular architecture of the striatum across cell types and adult aging",
+        "abstract": "The human striatum governs diverse motor, cognitive, and affective behaviors yet lacks the obvious cytoarchitectural boundaries defining functional territories elsewhere in the brain. Using Slide-tags single-nucleus spatial transcriptomics, we profiled 1.1 million cells across 19 postmortem donors to uncover the striatum's spatial organization. These data revealed a consistent subdivision of the striatum into six zones, each defined by molecularly distinct populations of spiny projection neurons (SPNs) and featuring spatially coordinated neuron-astrocyte interaction networks. To determine their structural relevance, we generated a companion mouse spatial atlas that identified four homologous zones that aligned with territories defined by brain-wide afferent projections. Finally, imputing zonal identities onto a 131-donor single-nucleus RNA sequencing (snRNA-seq) cohort revealed that dorsal zones exhibit the greatest age-related transcriptional change and that the expression differences defining zonation attenuate with age. This resource establishes a conserved mesoscale spatial framework for the mammalian striatum, linking single-cell molecular identity to structural connectomics and aging.",
+        "venue": "Cell",
+        "link": "https://doi.org/10.1016/j.cell.2026.10.029",
         "published": "2026-11-01",
         "is_arxiv": false
       }
@@ -123546,6 +123555,28 @@
         "link": "https://doi.org/10.1016/j.jhepr.2026.102087",
         "published": "2026-11-01",
         "is_arxiv": false
+      }
+    ],
+    "Topic: Behavioral Policy Differentiation": [
+      {
+        "first_author": "Catherine Rodriquez",
+        "title": "Characterizing Behavioral Policy Differentiation under Aggregation and Credit Assignment in Co-Evolved Spiking Neural Network Ensembles",
+        "abstract": "Spiking neural network ensembles distribute intelligent capabilities across multiple members, enabling the efficiency of smaller models. Prior work has developed approaches to co-evolve these ensembles by optimizing marginal contribution fitness in an evolutionary optimization paradigm to encourage behavioral differentiation among ensemble members, with control tasks especially benefiting from co-evolution strategies. While it was speculated that co-evolution through marginal fitness encourages behavioral policy differentiation in control problems, this had not yet been tested. In this work, we study how credit assignment and ensemble aggregation methods influence member policy differentiation on a variety of standard control problems: CartPole, Acrobot, and MountainCar. For ensemble member credit assignment, we consider marginal and shared contribution fitness. For ensemble aggregation, we consider Winner-Take-All and Mean aggregation. We performed a $2\\times2$ factorial experiment, generating metrics for policy differentiation, action disagreement, and state-action occupancy. We find that marginal contribution credit generally produced more behaviorally differentiated member policies than shared credit under both aggregation methods, with the exception of MountainCar under Mean aggregation. Unexpectedly, we also find that the aggregation technique itself has little effect on influencing differentiation, except on MountainCar where Winner-Take-All reduces it under shared credit but not under marginal credit. Finally, qualitative analysis of individual evolved ensembles reveals intuitive divisions of control among members.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2611.37661v1",
+        "published": "2026-11-27T15:59:48Z",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Pion Pair Source": [
+      {
+        "first_author": "Matyas Molnar",
+        "title": "Fully three-dimensional Lévy femtoscopic analysis of the pion pair source in UrQMD Au + Au collisions using a fast Fourier transform",
+        "abstract": "Measurements of two-pion Bose--Einstein correlations motivate the use of Lévy-stable distributions to describe the non-Gaussian shape of pion emission sources. In this work, we studied like-sign charged pion pairs in 0--10\\% central Au+Au collisions simulated with UrQMD in hadronic cascade mode at fifteen collision energies in the range $\\snn=3$--$27$ GeV. We compared two methods for extracting the Lévy index $α$ and the three radii $\\rout$, $\\rside$, and $\\rlong$. In the direct method, we simultaneously fitted the out, side, and long projections of the pair-separation distribution $D(ρ)$. In the fast Fourier transform (FFT) method, we constructed the quantum-statistical correlation function from the full distribution and fitted it in three dimensions. At fixed transverse mass, both methods yielded an overall decrease in $α$ and an increase in the radii with collision energy. Across the matched bins, the FFT fits gave median reductions of 8\\% in $α$ and 15\\% in $\\rlong$ relative to the $D(ρ)$ fits. The FFT fits also gave a larger $\\rside$, while $\\rout$ was similar in the two analyses. In a separate $D(ρ)$ analysis at 3 GeV, the negative pion pairs tended to give slightly larger $α$ and $\\rlong$ than the positive pairs, with overlapping systematic uncertainties.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2611.37384v1",
+        "published": "2026-11-27T12:50:51Z",
+        "is_arxiv": true
       }
     ],
     "Topic: World Modeling Visual": [
@@ -125021,17 +125052,6 @@
         "link": "https://doi.org/10.1007/s00373-020-02225-1",
         "published": "2020-08-25",
         "is_arxiv": false
-      }
-    ],
-    "Topic: Electronic Neurons": [
-      {
-        "first_author": "Lev V. Takaishvili",
-        "title": "Electronic Bursting Neuron: design, equations and hardware implementation",
-        "abstract": "Electronic neurons are a keystone for construction of the spiking neural networks which have numerous applications in neuroprosthetics, artificial memory, intensive calculations etc. A number of concepts of electronic neurons has been already proposedm with some of them implemented in hardware. However, new schemes are of significant interest since the existing ones do not fit all requirements: either they are too complex and expensive in realization, or they are not able to demonstrate all demanded regimes, or their do not have a appropriate mathematical description and therefore may be investigated only experimentally etc. In this study we propose a new design of bursting electronic neuron constructed as a circuit implementation of the equations of a phase-locked loop system. To succeed, we use a novel hybrid approach: we start from the phenomenological equations providing the demanded, then we adjust and modify these equations to simplify the implementation rather than implementing the biophysical equations into thee hardware directly or writing equations for the already constructed circuit. The resulting circuit is simple in implementation and well matches the underlying equations. It can be used for description of not only a single neuron, but small neural circuits too.",
-        "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2607.02122v1",
-        "published": "2026-07-02T12:59:59Z",
-        "is_arxiv": true
       }
     ],
     "Topic: Scaling Properties Correlator": [
