@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-01T00:38:31.468994+00:00",
+  "generated_at_utc": "2026-12-02T00:33:59.993506+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30656,
+  "total_papers": 30660,
   "categories": {
     "LLM": [
       {
@@ -51,6 +51,15 @@
         "link": "https://arxiv.org/abs/2611.12090v1",
         "published": "2026-11-09T09:08:35Z",
         "is_arxiv": true
+      },
+      {
+        "first_author": "Duzhen Zhang",
+        "title": "Progressive Multimodal Alignment for Continual Instruction Tuning",
+        "abstract": "Multimodal Large Language Models (MLLMs) rely on a projector to align visual representations with the language embedding space, making it central to cross-modal understanding. In Multimodal Continual Instruction Tuning (MCIT), however, shifting visual distributions and evolving instruction semantics cause this shared projector to drift, leading to projector-level forgetting, an issue largely overlooked by methods that focus primarily on the LLM backbone. We introduce Progressive Multimodal Alignment (PMA), a framework that enables the projector to adapt continually while preserving previously learned alignment. PMA detects multimodal distribution shifts via a lightweight representation descriptor and progressively expands projector experts only when needed. An expandable router integrates expert outputs based on multimodal features, while the original pretrained projector is retained as a stable alignment anchor. This progressive mechanism balances stability and plasticity with sub-linear parameter growth and serves as a method-agnostic add-on to existing MCIT approaches. Extensive experiments on two recent MCIT benchmarks demonstrate that mitigating projector-level forgetting yields consistent gains over prior state-of-the-art methods when combined with PMA. Moreover, PMA scales across diverse MLLM backbones, demonstrating robust and broadly applicable MCIT performance. The code is available at https://github.com/BladeDancer957/PMA.",
+        "venue": "ACM International Conference on Multimedia (ACM MM)",
+        "link": "https://doi.org/10.1145/3767308.3836259",
+        "published": "2026-11-09",
+        "is_arxiv": false
       },
       {
         "first_author": "Zecheng Hao",
@@ -19903,6 +19912,15 @@
         "venue": "International Journal for Multidimensional Research Perspectives",
         "link": "https://doi.org/10.61877/ijmrp.v3i7.293",
         "published": "2027-07-25",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Johel Padilla",
+        "title": "A Four-Plane Neuromorphic Operating Architecture Unifying Weight-Free Structural Self-Repair, Core-Death Failover, and Scar-Free Continual Learning",
+        "abstract": "Autonomous neuromorphic processors, chronic brain–computer interfaces (BCIs), and embodied edge agents must simultaneously learn continually across non-stationary environments and heal physical hardware or biological degradation—without supervision during trauma or oracle backups of synaptic weights and axonal delays. Existing continual learning and structural self-repair paradigms fail when coupled on a shared spiking substrate due to the Plasticity–Pathology–Clock Trilemma: (i) pathological disinhibition from severed vetoes or dead interneurons drives un-gated three-factor plasticity to functionally amputate channels in weight space, engraving a permanent Synaptic Scar that corrupts consolidated manifolds even after physical restoration; (ii) legitimate task learning alters baseline spike concordances, blinding static monitors into chronic spurious synaptogenesis; and (iii) synaptic sprouting onto dead somata (n_{1,u†} = 0) is futile. Here we introduce PIO-Cortical-OS, a four-plane neuromorphic operating architecture verified across 12 machine-checked Lean 4.14.0 theorems (CorticalOS.lean, 0 sorry, zero custom axioms) and 50 SHA-256 pre-registered confirmatory seeds (700 total lifecycle runs). Plane 1 pairs Dale-polarised CUSUM, multi-lag polarised Kendall tau_b, and algebraic cancellation telemetry (kappa = C_E / D_E) with a dual-timescale Topological Circuit Breaker. Plane 2 unites surprise-gated three-factor Online EWC with Post-Consolidation Topological Re-Anchoring. Plane 3 detects soma death via 5x64-bit POPCNT = 0 persistence and recruits dormant reserve LIF cores calibrated weight-free by Layer-3 dual concordance-and-rate homeostasis. Plane 4 governs polling via the Discrete Extramental Clock (RECD), compressing somatic scans by 1.68x (0.412 uJ per 102,400-tick lifecycle in 45 nm CMOS—4,543x below dense online FP32 BPTT and 101x below continuous 4-lag matrix scanning). Across five-phase cortical continual learning (2,500 multi-lag synapses) and a closed-loop 2D intracortical neuroprosthesis under progressive gliosis and 45-degree visuomotor rotation, all 8 of 8 pre-registered hypotheses (H1–H8) are confirmed (Holm FWER p_adj = 8.0e-5): PIO-Cortical-OS achieves 0.8688 lifelong accuracy (0.8880 multi-task retention vs. 0.6248 for EWC alone), eliminates 100% of spurious post-drift alarms (0.0 vs. 103.8), rescues 100% of dead somata, and elevates 0-degree washout motor retention from 0.493 (EWC) and 0.822 (un-gated scar) to 0.963 (98.3% of healthy ceiling). Includes the complete reproducible replication archive (Lean 4 proofs, SHA-256 pre-registration manifest, modular pio_cortical_os Python SDK, figure/manuscript generators, and 50-seed CSV/JSON datasets; MIT license for software code, CC BY 4.0 for manuscript and documentation).",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "link": "https://doi.org/10.5281/zenodo.24659393",
+        "published": "2026-11-29",
         "is_arxiv": false
       },
       {
@@ -60289,6 +60307,15 @@
       }
     ],
     "Medical & BCI": [
+      {
+        "first_author": "Lucas Fonseca Müller",
+        "title": "PRISMA 2020 Screening Audit Records and 14-Field Data Extraction Matrix: Approximate Neuromorphic Accelerators for Electrocardiogram Classification",
+        "abstract": "Supplementary dataset and full PRISMA 2020 screening audit records for the systematic literature review \"Hardware-Software Co-Design of Approximate Spiking Neural Networks for ECG Classification\" (Preregistration DOI: 10.17605/OSF.IO/UJXGE). Contents of this repository: tabela_extracao_14campos.csv: Standardized 14-field technical extraction matrix and eight-item methodological quality scores (QA1–QA8) for the 85 included primary studies (60 in Axis A: hardware SNNs for ECG; 25 in Axis B: approximate computing applied to SNNs). triagem_etapa1_titulo_resumo.csv: Complete Stage 1 (title and abstract) screening decisions across all 406 deduplicated records, including inter-rater agreement metrics (κ = 0.8761, PABAK = 0.9024). triagem_etapa2_texto_completo.csv: Complete Stage 2 (full-text) eligibility assessments across 113 retrieved articles, documenting all 29 justified exclusions under criteria EC2–EC4. prisma_flow_oficial.pdf: Official PRISMA 2020 flow diagram summarizing record identification, screening, eligibility, and final inclusion (588 → 406 → 120 → 113 → 84 + 1 via snowballing = 85 studies). README_ADENDO_METODOLOGICO.md: Methodological addendum documenting minor operational refinements relative to the preregistered protocol in accordance with PRISMA 2020 Item 24c.",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "link": "https://doi.org/10.5281/zenodo.24676131",
+        "published": "2026-11-30",
+        "is_arxiv": false
+      },
       {
         "first_author": "Xingchen Yang",
         "title": "Multidimensional motor unit control after paralysing spinal cord injury using non-invasive recordings",
@@ -114519,6 +114546,17 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Pion Emission Source": [
+      {
+        "first_author": "B. E. Aboona",
+        "title": "Tilted geometry of the pion emission source in Au + Au collisions in the beam energy scan at the BNL Relativistic Heavy Ion Collider",
+        "abstract": "We present the first systematic measurement of the tilt of the pion emission source in relativistic Au+Au collisions at center-of-mass energies per nucleon pair, s N N = 7.7, 14.5, 17.3 and 27 GeV, using data from the STAR experiment. The tilt angle and final freeze-out eccentricity are extracted through azimuthally sensitive femtoscopy of identical pion pairs. Our results reveal a strong dependence of the tilt parameter on the pair transverse momentum, indicating that the apparent source geometry is strongly coupled to expansion dynamics. Moreover, we observe a rapid decrease of the tilt magnitude with increasing collision energy, consistent with the emission source approaching longitudinal boost invariance at higher energies. These findings demonstrate that the commonly assumed boost-invariant geometry is insufficient and highlight the necessity of exploring the spatial structure of a tilted source, which is required in hydrodynamic models to reproduce features of the longitudinally expanding system, such as the slope of the directed flow. Comparisons with the UrQMD transport model show that it reproduces the overall energy dependence of the tilt magnitude qualitatively, but not quantitatively.",
+        "venue": "Physical Review C",
+        "link": "https://doi.org/10.1103/zzcf-hysy",
+        "published": "2026-11-30",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Triaxial Shapes Angular": [
       {
         "first_author": "Hadi Mehrabpour",
@@ -115955,17 +115993,6 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Photocatalytic Water Splitting": [
-      {
-        "first_author": "Jubair Hossan Abir",
-        "title": "Phase-switchable photocatalytic water splitting via a paraelectric–ferroelectric transition in a Zr 2 Ge 2 S 6 monolayer: comprehensive theoretical insights",
-        "abstract": "Photocatalytic water splitting (PWS) is a promising technology for addressing the global energy crisis and producing renewable and clean hydrogen fuel. Although numerous 2D materials have recently been proposed as potential photocatalysts, effective strategies for regulating photocatalytic reactions and improving energy-conversion efficiency remain limited due to performance regulation challenges. Here, using first-principles calculations, we demonstrate that the water-splitting reaction thermodynamics and energy-conversion efficiency of a Zr2Ge2S6 monolayer can be effectively tuned through a paraelectric-ferroelectric phase transition. The Zr2Ge2S6 monolayer exhibits excellent structural stability, favorable mechanical properties, a suitable band gap, optimal band edge positions and broad-spectrum light absorption. Moreover, the ferroelectric phase of Zr2Ge2S6 provides photogenerated holes with a higher oxidation potential and a greater band-edge driving force for the oxygen evolution reaction (OER). Although its photogenerated electrons also possess greater reducing power, the paraelectric phase exhibits more favorable hydrogen evolution reaction (HER) thermodynamics owing to its lower hydrogen adsorption free-energy cost. The solar-to-hydrogen conversion efficiency is also strongly influenced by this phase transition, increasing from 7.71% in the paraelectric phase to 15.31% in the ferroelectric phase because of improved carrier utilization. Our theoretical investigation not only highlights the crucial role of ferroelectric polarization in photocatalytic water splitting but also provides an effective strategy for tuning the photocatalytic properties of 2D ferroelectric materials through ferroelectric switching.",
-        "venue": "RSC Advances",
-        "link": "https://doi.org/10.1039/d6ra09059a",
-        "published": "2026-11-20",
-        "is_arxiv": false
-      }
-    ],
     "Topic: Heavy-Ion Collisions": [
       {
         "first_author": "Luciano M. Abreu",
@@ -116118,6 +116145,17 @@
         "venue": "Chinese Science Bulletin (Chinese Version)",
         "link": "https://doi.org/10.1360/tb-2019-0543",
         "published": "2020-02-20",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Photocatalytic Water Splitting": [
+      {
+        "first_author": "Jubair Hossan Abir",
+        "title": "Phase-switchable photocatalytic water splitting via a paraelectric–ferroelectric transition in a Zr 2 Ge 2 S 6 monolayer: comprehensive theoretical insights",
+        "abstract": "Photocatalytic water splitting (PWS) is a promising technology for addressing the global energy crisis and producing renewable and clean hydrogen fuel. Although numerous 2D materials have recently been proposed as potential photocatalysts, effective strategies for regulating photocatalytic reactions and improving energy-conversion efficiency remain limited due to performance regulation challenges. Here, using first-principles calculations, we demonstrate that the water-splitting reaction thermodynamics and energy-conversion efficiency of a Zr2Ge2S6 monolayer can be effectively tuned through a paraelectric-ferroelectric phase transition. The Zr2Ge2S6 monolayer exhibits excellent structural stability, favorable mechanical properties, a suitable band gap, optimal band edge positions and broad-spectrum light absorption. Moreover, the ferroelectric phase of Zr2Ge2S6 provides photogenerated holes with a higher oxidation potential and a greater band-edge driving force for the oxygen evolution reaction (OER). Although its photogenerated electrons also possess greater reducing power, the paraelectric phase exhibits more favorable hydrogen evolution reaction (HER) thermodynamics owing to its lower hydrogen adsorption free-energy cost. The solar-to-hydrogen conversion efficiency is also strongly influenced by this phase transition, increasing from 7.71% in the paraelectric phase to 15.31% in the ferroelectric phase because of improved carrier utilization. Our theoretical investigation not only highlights the crucial role of ferroelectric polarization in photocatalytic water splitting but also provides an effective strategy for tuning the photocatalytic properties of 2D ferroelectric materials through ferroelectric switching.",
+        "venue": "RSC Advances",
+        "link": "https://doi.org/10.1039/d6ra09059a",
+        "published": "2026-11-20",
         "is_arxiv": false
       }
     ],
@@ -120171,6 +120209,26 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Clonal Hematopoiesis": [
+      {
+        "first_author": "Wenli Liu",
+        "title": "TREM2-stimulated, PDGF-dependent macrophage-fibroblast crosstalk induces beneficial plaque remodeling in clonal hematopoiesis",
+        "abstract": "Background In Jak2 V617F clonal hematopoiesis, inflammatory signaling suppresses macrophage TREM2 and promotes features of plaque instability, while therapeutic TREM2 agonism reverses plaque instability by increasing fibroblasts and fibrous cap formation. We tested whether macrophage-derived PDGFB and stromal cell PDGFRα signaling mediate this response. Methods Low allele burden (LAB) Jak2 V617F atherosclerosis models were combined with inducible Pdgfb deletion in CX3CR1-lineage monocytes/macrophages or Pdgfra deletion in Col1a2-lineage fibroblast-enriched stromal cells. Mice were treated with the TREM2 agonist 4D9. Plaque composition, macrophage-fibroblast interactions, and aortic stromal cell populations were analyzed. Human WT and JAK2 V617F iPSC-derived macrophages were used for validation. Results TREM2 activation with 4D9 increased macrophage PDGFB production and promoted fibrous cap formation in LAB Jak2 V617F atherosclerosis. Deletion of Pdgfb in CX3CR1-lineage cells markedly attenuated the 4D9-mediated increase in fibrous cap area and lesional PDGFRα + cells, establishing macrophage-derived PDGFB as a key signal for the stromal response. Consistently, Col1a2-lineage Pdgfra deletion abolished the 4D9-induced fibrous cap response without significantly altering lesion or necrotic core area. Single cell RNA-seq identified increased Fmod + and CD26/Dpp4 + fibroblast populations associated with 4D9 treatment. Fmod + fibroblasts represented an abundant matrix-associated population, whereas CD26 + fibroblasts showed greatest enrichment, prominent extracellular matrix, collagen organization, and matrix-remodeling programs that were enhanced by 4D9 and attenuated by Pdgfra deletion. The stromal response was also associated with reduced macrophage migration-related programs and predicted chemokine communication from CD26 + fibroblasts to macrophages which was verified by macrophage migration studies. Moreover, stromal Pdgfra deletion increased lesional CCR2 + and CCR5 + macrophages. Conclusions In a CH model of inflammatory atherosclerosis, TREM2 activation promotes a macrophage PDGFB-stromal PDGFRα pathway that expands Fmod + and CD26 + fibroblast populations and increases fibrous cap matrix formation. CD26 + fibroblasts impair macrophage chemotaxis in a DPP4-dependent manner, suggesting reciprocal macrophage-fibroblast communication that coordinates matrix remodeling and inflammatory cell trafficking in the plaque. Graphical summary",
+        "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "link": "https://doi.org/10.64898/2026.11.09.765508",
+        "published": "2026-11-11",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Wenli Liu",
+        "title": "Inflammatory crosstalk impairs phagocytic receptors and aggravates atherosclerosis in clonal hematopoiesis in mice",
+        "abstract": "Clonal hematopoiesis (CH) increases inflammasome-linked atherosclerosis, but the mechanisms by which CH mutant cells transmit inflammatory signals to nonmutant cells are largely unknown. To address this question, we transplanted 1.5% Jak2V617F (Jak2VF) bone marrow (BM) cells with 98.5% WT BM cells into hyperlipidemic Ldlr-/- mice. Low-allele-burden (LAB) mice showed accelerated atherosclerosis with increased features of plaque instability, decreased levels of the macrophage phagocytic receptors c-Mer tyrosine kinase (MERTK) and triggering receptor expressed on myeloid cells 2 (TREM2), and increased neutrophil extracellular traps (NETs). These changes were reversed when Jak2VF BM was transplanted with Il1r1-/- BM. LAB mice with noncleavable MERTK in WT BM showed improvements in necrotic core and fibrous cap formation and reduced NETs. An agonistic TREM2 antibody (4D9) markedly increased fibrous caps in both control and LAB mice, eliminating the difference between the groups. Mechanistically, 4D9 increased TREM2+PDGFB+ macrophages and PDGF receptor-α+ fibroblast-like cells in the cap region. TREM2 and PDGFB mRNA levels were positively correlated in human carotid plaques and coexpressed in macrophages. In summary, low frequencies of Jak2VF mutations promoted atherosclerosis via IL-1 signaling from Jak2VF to WT macrophages and neutrophils, promoting cleavage of phagocytic receptors and features of plaque instability. Therapeutic approaches that stabilize MERTK or TREM2 could promote plaque stabilization, especially in CH- and inflammasome-driven atherosclerosis.",
+        "venue": "Journal of Clinical Investigation",
+        "link": "https://doi.org/10.1172/jci182939",
+        "published": "2024-11-12",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Gluon Saturation": [
       {
         "first_author": "Farid Salazar",
@@ -120180,6 +120238,17 @@
         "link": "https://doi.org/10.48550/arxiv.2611.15897",
         "published": "2026-11-11",
         "is_arxiv": true
+      }
+    ],
+    "Topic: Recent Standard": [
+      {
+        "first_author": "Gabriele Chiodini",
+        "title": "Recent Standard Model QCD results from ATLAS",
+        "abstract": "A selection of recent Standard Model QCD measurements performed by the ATLAS Collaboration at the LHC is presented. The results span both the hard and soft QCD regimes: a measurement of the inclusive dijet production cross-section at √s=13 Tev compared with next-to-next-to-leading-order (NNLO) QCD predictions including electroweak corrections; the observation of double parton scattering (DPS) in same-sign W ± W ± pair production and the resulting extraction of the effective DPS cross-section σ eff; a precision determination of the strong coupling constant α s (m Z) from initial-state soft-gluon radiation in the Drell–Yan process; and the first measurement of charged-particle production in proton–oxygen (p O) collisions at √sNN=9.62 Tev, motivated by ultra-high-energy cosmic-ray air-shower physics.",
+        "venue": "EPJ Web of Conferences",
+        "link": "https://doi.org/10.1051/epjconf/202639401003",
+        "published": "2026-11-10",
+        "is_arxiv": false
       }
     ],
     "Generative Models": [
@@ -120859,17 +120928,6 @@
         "link": "https://doi.org/10.48550/arxiv.2611.13985",
         "published": "2026-11-10",
         "is_arxiv": true
-      }
-    ],
-    "Topic: Recent Standard": [
-      {
-        "first_author": "Gabriele Chiodini",
-        "title": "Recent Standard Model QCD results from ATLAS",
-        "abstract": "A selection of recent Standard Model QCD measurements performed by the ATLAS Collaboration at the LHC is presented. The results span both the hard and soft QCD regimes: a measurement of the inclusive dijet production cross-section at √s=13 Tev compared with next-to-next-to-leading-order (NNLO) QCD predictions including electroweak corrections; the observation of double parton scattering (DPS) in same-sign W ± W ± pair production and the resulting extraction of the effective DPS cross-section σ eff; a precision determination of the strong coupling constant α s (m Z) from initial-state soft-gluon radiation in the Drell–Yan process; and the first measurement of charged-particle production in proton–oxygen (p O) collisions at √sNN=9.62 Tev, motivated by ultra-high-energy cosmic-ray air-shower physics.",
-        "venue": "EPJ Web of Conferences",
-        "link": "https://doi.org/10.1051/epjconf/202639401003",
-        "published": "2026-11-10",
-        "is_arxiv": false
       }
     ],
     "Topic: Nonlinear Charge Transport": [
@@ -124077,17 +124135,6 @@
         "link": "https://doi.org/10.48550/arxiv.2610.28408",
         "published": "2026-10-20",
         "is_arxiv": true
-      }
-    ],
-    "Topic: Pion Emission Source": [
-      {
-        "first_author": "B. E. Aboona",
-        "title": "Tilted geometry of the pion emission source in Au+Au collisions in the beam energy scan at the BNL Relativistic Heavy Ion Collider",
-        "abstract": "We present the first systematic measurement of the tilt of the pion emission source in relativistic Au+Au collisions at center-of-mass energies per nucleon pair, $\\sqrt{s_{NN}}$ = 7.7, 14.5, 17.3 and 27 GeV, using data from the STAR experiment. The tilt angle and final freeze-out eccentricity are extracted through azimuthally sensitive femtoscopy of identical pion pairs. Our results reveal a strong dependence of the tilt parameter on the pair transverse momentum, indicating that the apparent source geometry is strongly coupled to expansion dynamics. Moreover, we observe a rapid decrease of the tilt magnitude with increasing collision energy, consistent with the emission source approaching longitudinal boost invariance at higher energies. These findings demonstrate that the commonly assumed boost-invariant geometry is insufficient and highlight the necessity of exploring the spatial structure of a tilted source, which is required in hydrodynamic models to reproduce features of the longitudinally expanding system, such as the slope of the directed flow. Comparisons with the UrQMD transport model show that it reproduces the overall energy dependence of the tilt magnitude qualitatively, but not quantitatively.",
-        "venue": "Physical Review C",
-        "link": "https://doi.org/10.1103/zzcf-hysy",
-        "published": "2026-10-19",
-        "is_arxiv": false
       }
     ],
     "Topic: Baryon Baryon": [
@@ -154312,17 +154359,6 @@
         "venue": "Microelectronics Journal",
         "link": "https://doi.org/10.1016/j.mejo.2024.106482",
         "published": "2024-11-13",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Clonal Hematopoiesis": [
-      {
-        "first_author": "Wenli Liu",
-        "title": "Inflammatory crosstalk impairs phagocytic receptors and aggravates atherosclerosis in clonal hematopoiesis in mice",
-        "abstract": "Clonal hematopoiesis (CH) increases inflammasome-linked atherosclerosis, but the mechanisms by which CH mutant cells transmit inflammatory signals to nonmutant cells are largely unknown. To address this question, we transplanted 1.5% Jak2V617F (Jak2VF) bone marrow (BM) cells with 98.5% WT BM cells into hyperlipidemic Ldlr-/- mice. Low-allele-burden (LAB) mice showed accelerated atherosclerosis with increased features of plaque instability, decreased levels of the macrophage phagocytic receptors c-Mer tyrosine kinase (MERTK) and triggering receptor expressed on myeloid cells 2 (TREM2), and increased neutrophil extracellular traps (NETs). These changes were reversed when Jak2VF BM was transplanted with Il1r1-/- BM. LAB mice with noncleavable MERTK in WT BM showed improvements in necrotic core and fibrous cap formation and reduced NETs. An agonistic TREM2 antibody (4D9) markedly increased fibrous caps in both control and LAB mice, eliminating the difference between the groups. Mechanistically, 4D9 increased TREM2+PDGFB+ macrophages and PDGF receptor-α+ fibroblast-like cells in the cap region. TREM2 and PDGFB mRNA levels were positively correlated in human carotid plaques and coexpressed in macrophages. In summary, low frequencies of Jak2VF mutations promoted atherosclerosis via IL-1 signaling from Jak2VF to WT macrophages and neutrophils, promoting cleavage of phagocytic receptors and features of plaque instability. Therapeutic approaches that stabilize MERTK or TREM2 could promote plaque stabilization, especially in CH- and inflammasome-driven atherosclerosis.",
-        "venue": "Journal of Clinical Investigation",
-        "link": "https://doi.org/10.1172/jci182939",
-        "published": "2024-11-12",
         "is_arxiv": false
       }
     ],
