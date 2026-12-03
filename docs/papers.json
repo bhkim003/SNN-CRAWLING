@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-02T00:33:59.993506+00:00",
+  "generated_at_utc": "2026-12-03T00:36:09.683852+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30660,
+  "total_papers": 30682,
   "categories": {
     "LLM": [
       {
@@ -15,6 +15,60 @@
         "link": "https://doi.org/10.1145/3845814.3850063",
         "published": "2027-04-10",
         "is_arxiv": false
+      },
+      {
+        "first_author": "Xiubo Liang",
+        "title": "NeuroInk: Retinomorphic Spiking Sequence Modeling for Handwritten Text Recognition",
+        "abstract": "Static-input Spiking Neural Networks (SNNs) commonly create temporal dynamics by repeating the same image over multiple timesteps. For handwritten text recognition, however, this convention is input-redundant: the image contains no native event stream, while recognition depends on faint stroke fragments, degraded ink boundaries, and monotonic left-to-right alignment. We introduce NeuroInk, a retinomorphic spike-oriented recognizer that converts static handwriting into a low-timestep sequence of temporally ordered ink evidence. Instead of replaying identical frames, NeuroInk performs temporal ink transduction with quantized gates and positive gate-delta current modulation, decomposing each text-line image into coarse stroke-mass support and fine stroke-boundary evidence. The resulting evidence sequence is injected as time-varying currents into an adaptive spiking visual hierarchy, where high-frequency enhancement and mid-level detail reinjection are used to preserve fine ink structures during spiking propagation. For Connectionist Temporal Classification (CTC) decoding, two-dimensional spiking maps are read out as width-wise columnar sequences and processed by CTC-aligned association circuits that combine local horizontal context, global association, and selective trace memory. On the LAM benchmark, NeuroInk achieves a character error rate (CER) of 2.4% on the validation split and 2.6% on the test split using only two timesteps and greedy CTC decoding, without an external language model or lexicon. These results support the view that static-input SNN sequence recognition can benefit from co-designing sensory temporalization, spiking visual abstraction, and monotonic sequence association.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.01648v1",
+        "published": "2026-12-01T12:07:20Z",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Aref Ghoreishee",
+        "title": "Spike and Stop Early: Neuromorphic-Friendly End-to-End Driving with Risk-Aware Adaptive Ticks",
+        "abstract": "Camera-LiDAR fusion transformers run at every control cycle in end-to-end autonomous driving, where onboard compute energy is limited. Spiking neural networks can reduce energy use on neuromorphic hardware by replacing multiply-accumulate operations with sparse accumulations. However, fixed-tick spiking transformers use the same number of synchronous updates for every frame, whether the road ahead is empty or a vehicle cuts in. We present SpikeFuser, a spiking camera-LiDAR fusion transformer for end-to-end driving, and evaluate it in closed loop. Its encoders, multi-scale fusion transformers, and perception decoders are spike-driven. Its attention mechanism replaces softmax with base-2 weights derived from integer spike scores and requires no exponential operations, divisions, or layer normalization. SpikeFuser also adapts the number of ticks per frame without retraining its backbone. An exit head reads the frozen backbone after two of four ticks. A geometric rule uses the planned path and the controller's brake decision to determine whether to run the remaining two ticks. On the CARLA Longest6 benchmark, the four-tick model achieves a driving score of 44.8 at an estimated 28.4 mJ per frame, using about 18% of the compute energy of its dense counterpart. Its driving score is comparable to that of the released TransFuser checkpoint evaluated in the same pipeline (42.0) and to the reported TransFuser scores (42.5 for a single model and 47.3 +/- 5.7 for an ensemble). Adaptive ticks reduce estimated compute energy by a further 27% while achieving a driving score of 44.1. Code is available at https://github.com/Aref7792/Spikefuser.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.00943v1",
+        "published": "2026-12-01T04:35:10Z",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Yongchang Gao",
+        "title": "SpikeEEGNet: Spike-Driven Masked Autoencoder for Efficient EEG Modeling",
+        "abstract": "Electroencephalography (EEG) reflects the dynamics of underlying neuronal activity. However, most EEG decoding methods rely on artificial neural networks (ANNs), which use dense, continuous-valued computations that differ fundamentally from the discrete, spike-driven (0/1) communication of biological neural systems. Spiking neural networks (SNNs) provide a biologically inspired alternative by modeling spike timing explicitly, offering fine-grained spatiotemporal processing and potential advantages for transient EEG event prediction and brain-state classification. Nevertheless, their sparse spike representations can constrain feature expressiveness. To address this challenge, we propose SpikeEEGNet, a highly efficient SNN framework coupled with a self-supervised spike-driven masked autoencoder (SMAE) pretraining paradigm. By reconstructing randomly tube-masked EEG signals, the model learns robust spatiotemporal representations from unlabeled data and supports efficient downstream fine-tuning and personalized clinical adaptation. Experiments on five datasets, including three motor-imagery benchmarks and two early seizure-prediction cohorts--one of which is a private clinical cohort comprising 20 subjects--show that SpikeEEGNet consistently matches or surpasses state-of-the-art (SOTA) ANN-based methods. It achieves an ultra-low inference latency of $19.9\\,μ\\text{s}$, less than 10\\% of that of recent Transformer-based ANNs, while attaining SOTA accuracy of 76.8\\% on the large-scale OpenBMI dataset. In the challenging early seizure prediction task on our private clinical cohort, SpikeEEGNet achieves the highest AUROC of 0.734 and improves sensitivity to 67.8\\%, demonstrating its potential for efficient clinical EEG monitoring.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2611.39745v1",
+        "published": "2026-11-29T15:08:21Z",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Hyunseok Oh",
+        "title": "SpikeBill: An Open Cost Simulator for Large Spiking Neural Networks on Multi-Chip Neuromorphic Systems",
+        "abstract": "Spiking neural network (SNN) papers report energy as operation counts times 45 nm per-operation energies, which leaves out weight-memory reads, spike routing, step synchronisation and static power. We present SpikeBill, an open simulator of SNN energy and latency on multi-chip neuromorphic systems; its inputs are the model, its firing rates and a chip file whose values carry sources and, where uncertain, ranges. Summing expected event counts over a core-and-chip mapping instead of simulating spikes, it handles $3.35\\times10^{8}$ neurons on 1406 chips in three minutes. On held-out Loihi 1 workloads it matches the event-level simulator SANA-FE within 0.25% in energy; we have no silicon measurements, and our Loihi 2 energies rest on one calibration workload. An estimate from event counts on the fewest chips is 2$\\times$ low in energy for a spiking vision transformer whose weight copies spread it over 16$\\times$ more chips. Three published spiking transformers would cost at least 10-26$\\times$ their reported 45 nm estimates on Loihi 2 under the most favourable assumptions (30-78$\\times$ at nominal values), mostly because each synaptic event reads its weight from on-chip memory. Firing rates from a training framework raise a convolutional SNN's estimated energy by up to 80% over chip semantics. We release the simulator, chip files, reference models and a minimal reporting practice for SNN energy.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2611.39354v1",
+        "published": "2026-11-29T05:19:32Z",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Dalton Diez",
+        "title": "SpikeToken: Learning Subword Vocabularies and Tokenizing Bytes with Spiking Networks",
+        "abstract": "Neuromorphic language models have recently garnered attention as a way to improve the efficiency of generative language modeling. These models require tokenization algorithms to convert incoming bytes to tokens; however, most use conventional software tokenizers to perform this task outside of the neuromorphic pipeline. In this work, we introduce SpikeToken, a tokenizer that uses spike dynamics to learn subword vocabularies and segment bytes into tokens. During learning, local synaptic plasticity tracks the frequency of adjacent token pairs. The synaptic strengths determine how pairs are merged into token neurons. During inference, the frozen recurrent network performs spike-based tokenization using these learned synaptic routes. Evaluation on $\\sim$1 MB of English-Spanish training text shows that SpikeToken shared 65,502 of 65,536 token spellings (99.95%) with standard byte-pair encoding (BPE). On all eight vocabulary sizes from 512 to 65,536, SpikeToken reconstructed all 596 held-out documents in our test corpus, byte for byte. We also verified that SpikeToken performs inference tokenization in Lava's Loihi 2 simulator, the SpiNNaker2 SDK simulator, and on a physical Teensy 4.0 board running the Lacuna C runtime. Overall, tokenization is a critical component of language modeling and SpikeToken narrows the gap towards an end-to-end neuromorphic solution. However, we emphasize that current neuromorphic hardware is insufficient for practical-scale language modeling, with or without spiking tokenization. As such, our work is forward-looking, and because SpikeToken scales with vocabulary size rather than model size, it is well positioned for future neuromorphic language models.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2611.39140v1",
+        "published": "2026-11-28T22:53:29Z",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Xiaoli Liu",
+        "title": "Temporal Predictive Coding for Training-Free ANN-to-SNN Conversion",
+        "abstract": "Spiking neural networks (SNNs) hold considerable promise owing to their low power consumption. Converting artificial neural networks (ANNs) into spiking counterparts provides an effective route to high-performance SNNs. However, the rate-coding schemes employed by many existing conversion methods necessitate more time steps than directly trained SNNs, resulting in increased energy consumption. In this work, we propose a brain-inspired Temporal Predictive Coding (TPC) framework for ANN-to-SNN conversion. TPC leverages temporal dynamics to predict the current state of neurons and treats discrete spikes purely as corrections to prediction errors. This approach improves the network's conversion accuracy and significantly reduces the required time-steps. Furthermore, we theoretically analyze the expected conversion error and derive the optimal analytical decision boundary for multi-threshold quantization. Based on this analysis, we incorporate a damping control mechanism to prevent error accumulation in deep networks. Experimental results across vision (CNNs and Transformers), language (BERT) and multimodal (Vision-Language Models) tasks demonstrate that the proposed TPC framework significantly improves accuracy while reducing time-steps and energy consumption, achieving state-of-the-art performance.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2611.39006v1",
+        "published": "2026-11-28T17:46:05Z",
+        "is_arxiv": true
       },
       {
         "first_author": "Shanmuga Venkatachalam",
@@ -6409,6 +6463,15 @@
     ],
     "Object Detection": [
       {
+        "first_author": "Yuxuan Hou",
+        "title": "SNN-STEM: Towards High-Performance Aerial Object Detection with Frequency-Enhanced Spiking Neural Networks",
+        "abstract": "Object detection from unmanned aerial vehicles (UAVs) is an important task in edge intelligence, but UAVs' endurance is severely limited by the high energy consumption of conventional Artificial Neural Networks (ANNs). While Spiking Neural Networks (SNNs) offer a promising, energy-efficient alternative, an accuracy gap remains in complex aerial scenes. In this paper, we identify that this gap may derive from the intrinsic frequency-domain properties of spiking neurons: they act as a temporal low-pass filter, attenuating high-frequency information crucial for encoding precision, and as a spatial \"low-cut\" filter, eroding low-frequency components vital for representing prevalent small objects in aerial imagery. To overcome these challenges, we propose SNN-STEM: spatial and temporal enhancement modules. Our temporal module enriches input with multi-frequency cues via a novel RGB-F encoding, while our spatial module supplements attenuated low-frequency signals using a frequency-aware shortcut. Extensive experiments on the VisDrone and VHR-10 datasets demonstrate that SNN-STEM consistently boosts the performance of state-of-the-art SNN detectors with minimal overheads. In particular, the enhanced SpikeYOLO models improve both mAP50 and mAP50:95 on VHR-10, supporting the effectiveness of SNN-STEM for high-performance, energy-efficient aerial object detection.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2611.41219v1",
+        "published": "2026-11-30T13:56:51Z",
+        "is_arxiv": true
+      },
+      {
         "first_author": "Leonardo E. S. Tavares",
         "title": "Recognition of auditory objects from continuous and ultra-sparse spike streams in neuromorphic devices",
         "abstract": "Energy consumption is a major concern for modern artificial intelligence (AI) applications. The brain is thought to achieve energy-efficient computation through sparse coding schemes. By emulating the spiking dynamics of the brain, neuromorphic chips hold the potential to realize energy-efficient AI. In this work, we use birdsong to demonstrate that auditory object recognition can be achieved using ultra-sparse coding. Feature-detecting neurons tuned to short temporal features ($\\sim$37 ms), sampled from exemplar syllables, transform continuous auditory signals into streams of ultra-sparse spikes that mark the onsets and offsets of features within the signal. Spike patterns elicited by the exemplars are stored as templates. During recognition, template matching is performed using axonal delays between feature-detecting and template-detecting neurons. Recognition is further enhanced by an additional group of specialized binary neurons trained to discriminate between syllable categories with subtle differences. When tested on Bengalese finch songs, our approach achieved error rates below 5% using 10 to 40 exemplars per syllable type. We then implemented this recognition algorithm using spiking neural networks on Intel's neuromorphic chip, Loihi, and found that response latencies remain constant (approximately 17 ms per syllable), regardless of the number of templates used. Our results demonstrate the potential of neuromorphic chips for low-latency, low-energy recognition of complex sounds, including speech.",
@@ -11731,6 +11794,24 @@
       }
     ],
     "Event-based Vision": [
+      {
+        "first_author": "Rayane Rocha",
+        "title": "Talk to look: Modulating spiking-based visual attention through keyword spotting on FPGA",
+        "abstract": "Selective visual attention allows biological systems to process only behaviorally relevant regions of a scene, combining stimulus-driven saliency with goal-directed control. Spiking models of visual attention based on perceptual grouping compute stimulus-driven saliency efficiently from event-based data, but have so far remained purely bottom-up. We present a bio-inspired system in which spoken directional keywords steer spiking-based visual attention. Keywords are recognized from the events of a neuromorphic auditory sensor by a graph neural network on an FPGA, with an end-to-end latency of 62 μs and an estimated power consumption below 0.5 W. The network is trained on SpeechEnergy, our voice-range spiking version of the Google Speech Commands dataset, which reduces the event rate by 77%. Following principles of human attention, each direction word shifts attention towards the indicated side until it lands on an object, without prior knowledge of its location, and the object is then maintained by a multiplicative attention field. The system was evaluated on simulated, monitor-recorded and real-world event data, with written, recorded and live spoken commands. With written commands and without clutter, attention reached the nearest object in the commanded direction in 98.4-100% of steps (90.7% in cluttered real scenes). With keywords recognized by the FPGA, it reached the instructed object in 74.7-83.6% of steps without clutter, and still settled on an object in nearly every step. These results demonstrate a compact, efficient bio-inspired system that brings top-down, language-driven guidance to visual attention for robotic systems.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.02074v1",
+        "published": "2026-12-01T15:43:22Z",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Lorenzo Capuano",
+        "title": "SPARC: Task-Free Class-Incremental Learning for Deep Spiking Neural Networks under a Local Rule",
+        "abstract": "On-device continual learning in deep SNNs must address catastrophic forgetting while relying on neuromorphic-compatible local learning rules. We present SPARC, a task-free class-incremental framework that combines one-bit latent replay with TESS local learning algorithm. SPARC aligns per-task partitions of trainable channels and TESS's fixed feedback/readout matrix, protecting prior knowledge while retaining a single global classifier over all observed classes. Layer-local readouts further reduce adaptation to one trainable convolutional layer, allowing the remaining pretrained tail to be discarded. Across four benchmarks with a frozen out-of-distribution VGG-9 backbone, SPARC's peak training memory is constant in the number of timesteps, where BPTT's grows linearly with them, and each update costs 12x fewer synaptic operations than BPTT. The saving against BPTT-based methods is already significant on static images (2.3x at T=6) and decisive on the long event sequences that motivate event-based sensing (15.5x at T=60). Despite that lower cost, SPARC achieves 1.8-3.3 pp higher accuracy than plain Latent Replay (LR), showing the gain is not merely a memory-saving trade-off.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2611.38823v1",
+        "published": "2026-11-28T13:37:13Z",
+        "is_arxiv": true
+      },
       {
         "first_author": "Guillem Fustier-Castillo",
         "title": "Real-time neuromorphic audio and vision perception for autonomous robotic applications: Integration and experimental evaluation on a rover platform",
@@ -20002,6 +20083,15 @@
         "venue": "ACM International Conference on Multimedia (ACM MM)",
         "link": "https://doi.org/10.1145/3767308.3835971",
         "published": "2026-11-09",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Taotao Su",
+        "title": "Self‐Assembly and Humidity‐Adaptive Memristive Behavior of Benzophosphole Nanohoops",
+        "abstract": "Controlling the condensed‐state properties of π‐conjugated macrocycles via molecular structure remains a fundamental challenge in supramolecular chemistry. Here, we report benzophosphole‐embedded nanohoops as a heteroatom‐doped platform where spatial configuration (exo vs. endo) directly governs molecular conformation, self‐assembly, and electronic function. The endo ‐nanohoop adopts a unique outward‐facing conformer that assembles into discrete tetrameric cage‐like assemblies stabilized by cooperative P═O···H 2 O interactions, which further evolve into hierarchical hollow nanobowl architectures exhibiting aggregation‐induced emission enhancement (AIEE). This differentiation generates distinct hydration microenvironments that correlate with divergent memristive behaviors. The exo ‐analogues exhibit highly uniform volatile threshold switching arising from transient ion migration dynamics, enabling physical reservoir computing. In contrast, the endo ‐framework possesses a distinct hydration microenvironment and exhibits robust analog non‐volatile memory behavior. Available evidence suggests a possible mechanism in which water acts as structural nodes that bridge Ag clusters and coordinate ion transport with filament stability, thereby enabling non‐volatile memristive behavior. Leveraging the humidity‐dependent switching characteristics of the exo system, we further demonstrate a humidity‑sensitive resistive switching capable of real‐time and noise‐resistant respiratory monitoring. These findings establish a direct correlation between molecular structure, water confinement, and adaptive electronic functionality, providing a supramolecular strategy for designing intelligent organic memristive materials and sensing‐memory integrated hardware.",
+        "venue": "Advanced Functional Materials",
+        "link": "https://doi.org/10.1002/adfm.79561",
+        "published": "2026-11-07",
         "is_arxiv": false
       },
       {
@@ -48325,9 +48415,9 @@
       {
         "first_author": "Michalis Pagkalos",
         "title": "Decoupling the clocks of learning and computing in spiking neural networks",
-        "abstract": "Biological intelligence thrives on minimal power despite its noisy, imperfect components, with neurons that communicate through voltage spikes. Brain-inspired computing seeks to bring such efficiency to real devices, which requires training methods tailored to them. The standard way to train spiking neural networks, backpropagation through time, computes weight updates through every step of a simulated device, so faithful or long simulations can make training costly and unstable. Here we show that spiking networks can learn reliably and efficiently by decoupling the clock of learning from that of computing. Our method, ChronoProp, calculates weight updates from each neuron's spike counts in fixed time bins using its measured input-output function. Compared with backpropagation through time, ChronoProp reaches similar accuracy in image classification, with about 3 times less training time and 20 times less memory at the finest timestep tested, and up to 10 times fewer spikes. On spoken-word benchmarks, ChronoProp is far more accurate in recurrent networks at fine timesteps, and with simple, hardware-compatible techniques it approaches the best published models. These networks also tolerate simulated hardware defects and limitations better than those trained with backpropagation through time. Therefore, ChronoProp enables stable and efficient training in simulations close to the continuous time of analog hardware.",
+        "abstract": "Biological intelligence thrives on minimal power despite its noisy, imperfect components, with neurons that communicate through voltage spikes. Brain-inspired computing seeks to bring such efficiency to real devices, which requires training methods tailored to them. The standard way to train spiking neural networks, backpropagation through time, computes weight updates through every step of a simulated device, so faithful or long simulations can make training costly and unstable. Here we show that spiking networks can learn reliably and efficiently by decoupling the clock of learning from that of computing. Our method, ChronoProp, calculates weight updates from each neuron's spike counts in fixed time bins using its measured input-output function. Compared with backpropagation through time, ChronoProp reaches similar accuracy in image classification, with about 3 times less training time and 20 times less memory at the finest timestep tested, and up to 10 times fewer spikes. On spoken-word benchmarks, ChronoProp is far more accurate than backpropagation through time in recurrent networks at fine timesteps, and with simple, hardware-compatible techniques it approaches the best published models. These networks also tolerate simulated hardware defects and limitations better than those trained with backpropagation through time. Therefore, ChronoProp enables stable and efficient training in simulations close to the continuous time of analog hardware.",
         "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2611.34381v1",
+        "link": "https://arxiv.org/abs/2611.34381v2",
         "published": "2026-11-25T13:45:07Z",
         "is_arxiv": true
       },
@@ -60317,6 +60407,15 @@
         "is_arxiv": false
       },
       {
+        "first_author": "Ivan Kipelkin",
+        "title": "Material-Timescale Matching in Memristive Spiking Neural Networks for Continual Myoelectric Decoding",
+        "abstract": "Objective. Surface electromyographic decoders operate under persistent non-stationarity caused by changes in electrode placement, muscle recruitment, fatigue, and recording conditions. We investigated whether memristive synaptic memory should be matched to the timescale of input distribution changes. Approach. Six literature-constrained organic and inorganic memristive synapse models were implemented in the same feedforward spiking neural network and evaluated on the ten-session NinaPro DB6 dataset using chronological continual adaptation. Device-specific programming, relaxation, and retention were preserved. Synaptic memory and controlled surface electromyographic drift were then varied independently over a nine-by-nine timescale grid and compared through their relative memory-to-drift timescale. A hybrid synapse combining fast Ioannou and persistent Sahu device dynamics was evaluated similarly. Main results. Stationary decoding accuracy did not predict continual-learning behavior. Continual-learning balanced accuracy formed a broad maximum when synaptic memory and input drift occurred on comparable timescales, reaching approximately 0.565 when memory was slightly faster than the drift process. A model based on the relative memory-to-drift timescale achieved a leave-one-participant-out root-mean-square error of 0.0154, compared with 0.0328 and 0.0327 for models based on memory and drift timescales alone. The hybrid synapse increased continual-learning balanced accuracy to 0.516, compared with 0.439 for Ioannou and 0.459 for Sahu, while reducing forgetting relative to the fast component. Significance. These results identify memory-to-drift timescale matching as a useful device-level design variable for continual myoelectric decoding. Combining fast and persistent physical memory can shift the stability-plasticity trade-off, although at increased hardware and programming cost.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2611.39011v1",
+        "published": "2026-11-28T17:54:08Z",
+        "is_arxiv": true
+      },
+      {
         "first_author": "Xingchen Yang",
         "title": "Multidimensional motor unit control after paralysing spinal cord injury using non-invasive recordings",
         "abstract": "Spinal cord injury results in profound motor impairment, which affects approximately 20 million people worldwide. Regaining hand use is one of their highest priorities. Interestingly, even severely affected individuals can still use spared connections to generate detectable activity (measured with electromyography) in their paralysed muscles when attempting to perform a movement. Here we asked whether participants with no hand function due to a cervical spinal cord injury could still control the activity of motor units from paralysed muscles, which we detected using high-density surface electromyographic recordings. Participants could readily control their motor units to accurately perform three different one-dimensional tracking tasks that imposed different control requirements, with performance plateauing after a few days of practice. Moreover, this accurate control readily transferred to a two-dimensional cursor navigation task, allowing participants to play a series of one-dimensional ('Pong') and two-dimensional ('Snake') games and to navigate a virtual wheelchair using three independent control signals. This robust performance was achieved despite the presence of spasticity, and even in one participant who had a motor complete injury. These findings demonstrate the promise of non-invasive motor unit recordings for restoring hand function and suggest potential avenues for rehabilitation after paralysis.",
@@ -71145,6 +71244,15 @@
       }
     ],
     "Robotics & Control": [
+      {
+        "first_author": "Guoying Sun",
+        "title": "SpikeFlowVLA: Vision-Language-Action Modeling with Logic-Gated Spiking Flow Matching",
+        "abstract": "Vision-language-action (VLA) models advance general robotic manipulation by integrating multimodal understanding with action generation. Flow matching action heads improve action prediction performance, while their repeated dense computations impose substantial computational and energy overhead on edge devices. Spiking-based methods alleviate this issue through event-driven discrete computation. However, they often rely on multi-valued representations to balance energy efficiency and information preservation, limiting their potential for further energy savings. In this paper, we explore the potential of the binary spiking network for velocity prediction in flow matching, propose SpikeFlowVLA, which combines a lightweight architecture with logical residual connections to further reduce computational cost and power consumption compared with multi-valued SNNs. To address information retention under binary representations, we design a gated suppressive residual (GSR) module, which preserves shortcut pathways while learning to selectively suppress responses, replacing residual amplitude accumulation with sparse binary transmission. Through this selective fusion, GSR reduces arithmetic energy by 95.15% compared with a dense counterpart and by 69.57% compared with additive fusion in multi-valued SNNs. Beyond energy efficiency, SpikeFlowVLA further achieves superior performance, with success rates of 97.2% on LIBERO, 75.2% on a five-task RoboCasa365 subset, and 85.0% across four real-world humanoid manipulation tasks, outperforming both continuous-valued and spiking baselines.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.00997v1",
+        "published": "2026-12-01T05:24:49Z",
+        "is_arxiv": true
+      },
       {
         "first_author": "Mingquan Liu",
         "title": "Spiking World-Action Models for Robotic Manipulation",
@@ -94994,6 +95102,15 @@
     ],
     "Reinforcement Learning": [
       {
+        "first_author": "Vasileios Kouvakis",
+        "title": "Liquid Reinforcement Learning-Based Beamtracking in RIS-empowered Wireless Networks",
+        "abstract": "The temporal, non-stationary nature of mobile wireless channels, constrained by energy and latency requirements RIS controllers, constitute a paradigm shift from conventional artificial neural networks towards brain-inspired models that natively process time-varying signals. In this paper, we leverage liquid neural networks (LNNs) and spiking neural networks (SNNs) to establish a reinforcement learning (RL) framework that performs predictive beam tracking of reconfigurable intelligent surfaces (RISs) in dynamic wireless environments. The proposed framework formulates RIS phase adaptation as onestep-ahead predictive control, in which the actor observes only the recent trajectory of a mobile user and is scored at the position the user reaches next. A systematic and fair evaluation methodology is established based on ray-tracing end-to-end simulation of a dynamic urban environment. The comparative analysis isolates the impact of LNN, SNN and conventional artificial neural network (ANN) actors under identical environments, critics, and training algorithms. The results reveal that the discrete spiking behavior of SNNs and the feed-forward ANN baseline fall short of the continuous-time dynamics of LNNs, which consistently achieve higher coverage robustness in combination with higher data rate compared to their SNN and ANN counterparts.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.01265v1",
+        "published": "2026-12-01T08:34:53Z",
+        "is_arxiv": true
+      },
+      {
         "first_author": "Mikhail V. Kiselev",
         "title": "Toward a Purely Spiking Implementation of Model-Based Reinforcement Learning",
         "abstract": "",
@@ -105340,6 +105457,15 @@
     ],
     "Model Compression": [
       {
+        "first_author": "Johel Padilla",
+        "title": "Weight-Free and Delay-Blind Structural Self-Repair in Heterogeneous Excitatory–Inhibitory Spiking Networks: Empirical-Bayes Concordance, Multi-Lag Edge Localisation, and the Polysynaptic Hierarchy Principle",
+        "abstract": "Previous ordinal structural self-repair controllers in spiking neural networks relied on two strong engineering assumptions: uniform single-step synaptic transmission (l = 1) and an oracle reinstatement switch restoring exact pre-lesion weight magnitudes |w_base|. Simultaneously, our preceding pre-registered study (10.5281/zenodo.24570193) uncovered a finite-window Wald duality between Somers' d and Kendall's tau_b, leaving open whether Empirical-Bayes relative concordance outperforms symmetric tau_b when sparse recurrent background, phasic working-memory, and high-rate tonic coincidence inputs coexist across unknown axonal conduction delays l* in {1, ..., L}. Here we eliminate both hardware assumptions via a three-layer weight-free, delay-blind self-repair architecture evaluated in 2,500-synapse recurrent 80/20 excitatory–inhibitory (E–I) cortical micro-column networks (l* in {1, 2, 3, 4}, continuous sinusoidal rate drift). First, we prove nine Stage-1 theorems in Lean 4.14.0 (0 sorry): conjugate Beta-Binomial Empirical-Bayes concordance d_BB(nu) suppresses single-spike background variance >390x while remaining strictly invariant to postsynaptic rate shifts; Wald-gated relative d_BB uniquely resolves a four-input single-neuron double dissociation where both raw Somers' d and symmetric tau_b fail; polarity-aligned baseline concordance strictly peaks at physical delay l* under autocorrelated spike trains; and allocating a generic standby synapse (g_0 = 0.15) governed by observability-weighted concordance-target plasticity contracts geometrically to unknown |w_base| on severed edges while self-pruning to 0 on intact false-positive edges. Across 50 cryptographically locked confirmatory seeds (4 tonic excitatory + 4 phasic excitatory + 4 feedforward inhibitory synapses severed at trial 3,000; B = 100,000 paired sign-flip permutations, Holm FWER alpha = 0.05; MANIFEST.sha256 frozen strictly on disjoint tuning seeds 1001–1010 prior to running seeds 1–50), four architectural contrasts (H3–H6) are decisively confirmed (p_Holm = 6.0e-5): our pre-registered three-layer controller (H-EB-3L) outperforms fixed lag-1 tau_b (which achieves 0% tonic recall), uncalibrated standby reconnection (g_0 = 0.15, +0.0486 accuracy, slashing relative weight error from 85.2% to 30.8%), Turrigiano homeostatic synaptic scaling (+0.0416), and random targeting (+0.0267), with 100% baseline delay-peak identification and 2,481x fewer pairwise evaluations than global 4-lag scanning. Crucially, however, H1–H2 are refuted: inside the identical three-layer weight-free architecture, multi-lag polarised Kendall tau_b (H-tau_b-ML + Layer 3) surpasses H-EB-3L in first-12 exact (edge, delay) precision (0.305 vs. 0.118), restored pathways (7.82/12 vs. 6.22/12), weight error (26.8%), and steady-state accuracy (0.9322 vs. 0.9343 intact ceiling — 98.8% deficit recovery at a 3,332x operation cut). Post-hoc formalization in Lean 4 (PolysynapticHierarchy.lean) proves why: in recurrent multi-column circuits, silencing v* collapses relative ratios (d_bar - 0)/d_bar -> 1 equally on direct monosynaptic drivers and task-comodulated polysynaptic bystanders, whereas additive multi-lag Delta tau_b preserves the full monosynaptic-to-polysynaptic margin. Companion archive includes full Python source, 450-row confirmatory CSV, vector figures, LaTeX source, SHA-256 manifests, and 12 machine-checked Lean 4.14.0 theorems (0 sorry). Code and formal proofs are licensed under MIT; manuscript, figures, and datasets are licensed under CC BY 4.0.",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "link": "https://doi.org/10.5281/zenodo.24605262",
+        "published": "2026-11-27",
+        "is_arxiv": false
+      },
+      {
         "first_author": "Haitian Wang",
         "title": "Quantization-Aware Neuromorphic Architecture for Skin Lesion Classification on Resource-Constrained Devices",
         "abstract": "",
@@ -113205,6 +113331,24 @@
     ],
     "Datasets & Benchmarks": [
       {
+        "first_author": "Michalis Pagkalos",
+        "title": "ChronoProp: results of every run and trained networks behind \"Decoupling the clocks of learning and computing in spiking neural networks\"",
+        "abstract": "Data behind the figures of Decoupling the clocks of learning and computing in spiking neural networks (Pagkalos & Poirazi). Code: https://github.com/Poirazi-Lab/chronoprop chronoprop_paper_figN.zip (one per figure: Figs. 2–6 and Supplementary Fig. 7) hold one results.pkl per training run: its configuration, the per-epoch training, validation and test losses and accuracies, the fitted FI curve and the run time. Fig. 6 adds the accuracy of each trained network on simulated defective chips. The archives also hold the few derived files the figure scripts read: a cost benchmark, an FI demonstration, a trained network, and SHD samples from the Spiking Heidelberg Digits (CC BY 4.0). Machine names and file paths were removed; nothing else was changed. python paper/fetch_data.py downloads them and python paper/make_figures.py --all redraws every figure and prints the statistics of its legend. shd_networks.zip holds the 30 defect-free networks of Figs. 5 and 6: ChronoProp, BPTT on the same network and BPTT*, 10 seeds each. shd_hil_networks.zip holds the 120 networks of Fig. 6 trained with one hardware defect. The chronoprop package loads both (chronoprop.pretrained).",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "link": "https://doi.org/10.5281/zenodo.24461578",
+        "published": "2026-12-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Johel Padilla",
+        "title": "Directed Ordinal Concordance and Hierarchical Fan-In Self-Repair in Recurrent Excitatory–Inhibitory Spiking Networks: Identifiability Limits, Pre-Registered Confirmatory Tests, and Finite-Window Variance Duality",
+        "abstract": "Label-free structural self-repair in spiking neural networks requires solving two coupled inference problems without supervised task error or inspection of live synaptic weights: when a structural lesion has occurred and which directed synapse was lost. Here we investigate how pairwise ordinal concordance scales from minimal two-input feedforward motifs to recurrent 80/20 excitatory–inhibitory (E–I) spiking networks (N = 125 leaky integrate-and-fire neurons, fan-in d_in = 20 per neuron, |E_cal| = 2,500 directed synapses) solving a delayed temporal parity task under continuous sinusoidal input-rate drift. First, in the population limit (W -> infinity), we prove four exact identifiability theorems (machine-checked in Lean 4.14.0, 0 sorry): symmetric Kendall tau_b on lag-1 binary spike trains factorises into Somers' asymmetric concordance d_{v|u}^{(1)} times sqrt(p_u(1-p_u)/[p_v(1-p_v)]); symmetric tau_b can misrank an intact synapse above a severed synapse even in a strictly linear neuron with independent inputs via postsynaptic variance inflation; polarity-projected Somers drops s_{uv}(d_bar - d) remain strictly identifiable under correlated feedforward inhibition exhibiting Simpson's sign reversal; and relative Somers attenuation R_{u->v} = 1 - d / d_bar resolves threshold-convexity reversals in suprathreshold coincidence detectors. Second, we compose nodal timing with local rank targeting hierarchically (H-Somers): continuous O(|V|) standardised two-sided Page CUSUM flags a postsynaptic unit v*, waking an on-demand O(d_in) rank scan restricted exclusively to its stored incoming fan-in. Across 50 cryptographically locked confirmatory seeds (6 excitatory + 4 inhibitory pathway synapses severed at trial 3,000; B = 100,000 sign-flip permutations, Holm FWER alpha = 0.05; MANIFEST.sha256 frozen on disjoint tuning seeds 1001–1010 prior to running seeds 1–50), four of six primary contrasts are confirmed: H-Somers outperforms nodal-rate random fan-in repair in blind first-10 localisation precision (+0.2020, 95% BCa CI [+0.1680, +0.2360], p_Holm = 6.0e-5) and post-lesion accuracy (+0.0444, p_Holm = 6.0e-5), outperforms continuous homeostatic synaptic scaling (+0.0489, p_Holm = 6.0e-5), and outperforms global zero-lag tau_b (+0.1700 in precision with a 3,380x reduction in pairwise evaluations). Crucially, however, our third pre-registered hypothesis (H3) is refuted (p_Holm = 1.00): inside the identical CUSUM-gated fan-in architecture, symmetric lag-1 tau_b (loc10 = 0.358, accuracy 0.8502, 7,542x fewer pairwise operations than global scanning) and lag-1 STTC (loc10 = 0.382, accuracy 0.8504, 7,681x fewer operations) surpass H-Somers. Post-hoc algebraic synthesis (also verified in Lean 4) uncovers the exact cause: over a finite window W, sqrt(W) * tau_b(X_u(t), X_v(t+1)) is identically the two-proportion Wald z-statistic d_{v|u}^{(1)} / SE_H0(d_{v|u}^{(1)}), suppressing >80x small-sample variance inflation on sparse recurrent background inputs. Companion archive includes full Python simulation/inference source, 400-row confirmatory CSV, publication figures, LaTeX source, SHA-256 manifests, and 11 machine-checked Lean 4.14.0 theorems (0 sorry). Code and formal proofs are licensed under MIT; manuscript, figures, and datasets are licensed under CC BY 4.0.",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "link": "https://doi.org/10.5281/zenodo.24570192",
+        "published": "2026-11-26",
+        "is_arxiv": false
+      },
+      {
         "first_author": "Aris Karampelas Timotijevic",
         "title": "Brain-Inspired User Positioning for mmWave Beam Management",
         "abstract": "Wireless positioning is a key enabling functionality of high-frequency, highly directional wireless systems. Supporting beam tracking depends on accurately translating channel state in- formation (CSI) estimations into position predictions. However, as urban propagation environments are inherently highly complex, determining the process that connects the CSI with the mobile user position is a difficult task. Motivated by this observation, a great amount of effort was put on designing user positioning schemes that employ conventional machine learning approaches, such as k-nearest neighbors (k-NN), and convolutional neural networks (CNNs). However, conventional models achieve low energy efficiency (EE). To counterbalance this disadvantage, brain-inspired neural processing units (NPUs) has recently been introduced. For their optimum operation, NPUs require the execution of a new type of neural models, namely spiking neural networks (SNNs). Inspired by this, in this paper, we present a wireless network architecture that enables CSI acquisition, translation into mobile user position information, and beamforming adaptation through novel convolutional SNN (CSNN) models. To train and assess the models' performance, we created datasets based on realistic ray-tracing-based simulations. We applied the CSNN architecture and compared its performance against fingerprinting k-NNs, and CNNs in terms of both computing- and communication-tailored performance metrics. The results highlight a trade-off between EE and user positioning accuracy.",
@@ -114543,6 +114687,59 @@
         "venue": "Insecta mundi",
         "link": "https://openalex.org/W3021974747",
         "published": "2020-01-01",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Memristive Devices": [
+      {
+        "first_author": "Benjamin Spetzler",
+        "title": "AI-driven simulation and design exploration of 2D memristive devices",
+        "abstract": "Modeling memristive devices is computationally demanding due to complex electronic-ionic interactions causing nonlinear, hysteretic charge transport. Here, we combine high-fidelity finite-volume simulations with artificial neural networks (ANNs) for fast surrogate modeling of dynamic current-voltage behavior. Trained on data from a vacancy-driven charge transport model and validated with experiments on lateral memristive devices based on two-dimensional (2D) MoS 2, the ANN achieves between four and seven orders of magnitude speedup at <1% test error. The surrogate enables previously prohibitive tasks such as inverse modeling from experimental data, design space exploration via metric mapping and global sensitivity analysis, and multi-objective optimization identifying trade-offs between performance metrics, yielding physical insights into design and operation of 2D memristive devices. Tasks requiring days to months of finite-volume simulations are completed in seconds or minutes. This approach provides a framework for physics-consistent, and rapid modeling of ionic-electronic devices and data-driven design across extended parameter spaces.",
+        "venue": "Communications Materials",
+        "link": "https://doi.org/10.1038/s43246-026-01442-0",
+        "published": "2026-12-02",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Bipin Rajendran",
+        "title": "Memristive devices for spiking neural networks",
+        "abstract": "",
+        "venue": "Elsevier eBooks",
+        "link": "https://doi.org/10.1016/b978-0-08-102782-0.00015-0",
+        "published": "2020-01-01",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Slay-Ing Oversplitting Errors": [
+      {
+        "first_author": "Sai Koukuntla",
+        "title": "SLAy-ing oversplitting errors in high-density electrophysiology spike sorting",
+        "abstract": "High-density electrophysiological probes produce simultaneous recordings of hundreds of single neurons, enabling studies of neuronal populations at high spatiotemporal resolution. Drawing scientific insights from these large-scale data first requires spike sorting to identify the timing and neuronal identity of the recorded action potentials. While scalable, automated spike sorters systematically oversplit spikes from individual ground-truth neurons into multiple detected units—errors that require time-consuming manual curation to correct. Here we introduce the Spike-sorting Lapse Amelioration System (SLAy), an algorithm that uses spike waveform similarity and cross-correlogram metrics to automatically merge oversplit units. Across a range of animal models, brain regions and probe geometries, SLAy recovers ~97% of merges identified by human curators, and human curators agree with ~90% of SLAy’s merges. SLAy also identifies valid merges that human curators miss initially. When used alongside automated unit quality labeling, SLAy enables reliable, fully automated spike-sorting curation, a critical capability as electrophysiological recordings grow rapidly in scale.",
+        "venue": "Nature Methods",
+        "link": "https://doi.org/10.1038/s41592-026-03311-7",
+        "published": "2026-12-01",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Dipole Amplitude": [
+      {
+        "first_author": "Si-Wei Dai",
+        "title": "Unbiased data-driven determination of the nuclear dipole amplitude in the color glass condensate",
+        "abstract": "Gluon saturation limits the growth of parton densities at small Bjorken- x and is expected to be most pronounced in heavy nuclei. Yet quantitative extractions of the nuclear gluon dipole amplitude have long relied on parametrized initial conditions, introducing uncontrolled model dependence that obscures genuine nuclear effects. We introduce a physics-informed neural-network framework that embeds the collinearly improved Balitsky-Kovchegov evolution equation directly into the training objective, allowing the impact-parameter-averaged dipole amplitude to be determined from data without assuming a functional form for its initial condition. Applying this framework to forward-hadron nuclear-modification-factor and coherent J / ψ photoproduction data, we extract the Pb 208 dipole amplitude at x 0 = 0.01 with QCD evolution and momentum-space positivity enforced throughout training. The evolved amplitude reproduces the measured cross sections across the available kinematic range and yields a saturation-scale ratio Q s 0, Pb 2 / Q s 0, p 2 = 3.1 7 − 0.10 + 0.17, consistent with simple geometric scaling. The extracted Pb initial condition is well described by a McLerran-Venugopalan-type form, in contrast to the proton, reflecting the higher color-charge density of a large nucleus. Using the same amplitude, we predict the rapidity dependence of the transverse-momentum ratio in p p, p Pb, and Pb p collisions, finding agreement with recent LHCb measurements at low multiplicity without any system-dependent parameters. This work provides the first unbiased, data-driven determination of nuclear structure in the saturation regime and establishes a general strategy for embedding nonlinear evolution equations into machine-learning extractions of dynamically constrained observables.",
+        "venue": "Physical review. D/Physical review. D.",
+        "link": "https://doi.org/10.1103/yncx-zx1c",
+        "published": "2026-12-01",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Spin Hydrodynamic Attractor": [
+      {
+        "first_author": "Qi Zhou",
+        "title": "Projective origin of the spin hydrodynamic attractor and its resurgent repeller",
+        "abstract": "We investigate the projective and resurgent structure of a spin hydrodynamic attractor in Bjorken expansion. We show that the nonlinear spin solution family is determined by the projective classes of the two dimensional linear solution space, with the attractor and repellor corresponding to two distinguished projective directions and the linear modes ratio generating the full one-parameter transseries tower. Using the projective transseries structure, we show analytically that the data of repellor are encoded in the Borel-Stokes structure of the attractor expansion. These results provide an explicit analytic realization of resurgence relations that are often extracted through high order expansions and numerical Borel analysis, and yield a unified description of the attractor, the repellor, and their Borel-Stokes connection in minimal causal spin hydrodynamics.",
+        "venue": "Physical review. D/Physical review. D.",
+        "link": "https://doi.org/10.1103/q4lg-1jnj",
+        "published": "2026-12-01",
         "is_arxiv": false
       }
     ],
@@ -115960,6 +116157,17 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Faddeev Faddeev--Yakubovsky Equations": [
+      {
+        "first_author": "Rimantas Lazauskas",
+        "title": "Lightest $Ω$-baryon systems with strangeness $-3$ and $-6$ within the framework of Faddeev and Faddeev--Yakubovsky equations",
+        "abstract": "We investigate the binding energies and spatial properties of few-body $Ω$-baryon systems with strangeness $S=-3$ and $S=-6$ using the configuration-space Faddeev and Faddeev--Yakubovsky equations. For the first time, microscopic Faddeev--Yakubovsky calculations are performed for the four- and five-body $ΩNNN$, $ΩNNNN$, and $ΩΩNN$ systems. We employ HAL QCD and meson-exchange $ΩN$ interactions, together with the HAL QCD $ΩΩ$ potential, and examine the effects of Coulomb interactions and spin--isospin configurations. The calculations predict substantial enhancement of binding with increasing baryon number, with the most strongly bound $ΩNNNN$ configurations reaching approximately $60$~MeV and bound $ΩΩNN$ states in the $S=-6$ sector. The results reveal pronounced spin dependence and compact few-body structures, with the $Ω$ baryon preferentially localized near the center-of-mass. These findings provide new predictions for light multistrange nuclear systems and extend microscopic few-body calculations into the four- and five-body $Ω$-baryon sectors.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.31783",
+        "published": "2026-11-24",
+        "is_arxiv": true
+      }
+    ],
     "Topic: Defocus Wavefront": [
       {
         "first_author": "D. Neumann",
@@ -116192,6 +116400,17 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Hal Qcd": [
+      {
+        "first_author": "Faisal Etminan",
+        "title": "Structure and Binding of the \\texorpdfstring{$pnΩ^-$}{pnOmega} System with a Near-Unitary \\texorpdfstring{$NΩ$}{NOmega} Interaction from Physical-Point Lattice QCD",
+        "abstract": "The binding and spatial structure of the \\(pnΩ^-\\) system are investigated in the \\(I(J^P)=0(5/2^+)\\) channel using the physical-point HAL QCD \\(NΩ({}^{5}S_2)\\) interaction. The pairwise Hamiltonian includes the spin-triplet \\(pn\\) interaction and the finite-size Coulomb attraction in the \\(pΩ^-\\) pair. The three-body Schrödinger equation is solved with the Gaussian Expansion Method (GEM), including all three Jacobi rearrangement configurations. For the central HAL QCD potential at \\(t/a=14\\), the calculated three-body binding energy is \\(18.63\\) MeV, corresponding to a separation energy of \\(16.39\\) MeV relative to the \\(d+Ω^-\\) threshold. The spatial structure is examined through interparticle root-mean-square distances, pair and spectator radial distributions, and the correlation between the two Jacobi coordinates. Relative to a frozen-deuteron folded reference, the full three-body solution exhibits a substantially more compact spectator distribution and a contracted \\(pn\\) pair. The dependence on the Euclidean-time choice of the HAL QCD potential is also assessed. The results characterize the three-body rearrangement induced by the attractive \\(NΩ\\) interaction within the adopted pairwise model.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.25573",
+        "published": "2026-11-19",
+        "is_arxiv": true
+      }
+    ],
     "Topic: Optical Nonlinearities": [
       {
         "first_author": "Antonio Fieramosca",
@@ -116294,17 +116513,6 @@
         "abstract": "High-energy nuclear physics explores the properties of strongly interacting matter created in relativistic collisions of nuclei. Femtoscopy, a subfield of high-energy physics, utilizes quantum-statistical correlations of particles to characterize the space-time geometry of the particle-emitting source. Recent measurements and phenomenological investigations indicated that the shape of the source for identical pions can be well-described by Lévy-stable distributions. The significant power-law tail of the pion source observed both in experiment and in simulations has been shown to originate from the process of Lévy walk during the hadronic scattering phase of the collisions. To better understand the physical processes behind the formation of such power laws, an important next step is to investigate particle species dependence, especially the source shape of identical kaon and proton pairs. As a direct continuation of our previous studies, in this paper, we present a detailed three-dimensional investigation of the two-particle source shape in simulations of Au + Au collisions at 200 GeV per nucleon pair collision energy using the EPOS3 model. We show the dependence of the extracted femtoscopic source parameters on particle species, centrality and average transverse mass. We find that the scale parameters do not show a clear transverse mass scaling between particle species, as there are systematic differences in the overlapping regions. The power-law exponents of pion and kaon pairs are compatible, while for protons it is higher, closer to the Gaussian limit. When new experimental measurements of kaon and proton correlations become available, these results will provide the basis of a data-model comparison.",
         "venue": "The European Physical Journal C",
         "link": "https://doi.org/10.1140/epjc/s10052-026-16630-y",
-        "published": "2026-11-13",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Dipole Amplitude": [
-      {
-        "first_author": "Si-Wei Dai",
-        "title": "Unbiased data-driven determination of the nuclear dipole amplitude in the color glass condensate",
-        "abstract": "Gluon saturation limits the growth of parton densities at small Bjorken- x and is expected to be most pronounced in heavy nuclei. Yet quantitative extractions of the nuclear gluon dipole amplitude have long relied on parametrized initial conditions, introducing uncontrolled model dependence that obscures genuine nuclear effects. We introduce a physics-informed neural-network framework that embeds the collinearly improved Balitsky-Kovchegov evolution equation directly into the training objective, allowing the impact-parameter-averaged dipole amplitude to be determined from data without assuming a functional form for its initial condition. Applying this framework to forward-hadron nuclear-modification-factor and coherent J / ψ photoproduction data, we extract the 208 Pb dipole amplitude at x 0 = 0.01 with QCD evolution and momentum-space positivity enforced throughout training. The evolved amplitude reproduces the measured cross sections across the available kinematic range and yields a saturation-scale ratio Q s 0 , P b 2 / Q s 0 , p 2 = 3.17 − 0.10 + 0.17 , consistent with simple geometric scaling. The extracted Pb initial condition is well described by a McLerran-Venugopalan-type form, in contrast to the proton, reflecting the higher color-charge density of a large nucleus. Using the same amplitude, we predict the rapidity dependence of the transverse-momentum ratio in p p , p Pb, and Pb p collisions, finding agreement with recent LHCb measurements at low multiplicity without any system-dependent parameters. This work provides the first unbiased, data-driven determination of nuclear structure in the saturation regime and establishes a general strategy for embedding nonlinear evolution equations into machine-learning extractions of dynamically constrained observables.",
-        "venue": "Physical review. D/Physical review. D.",
-        "link": "https://doi.org/10.1103/yncx-zx1c",
         "published": "2026-11-13",
         "is_arxiv": false
       }
@@ -120209,6 +120417,17 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Gluon Saturation": [
+      {
+        "first_author": "Farid Salazar",
+        "title": "Probing gluon saturation with forward heavy-flavor correlations in proton-nucleus collisions",
+        "abstract": "We investigate heavy-flavor azimuthal correlations as probes of gluon saturation in high-energy $p$+$p$ and $p$+Pb collisions within the Color Glass Condensate effective theory. Heavy flavor has several advantages: heavy-quark production is especially sensitive to the small-$x$ gluon distribution of the target, while the quark mass suppresses collinear radiation. Further, the heavy meson carries a large fraction of the momentum of its parent quark, so that the meson pair follows the partonic kinematics more closely than for light hadrons. We present the first calculation of heavy-meson pair correlations over the full azimuthal range that combines small-$x$ evolution from an initial condition constrained by HERA data with Sudakov resummation near the back-to-back limit. It provides a good description of the $D$-$\\bar D$ and $b$-hadron pair correlations measured by LHCb. In contrast to the light-flavor case, we predict, in addition to a suppression of the away-side yield in $p$+Pb relative to $p$+$p$ collisions by about $15\\%$, a broadening of the peak by approximately $10\\%$ to $25\\%$ for Gaussian fits near $ΔΦ=π$, which makes heavy-flavor correlations a promising observable in the search for gluon saturation.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.15897",
+        "published": "2026-11-11",
+        "is_arxiv": true
+      }
+    ],
     "Topic: Clonal Hematopoiesis": [
       {
         "first_author": "Wenli Liu",
@@ -120227,17 +120446,6 @@
         "link": "https://doi.org/10.1172/jci182939",
         "published": "2024-11-12",
         "is_arxiv": false
-      }
-    ],
-    "Topic: Gluon Saturation": [
-      {
-        "first_author": "Farid Salazar",
-        "title": "Probing gluon saturation with forward heavy-flavor correlations in proton-nucleus collisions",
-        "abstract": "We investigate heavy-flavor azimuthal correlations as probes of gluon saturation in high-energy $p$+$p$ and $p$+Pb collisions within the Color Glass Condensate effective theory. Heavy flavor has several advantages: heavy-quark production is especially sensitive to the small-$x$ gluon distribution of the target, while the quark mass suppresses collinear radiation. Further, the heavy meson carries a large fraction of the momentum of its parent quark, so that the meson pair follows the partonic kinematics more closely than for light hadrons. We present the first calculation of heavy-meson pair correlations over the full azimuthal range that combines small-$x$ evolution from an initial condition constrained by HERA data with Sudakov resummation near the back-to-back limit. It provides a good description of the $D$-$\\bar D$ and $b$-hadron pair correlations measured by LHCb. In contrast to the light-flavor case, we predict, in addition to a suppression of the away-side yield in $p$+Pb relative to $p$+$p$ collisions by about $15\\%$, a broadening of the peak by approximately $10\\%$ to $25\\%$ for Gaussian fits near $ΔΦ=π$, which makes heavy-flavor correlations a promising observable in the search for gluon saturation.",
-        "venue": "arXiv",
-        "link": "https://doi.org/10.48550/arxiv.2611.15897",
-        "published": "2026-11-11",
-        "is_arxiv": true
       }
     ],
     "Topic: Recent Standard": [
@@ -120941,17 +121149,6 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Spin Hydrodynamic Attractor": [
-      {
-        "first_author": "Qi Zhou",
-        "title": "Projective origin of the spin hydrodynamic attractor and its resurgent repeller",
-        "abstract": "We investigate the projective and resurgent structure of a spin hydrodynamic attractor in Bjorken expansion. We show that the nonlinear spin solution family is determined by the projective classes of the two dimensional linear solution space, with the attractor and repellor corresponding to two distinguished projective directions and the linear modes ratio generating the full one-parameter transseries tower. Using the projective transseries structure, we show analytically that the data of repellor are encoded in the Borel-Stokes structure of the attractor expansion. These results provide an explicit analytic realization of resurgence relations that are often extracted through high order expansions and numerical Borel analysis, and yield a unified description of the attractor, the repellor, and their Borel-Stokes connection in minimal causal spin hydrodynamics.",
-        "venue": "Physical review. D/Physical review. D.",
-        "link": "https://doi.org/10.1103/q4lg-1jnj",
-        "published": "2026-11-09",
-        "is_arxiv": false
-      }
-    ],
     "Topic: Vid Semantic-Enriched Paradigm": [
       {
         "first_author": "Jingqian Wu",
@@ -121027,17 +121224,6 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Global Sensitivity": [
-      {
-        "first_author": "T. Duguet",
-        "title": "Linking chiral nuclear forces to light-ion collisions: a global sensitivity analysis",
-        "abstract": "Ultrarelativistic $^{16}$O+$^{16}$O and $^{20}$Ne+$^{20}$Ne collisions recently performed at the Large Hadron Collider have imaged quadrupole and octupole correlations between nucleons through the collective flow of emitted hadrons. We establish a quantitative link between these correlations and the low-energy constants (LECs) that enter chiral inter-nucleon interactions. Emulators built using the subspace-projected coupled-cluster method enable a global sensitivity analysis of the ground-state quadrupole mean-square eccentricity, revealing that quadrupole correlations respond linearly and additively to all 16 LECs at next-to-next-to-leading order in the chiral expansion. The sensitivities differ markedly in $^{16}$O and $^{20}$Ne, and are complementary to those of the binding energy and charge radius, the bulk observables to which nuclear interactions are typically calibrated. In particular, $^{20}$Ne collisions dominantly probe the spin-orbit part of two-nucleon interactions. Soft-particle correlations in light-ion collisions thus constitute a new type of data to study nuclear forces and their emergence from quantum chromodynamics.",
-        "venue": "arXiv",
-        "link": "https://doi.org/10.48550/arxiv.2611.08122",
-        "published": "2026-11-05",
-        "is_arxiv": true
-      }
-    ],
     "Topic: Colour Glass Condensate": [
       {
         "first_author": "Edmond Iancu",
@@ -121045,6 +121231,17 @@
         "abstract": "We present a comprehensive introduction to the Colour Glass Condensate (CGC) effective theory, a first-principles framework for hadronic interactions in high-energy Quantum Chromodynamics (QCD) at large parton densities. The focus is on the underlying physical picture and associated emergent phenomena, such as gluon saturation, transverse momentum broadening, and geometric scaling. We introduce the key components of the CGC formalism: the semiclassical approximation for dense gluon systems at saturation, the nonlinear JIMWLK equation governing the energy evolution of multi-gluon correlations, and its mean-field approximation, the BK equation. The formalism is illustrated through applications to selected \"dilute-dense\" processes, namely high-energy electron-nucleus and proton-nucleus collisions. Finally, we briefly discuss advanced topics including higher-order radiative corrections, the Langevin formulation of the JIMWLK equation, and the emergence of transverse-momentum-dependent (TMD) factorisation from the CGC effective theory.",
         "venue": "arXiv",
         "link": "https://doi.org/10.48550/arxiv.2611.07842",
+        "published": "2026-11-05",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Global Sensitivity": [
+      {
+        "first_author": "T. Duguet",
+        "title": "Linking chiral nuclear forces to light-ion collisions: a global sensitivity analysis",
+        "abstract": "Ultrarelativistic $^{16}$O+$^{16}$O and $^{20}$Ne+$^{20}$Ne collisions recently performed at the Large Hadron Collider have imaged quadrupole and octupole correlations between nucleons through the collective flow of emitted hadrons. We establish a quantitative link between these correlations and the low-energy constants (LECs) that enter chiral inter-nucleon interactions. Emulators built using the subspace-projected coupled-cluster method enable a global sensitivity analysis of the ground-state quadrupole mean-square eccentricity, revealing that quadrupole correlations respond linearly and additively to all 16 LECs at next-to-next-to-leading order in the chiral expansion. The sensitivities differ markedly in $^{16}$O and $^{20}$Ne, and are complementary to those of the binding energy and charge radius, the bulk observables to which nuclear interactions are typically calibrated. In particular, $^{20}$Ne collisions dominantly probe the spin-orbit part of two-nucleon interactions. Soft-particle correlations in light-ion collisions thus constitute a new type of data to study nuclear forces and their emergence from quantum chromodynamics.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.08122",
         "published": "2026-11-05",
         "is_arxiv": true
       }
@@ -121119,6 +121316,50 @@
         "venue": "arXiv",
         "link": "https://doi.org/10.48550/arxiv.2611.04970",
         "published": "2026-11-03",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Selective Parameter Enhancement": [
+      {
+        "first_author": "Xiubo Liang",
+        "title": "Spike-SFT: Selective Parameter Enhancement and Fusion for Efficient Spiking Neural Networks",
+        "abstract": "Spiking Neural Networks (SNNs) promise energy-efficient inference, but adapting large pre-trained SNNs to new tasks is expensive because BPTT memory and runtime scale with the number of simulation steps T. We observe that weights in pre-trained SNNs are strongly concentrated near zero, and under thresholded dynamics many such synapses are potentially low-impact. Based on this, we propose Spike-SFT, a two-stage adaptation framework. Stage~1 Selective Parameter Enhancement, SPE fine-tunes only a small-magnitude subset via masked updates with low-rank regularization, progressive re-selection, and sparse-gradient storage, reducing memory while maintaining competitive accuracy. Stage~2 PickIt fuses multiple SPE-adapted models by alignment and interference-aware delta merging with spike-statistics calibration, yielding a single merged model without extra inference modules. Across several SNN backbones and benchmarks, Spike-SFT offers a favorable accuracy--cost trade-off, improving fine-tuning efficiency while retaining strong accuracy, and enabling single-checkpoint weight-space fusion via PickIt.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.01617v1",
+        "published": "2026-12-01T11:52:27Z",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Autoresearch Rest Framework": [
+      {
+        "first_author": "Sebastian Senge",
+        "title": "LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026",
+        "abstract": "We present LAIF (Low hAngIng Fruits), autoresearch for the rest of us: a framework for autoresearch on open computational problems that individuals can run without fleet-scale infrastructure, unpublished frontier models or unlimited token budgets. LAIF does not aim at the great open problems of mathematics and science, such as the Riemann hypothesis, for which a machine-checked proof has recently been released. It aims at the ordinary results that most research consists of: the low-hanging fruits on which more spectacular work can build. Language-model agents select open questions stated in recent papers on algorithms, complexity and related fields, design algorithms and prove bounds, check the outcome with scripts, independent AI reviewers and, where possible, machine-checked proofs in Lean 4, and publish each result in a public repository with a verification status and an importance score. The framework combines agents, scientific skills, an agentic workflow engine with verifiers outside the agents' control, a compute scheduler and a rate-limited literature gateway. As an example of what such tooling can produce, we report the 264 results it published in October and November 2026 in 44 fields, among them quantum algorithms and query complexity, distributed graph algorithms, quantum machine learning, quantum circuit compilation, spiking neural networks, traffic routing, mathematical biology and self-supervised learning. Each result comes with a short summary for non-specialists, the previous state of the problem with references, the new result, its verification status and its score.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.01141v1",
+        "published": "2026-12-01T07:02:50Z",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Behavioral Policy Differentiation": [
+      {
+        "first_author": "Catherine Rodriquez",
+        "title": "Characterizing Behavioral Policy Differentiation under Aggregation and Credit Assignment in Co-Evolved Spiking Neural Network Ensembles",
+        "abstract": "Spiking neural network ensembles distribute intelligent capabilities across multiple members, enabling the efficiency of smaller models. Prior work has developed approaches to co-evolve these ensembles by optimizing marginal contribution fitness in an evolutionary optimization paradigm to encourage behavioral differentiation among ensemble members, with control tasks especially benefiting from co-evolution strategies. While it was speculated that co-evolution through marginal fitness encourages behavioral policy differentiation in control problems, this had not yet been tested. In this work, we study how credit assignment and ensemble aggregation methods influence member policy differentiation on a variety of standard control problems: CartPole, Acrobot, and MountainCar. For ensemble member credit assignment, we consider marginal and shared contribution fitness. For ensemble aggregation, we consider Winner-Take-All and Mean aggregation. We performed a $2\\times2$ factorial experiment, generating metrics for policy differentiation, action disagreement, and state-action occupancy. We find that marginal contribution credit generally produced more behaviorally differentiated member policies than shared credit under both aggregation methods, with the exception of MountainCar under Mean aggregation. Unexpectedly, we also find that the aggregation technique itself has little effect on influencing differentiation, except on MountainCar where Winner-Take-All reduces it under shared credit but not under marginal credit. Finally, qualitative analysis of individual evolved ensembles reveals intuitive divisions of control among members.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2611.37661v1",
+        "published": "2026-11-27T15:59:48Z",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Pion Pair Source": [
+      {
+        "first_author": "Matyas Molnar",
+        "title": "Fully three-dimensional Lévy femtoscopic analysis of the pion pair source in UrQMD Au + Au collisions using a fast Fourier transform",
+        "abstract": "Measurements of two-pion Bose--Einstein correlations motivate the use of Lévy-stable distributions to describe the non-Gaussian shape of pion emission sources. In this work, we studied like-sign charged pion pairs in 0--10\\% central Au+Au collisions simulated with UrQMD in hadronic cascade mode at fifteen collision energies in the range $\\snn=3$--$27$ GeV. We compared two methods for extracting the Lévy index $α$ and the three radii $\\rout$, $\\rside$, and $\\rlong$. In the direct method, we simultaneously fitted the out, side, and long projections of the pair-separation distribution $D(ρ)$. In the fast Fourier transform (FFT) method, we constructed the quantum-statistical correlation function from the full distribution and fitted it in three dimensions. At fixed transverse mass, both methods yielded an overall decrease in $α$ and an increase in the radii with collision energy. Across the matched bins, the FFT fits gave median reductions of 8\\% in $α$ and 15\\% in $\\rlong$ relative to the $D(ρ)$ fits. The FFT fits also gave a larger $\\rside$, while $\\rout$ was similar in the two analyses. In a separate $D(ρ)$ analysis at 3 GeV, the negative pion pairs tended to give slightly larger $α$ and $\\rlong$ than the positive pairs, with overlapping systematic uncertainties.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2611.37384v1",
+        "published": "2026-11-27T12:50:51Z",
         "is_arxiv": true
       }
     ],
@@ -122987,6 +123228,139 @@
         "is_arxiv": false
       }
     ],
+    "Topic: World Modeling Visual": [
+      {
+        "first_author": "Shuhan Ye",
+        "title": "SpikWM: Efficient End-to-End Spiking World Modeling for Visual Planning",
+        "abstract": "Goal-conditioned planning with image observations and goals requires predictions that distinguish visual states and action consequences. Spiking neural networks offer sparse computation, but single-step spikes can obscure motion cues and merge actions with different physical outcomes. We propose the Spiking Latent World Model (SpikWM), an end-to-end joint-embedding predictive architecture (JEPA) with one simulation step per image and one neural update per latent position. Spiking Regional Encoding retains spatial cues through regional pooling. Bi-Spike Action Encoding combines positive and negative binary responses, while Causal Membrane Prediction carries subthreshold evidence across the latent history with learned group-wise time constants. The encoder and predictor are trained jointly on reward-free image--action trajectories using next-embedding prediction and SIGReg. With a common planner, SpikWM achieves mean success rates of $88.67\\%$, $97.33\\%$, $99.33\\%$, and $86.67\\%$ on Push-T, Two-Room, Reacher, and OGBench-Cube, respectively, outperforming two spiking baselines. Push-T ablations support each module, and controlled replays examine responses to appearance and physical state changes. Under a matched planning budget, SpikWM reduces estimated arithmetic energy by $75.6\\%$ relative to LeWM. Code will be released at https://github.com/ShawnYE618/SpikWM.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2611.22981v1",
+        "published": "2026-11-17T16:00:02Z",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Cms Open Data": [
+      {
+        "first_author": "Zhipeng Cui",
+        "title": "AI-Assisted Analysis of CMS Open Data: Prompt J/psi Cross-Section Measurements in pp and Peripheral PbPb Collisions at sqrt(S)= 7 TeV and sqrt(sNN) = 2.76 TeV",
+        "abstract": "We investigate the use of an artificial-intelligence (AI) coding agent, supervised by human physicists, for collider physics analyses using CMS Open Data. OpenAI Codex performs dimuon event selection, two-dimensional invariant-mass and decay-length fits, Monte Carlo detector simulations, and systematic uncertainty evaluation after acquiring physics and experimental knowledge from published studies and external references, with human review at each stage. The workflow is tested on two CMS datasets, with custom full-detector simulations used to determine acceptance and reconstruction efficiencies. In proton-proton collisions at sqrt(s) = 7 TeV, prompt J/psi differential cross sections are measured versus transverse momentum and rapidity. The ratios of remeasured to published CMS cross sections have a mean of 1.000 and an RMS spread of 0.215 across 39 bins. In peripheral (50-100% centrality) PbPb collisions at sqrt(s_NN) = 2.76 TeV, the corresponding prompt J/psi fiducial cross-section ratios have a mean of 1.158 and an RMS spread of 0.225 across six intervals. We identify agent failure modes and demonstrate the importance of structured human review in ensuring reliable results.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2611.22723v1",
+        "published": "2026-11-17T12:58:27Z",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Antiphase Synchronization Biomorphic": [
+      {
+        "first_author": "Artem Guba",
+        "title": "Hierarchical Control of Antiphase Synchronization in Biomorphic Spiking Neural Architectures for Locomotor Control",
+        "abstract": "Central pattern generators (CPGs) provide a biologically inspired foundation for adaptive locomotor control, yet systematically characterizing their dynamic regimes in spiking neural networks remains challenging. This study introduces a framework for identifying and stabilizing antiphase synchronization in a biomorphic spiking CPG model embedded in a closed neuromuscular loop. A composite synchronization metric is developed, integrating phase coherence, amplitude balance, and temporal stability. Its performance is evaluated across systematically varied stimulation waveforms and synaptic configurations. Statistical analysis reveals that stimulation type dominates regime determination, with tonic drive yielding the most robust antiphase synchronization. Periodic inputs induce nonlinear saturation and context-dependent network routing. Although synaptic weights alone show limited discriminative power, they significantly modulate robustness within a given stimulation context, with reciprocal Ia interneuron connections emerging as key stabilizers. The proposed composite metric achieves robust antiphase detection, outperforming traditional phase-only measures while preserving biophysical interpretability. These findings establish a statistically validated, hierarchical modeling approach in which external drive defines the operating regime and targeted synaptic configurations fine-tune dynamic stability, providing actionable guidelines for closed-loop neuromechanical controllers and adaptive neuroprosthetic interfaces.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2611.22639v3",
+        "published": "2026-11-17T11:55:19Z",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Directed Flow": [
+      {
+        "first_author": "Guangyu Zheng",
+        "title": "Observation of Strong Directed Flow for $φ$ Mesons in the High Baryon Density Region at RHIC",
+        "abstract": "We report measurements of the rapidity-odd directed flow ($v_{1}$) of $φ$ mesons in 10--40\\% Au+Au collisions at $\\sqrt{sNN}=3.0$--4.5 GeV from the STAR fixed-target program at RHIC, together with the collider-energy measurement at $\\sqrt{sNN}=7.7$ GeV. Despite its mesonic nature, the $φ$-meson $v_{1}$ exhibits a magnitude comparable to that of protons and $Λ$ baryons and is significantly larger than that of $K^{0}_{S}$ mesons in the high-baryon-density region. Comparisons with UrQMD calculations indicate that the observed $φ$-meson directed flow is consistent with production through high-mass baryon resonances and the collective motion of baryons influenced by baryonic mean-field interactions. These results provide new experimental constraints on baryon-resonance production and strange-hadron transport dynamics in dense QCD matter.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2611.20400v2",
+        "published": "2026-11-16T01:59:31Z",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Lipei Du",
+        "title": "Probing initial baryon stopping and equation of state with rapidity-dependent directed flow of identified particles",
+        "abstract": "Using a ($3+1$)-dimensional hybrid framework with parametric initial conditions, we study the rapidity-dependent directed flow ${v}_{1}(y)$ of identified particles, including pions, kaons, protons, and lambdas in heavy-ion collisions. Cases involving $\\mathrm{Au}+\\mathrm{Au}$ collisions are considered, performed at $\\sqrt{{s}_{NN}}$ ranging from 7.7 to 200 GeV. The dynamics in the beam direction is constrained using the measured pseudorapidity distribution of charged particles and the net proton rapidity distribution. Within this framework, the directed flow of mesons is driven by the sideward pressure gradient from the tilted source, and that of baryons mainly due to the initial asymmetric baryon distribution with respect to the beam axis driven by the transverse expansion. Our approach successfully reproduces the rapidity- and beam energy-dependence of ${v}_{1}$ for both mesons and baryons. We find that the ${v}_{1}(y)$ of baryons has strong constraining power on the initial baryon stopping, and together with that of mesons, the directed flow probes the equation of state of the dense nuclear matter at finite chemical potentials.",
+        "venue": "Physical review. C",
+        "link": "https://doi.org/10.1103/physrevc.108.l041901",
+        "published": "2023-10-09",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Ze-Fang Jiang",
+        "title": "Hyperon polarization and its relation with directed flow in high-energy nuclear collisions",
+        "abstract": "We investigate the hyperon polarization and its relation with the directed flow of the quark-gluon plasma (QGP) in non-central Au+Au collisions at $\\sqrt{s_{\\textrm{NN}}} = 27$ GeV. A modified 3-dimensional (3D) Glauber model is developed and coupled to a (3+1)-D viscous hydrodynamic evolution of the QGP. Within this framework, we obtain a satisfactory simultaneous description of the directed flow of identified particles and $Λ$ polarization, and show sensitivity of polarization to both the tilted geometry and the longitudinal flow profile of the QGP. A non-monotonic transverse momentum dependence of the $Λ$ polarization is found in our calculation, which is absent from hydrodynamic simulation using other initialization methods and can be tested by future experimental data with higher precision. The relation between the global polarization and directed flow of $Λ$ is explored as the longitudinal flow field or the medium deformation varies. Due to the common origin of these two observables, their combination may provide a more stringent constraint on the initial condition of the QGP.",
+        "venue": "arXiv (Cornell University)",
+        "link": "https://doi.org/10.48550/arxiv.2307.04257",
+        "published": "2023-07-09",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "the STAR Collaboration",
+        "title": "Observation of the electromagnetic field effect via charge-dependent directed flow in heavy-ion collisions at the Relativistic Heavy Ion Collider",
+        "abstract": "The deconfined quark-gluon plasma (QGP) created in relativistic heavy-ion collisions enables the exploration of the fundamental properties of matter under extreme conditions. Non-central collisions can produce strong magnetic fields on the order of $10^{18}$ Gauss, which offers a probe into the electrical conductivity of the QGP. In particular, quarks and anti-quarks carry opposite charges and receive contrary electromagnetic forces that alter their momenta. This phenomenon can be manifested in the collective motion of final-state particles, specifically in the rapidity-odd directed flow, denoted as $v_1(\\mathsf{y})$. Here we present the charge-dependent measurements of $dv_1/d\\mathsf{y}$ near midrapidities for $π^{\\pm}$, $K^{\\pm}$, and $p(\\bar{p})$ in Au+Au and isobar ($_{44}^{96}$Ru+$_{44}^{96}$Ru and $_{40}^{96}$Zr+$_{40}^{96}$Zr) collisions at $\\sqrt{s_{\\rm NN}}=$ 200 GeV, and in Au+Au collisions at 27 GeV, recorded by the STAR detector at the Relativistic Heavy Ion Collider. The combined dependence of the $v_1$ signal on collision system, particle species, and collision centrality can be qualitatively and semi-quantitatively understood as several effects on constituent quarks. While the results in central events can be explained by the $u$ and $d$ quarks transported from initial-state nuclei, those in peripheral events reveal the impacts of the electromagnetic field on the QGP. Our data put valuable constraints on the electrical conductivity of the QGP in theoretical calculations.",
+        "venue": "arXiv (Cornell University)",
+        "link": "https://doi.org/10.48550/arxiv.2304.03430",
+        "published": "2023-04-07",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "STAR Collaboration",
+        "title": "Electric-charge-dependent directed flow splitting of produced quarks in Au+Au collisions",
+        "abstract": "We report directed flow ($v_1$) of multistrange baryons ($Ξ$ and $Ω$) and improved $v_1$ data for $K^{-}$, $\\bar{p}$, $\\barΛ$ and $ϕ$ in Au+Au collisions at $\\sqrt{s_{\\mathrm{NN}}}=$27 and 200 GeV from the STAR experiment at the Relativistic Heavy Ion Collider (RHIC). We focus on particles whose constituent quarks are not transported from the incoming nuclei but instead are produced in the collisions. At intermediate impact parameters, we examine quark coalescence behavior for particle combinations with identical quark content, and search for any departure from this behavior (``splitting'') for combinations having non-identical quark content. Under the assumption of quark coalescence for produced quarks, the splitting strength appears to increase with the electric charge difference of the constituent quarks in the combinations, consistent with electromagnetic effect expectations.",
+        "venue": "arXiv (Cornell University)",
+        "link": "https://doi.org/10.48550/arxiv.2304.02831",
+        "published": "2023-04-06",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Ze-Fang Jiang",
+        "title": "Directed flow and global polarization in Au+Au collisions across energies covered by the beam energy scan at RHIC",
+        "abstract": "We study the directed flow of identified particles in Au+Au collisions at $\\sqrt{s_\\text{NN}}=7.7$ to 62.4 GeV. The Glauber model is extended to include both a tilted deformation of the QGP fireball with respect to the longitudinal direction and a non-zero longitudinal flow velocity gradient in the initial state. By combining this improved initial condition with a (3+1)-dimensional viscous hydrodynamic model calculation, we obtain a satisfactory description of the transverse momentum spectra and the rapidity dependent directed flow coefficient of different hadron species. Our calculation indicates the sensitivity of the hadron directed flow, especially its splitting between protons and antiprotons, to both the initial geometry and the initial longitudinal flow velocity. Therefore, the combination of directed flow of different hadrons can provide a tight constraint on the initial condition of nuclear matter created in heavy-ion collisions. The initial condition extracted from the directed flow is further tested with the global polarization of $Λ$ and $\\barΛ$ within the same theoretical framework, where we obtain a reasonable description of these hyperon polarization observed at different collision energies at RHIC.",
+        "venue": "arXiv (Cornell University)",
+        "link": "https://doi.org/10.48550/arxiv.2301.02960",
+        "published": "2023-01-08",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Supervised Neuromorphic Protection": [
+      {
+        "first_author": "Saurabh Prabhakar",
+        "title": "Directionally Supervised Neuromorphic Protection for Distribution Systems Using Local Measurements",
+        "abstract": "Reliable protection under varying power system operating conditions requires rapid fault detection while preserving selectivity against external faults and non-fault disturbances. This requirement is particularly challenging in communication-free schemes, where relays must determine trip conditions solely from local electrical measurements. To address this challenge, this paper proposes a directionally supervised neuromorphic protection scheme that integrates disturbance-responsive leaky integrate-and-fire dynamics with a direction-dependent firing threshold to distinguish internal faults from reverse-direction events. The unified relay architecture combines local disturbance detection, directional discrimination, and spike-based trip generation without requiring inter-relay communication. Its performance is evaluated under grid-connected and islanded conditions using a ring microgrid and the IEEE 13-node distribution feeder. Across 240 evaluated fault scenarios, the framework achieves median operating times of 5.4--7.6 ms across the two networks, with 78% of cases operating within 10 ms and 95% within 20 ms. It also maintains protection security during load disturbances, while fault-resistance analysis confirms its response under high-resistance faults. Controller-hardware-in-the-loop (CHIL) experiments using an RTDS simulator and an external dSPACE controller demonstrate trip-command assertion in approximately 10 ms and 5 ms for the tested single-line-to-ground and three-phase-to-ground faults, respectively. The results establish real-time feasibility within the evaluated conditions and characterize operating-time variability across fault types and resistance levels for different network configurations.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2611.16711v1",
+        "published": "2026-11-12T12:29:32Z",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Turbulence-Like Dynamics Spatial": [
+      {
+        "first_author": "Zequan Liu",
+        "title": "Spike-to-Field Mechanisms of Turbulence-Like Dynamics in Spatial Spiking Neural Networks",
+        "abstract": "Neural avalanches and turbulence-like brain dynamics are usually measured after neural activity has been coarse-grained into continuous fields, leaving open which spike-level mechanisms can generate these macroscopic observables. We build a spatial leaky integrate-and-fire spiking neural network and explicitly transform spikes into activity-density and Hilbert phase fields. A delayed, distance-dependent, passive-dendrite regime reproducibly generates turbulence-like field structure, including high-amplitude phase-defect tracks, structure-function scaling, and power-law-favored continuous-field avalanche tails. Controls show that firing rate, vortex count, and avalanche tail fits are individually insufficient: destroying delayed propagation, dendritic filtering, or spike timing suppresses key field signatures, while random-space nulls can retain many mathematical phase defects but show weaker spatial structure and synaptic-delay transfer. Biologically motivated gates further shape the regime: PV-like perisomatic inhibition clamps phase dynamics, SST-like dendritic inhibition and projection-specific inhibitory facilitation preserve long-lived tracks, and a rate-constrained projection-STP regime expresses a roughly 200-ms episode at 12.25 Hz (full-record mean) across 12 seeds. These results use SNNs as a mechanistic testbed for spike-derived brain turbulence observables and show why phase defects and avalanche-like statistics must be interpreted jointly with spatial scaling and spike-level propagation.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2611.12627v1",
+        "published": "2026-11-09T16:09:21Z",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Control Siso Lti": [
+      {
+        "first_author": "Christian Fernandez Lorden",
+        "title": "Proportional Neuro-Impulsive Control of SISO LTI Systems",
+        "abstract": "This paper explores a controller that is at the crossroads of neuromorphic, i.e., spike-based, and impulsive control systems. The controller consists of a single integrate-and-fire-like neuron that generates an input proportional to the system output when the neuron variable reaches a threshold. We prove that any static output-feedback stabilizable single-input single-output (SISO) linear time-invariant (LTI) plant can be made semi-globally asymptotically stable (sGAS) in closed loop with the proposed neuro-impulsive controller. This improves on existing fixed-amplitude neuromorphic controllers, which only achieve practical stability, but at the price of using graded spiking inputs. Moreover, we provide an algorithm for choosing appropriate controller parameters given a set of admissible initial conditions. A numerical example of an inverted pendulum linearized around its upright equilibrium illustrates the method.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2611.13043v2",
+        "published": "2026-11-09T12:12:20Z",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Dynamics Data Sindy": [
+      {
+        "first_author": "Chuanxing Wang",
+        "title": "Extracting Single-Mode Rayleigh--Taylor Instability dynamics from data via SINDy",
+        "abstract": "Rayleigh-Taylor instability (RTI) is of fundamental importance in fields such as inertial confinement fusion and supernova explosions, and its evolution is commonly described by potential--flow theory and buoyancy--drag models. However, both types of models struggle to accurately capture the overshoot behavior of bubble and spike velocities, as well as the subsequent reacceleration stage. To address these limitations, we develop a physics-constrained, data-driven framework based on the integral formulation of Sparse Identification of Nonlinear Dynamics (SINDy), which extracts low-dimensional dynamical equations for bubble and spike evolution directly from data. By introducing the nondimensional initial amplitude $A_0 = kη_0$ as an explicit parameter, we identify distinct dynamical equations for the bubble and the spike based on data spanning multiple Atwood numbers and initial amplitudes. The resulting low-dimensional dynamical equations not only reproduce the overshoot behavior of the velocity with good accuracy, but also capture the reacceleration stage well, while maintaining high predictive accuracy at unseen values of the wavenumber, acceleration, and Atwood number. This work provides a physics-constrained, data-driven framework complementary to conventional potential-flow and buoyancy--drag models, accurately describing the dynamical evolution of the bubble and spike at high Atwood numbers, and provides a new perspective for directly extracting the dynamical equations of interfacial instabilities from data.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2611.07666v1",
+        "published": "2026-11-05T08:48:54Z",
+        "is_arxiv": true
+      }
+    ],
     "Topic: Rhic Beam Energy": [
       {
         "first_author": "STAR Collaboration",
@@ -123613,161 +123987,6 @@
         "link": "https://doi.org/10.1016/j.jhepr.2026.102087",
         "published": "2026-11-01",
         "is_arxiv": false
-      }
-    ],
-    "Topic: Behavioral Policy Differentiation": [
-      {
-        "first_author": "Catherine Rodriquez",
-        "title": "Characterizing Behavioral Policy Differentiation under Aggregation and Credit Assignment in Co-Evolved Spiking Neural Network Ensembles",
-        "abstract": "Spiking neural network ensembles distribute intelligent capabilities across multiple members, enabling the efficiency of smaller models. Prior work has developed approaches to co-evolve these ensembles by optimizing marginal contribution fitness in an evolutionary optimization paradigm to encourage behavioral differentiation among ensemble members, with control tasks especially benefiting from co-evolution strategies. While it was speculated that co-evolution through marginal fitness encourages behavioral policy differentiation in control problems, this had not yet been tested. In this work, we study how credit assignment and ensemble aggregation methods influence member policy differentiation on a variety of standard control problems: CartPole, Acrobot, and MountainCar. For ensemble member credit assignment, we consider marginal and shared contribution fitness. For ensemble aggregation, we consider Winner-Take-All and Mean aggregation. We performed a $2\\times2$ factorial experiment, generating metrics for policy differentiation, action disagreement, and state-action occupancy. We find that marginal contribution credit generally produced more behaviorally differentiated member policies than shared credit under both aggregation methods, with the exception of MountainCar under Mean aggregation. Unexpectedly, we also find that the aggregation technique itself has little effect on influencing differentiation, except on MountainCar where Winner-Take-All reduces it under shared credit but not under marginal credit. Finally, qualitative analysis of individual evolved ensembles reveals intuitive divisions of control among members.",
-        "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2611.37661v1",
-        "published": "2026-11-27T15:59:48Z",
-        "is_arxiv": true
-      }
-    ],
-    "Topic: Pion Pair Source": [
-      {
-        "first_author": "Matyas Molnar",
-        "title": "Fully three-dimensional Lévy femtoscopic analysis of the pion pair source in UrQMD Au + Au collisions using a fast Fourier transform",
-        "abstract": "Measurements of two-pion Bose--Einstein correlations motivate the use of Lévy-stable distributions to describe the non-Gaussian shape of pion emission sources. In this work, we studied like-sign charged pion pairs in 0--10\\% central Au+Au collisions simulated with UrQMD in hadronic cascade mode at fifteen collision energies in the range $\\snn=3$--$27$ GeV. We compared two methods for extracting the Lévy index $α$ and the three radii $\\rout$, $\\rside$, and $\\rlong$. In the direct method, we simultaneously fitted the out, side, and long projections of the pair-separation distribution $D(ρ)$. In the fast Fourier transform (FFT) method, we constructed the quantum-statistical correlation function from the full distribution and fitted it in three dimensions. At fixed transverse mass, both methods yielded an overall decrease in $α$ and an increase in the radii with collision energy. Across the matched bins, the FFT fits gave median reductions of 8\\% in $α$ and 15\\% in $\\rlong$ relative to the $D(ρ)$ fits. The FFT fits also gave a larger $\\rside$, while $\\rout$ was similar in the two analyses. In a separate $D(ρ)$ analysis at 3 GeV, the negative pion pairs tended to give slightly larger $α$ and $\\rlong$ than the positive pairs, with overlapping systematic uncertainties.",
-        "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2611.37384v1",
-        "published": "2026-11-27T12:50:51Z",
-        "is_arxiv": true
-      }
-    ],
-    "Topic: World Modeling Visual": [
-      {
-        "first_author": "Shuhan Ye",
-        "title": "SpikWM: Efficient End-to-End Spiking World Modeling for Visual Planning",
-        "abstract": "Goal-conditioned planning with image observations and goals requires predictions that distinguish visual states and action consequences. Spiking neural networks offer sparse computation, but single-step spikes can obscure motion cues and merge actions with different physical outcomes. We propose the Spiking Latent World Model (SpikWM), an end-to-end joint-embedding predictive architecture (JEPA) with one simulation step per image and one neural update per latent position. Spiking Regional Encoding retains spatial cues through regional pooling. Bi-Spike Action Encoding combines positive and negative binary responses, while Causal Membrane Prediction carries subthreshold evidence across the latent history with learned group-wise time constants. The encoder and predictor are trained jointly on reward-free image--action trajectories using next-embedding prediction and SIGReg. With a common planner, SpikWM achieves mean success rates of $88.67\\%$, $97.33\\%$, $99.33\\%$, and $86.67\\%$ on Push-T, Two-Room, Reacher, and OGBench-Cube, respectively, outperforming two spiking baselines. Push-T ablations support each module, and controlled replays examine responses to appearance and physical state changes. Under a matched planning budget, SpikWM reduces estimated arithmetic energy by $75.6\\%$ relative to LeWM. Code will be released at https://github.com/ShawnYE618/SpikWM.",
-        "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2611.22981v1",
-        "published": "2026-11-17T16:00:02Z",
-        "is_arxiv": true
-      }
-    ],
-    "Topic: Cms Open Data": [
-      {
-        "first_author": "Zhipeng Cui",
-        "title": "AI-Assisted Analysis of CMS Open Data: Prompt J/psi Cross-Section Measurements in pp and Peripheral PbPb Collisions at sqrt(S)= 7 TeV and sqrt(sNN) = 2.76 TeV",
-        "abstract": "We investigate the use of an artificial-intelligence (AI) coding agent, supervised by human physicists, for collider physics analyses using CMS Open Data. OpenAI Codex performs dimuon event selection, two-dimensional invariant-mass and decay-length fits, Monte Carlo detector simulations, and systematic uncertainty evaluation after acquiring physics and experimental knowledge from published studies and external references, with human review at each stage. The workflow is tested on two CMS datasets, with custom full-detector simulations used to determine acceptance and reconstruction efficiencies. In proton-proton collisions at sqrt(s) = 7 TeV, prompt J/psi differential cross sections are measured versus transverse momentum and rapidity. The ratios of remeasured to published CMS cross sections have a mean of 1.000 and an RMS spread of 0.215 across 39 bins. In peripheral (50-100% centrality) PbPb collisions at sqrt(s_NN) = 2.76 TeV, the corresponding prompt J/psi fiducial cross-section ratios have a mean of 1.158 and an RMS spread of 0.225 across six intervals. We identify agent failure modes and demonstrate the importance of structured human review in ensuring reliable results.",
-        "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2611.22723v1",
-        "published": "2026-11-17T12:58:27Z",
-        "is_arxiv": true
-      }
-    ],
-    "Topic: Antiphase Synchronization Biomorphic": [
-      {
-        "first_author": "Artem Guba",
-        "title": "Hierarchical Control of Antiphase Synchronization in Biomorphic Spiking Neural Architectures for Locomotor Control",
-        "abstract": "Central pattern generators (CPGs) provide a biologically inspired foundation for adaptive locomotor control, yet systematically characterizing their dynamic regimes in spiking neural networks remains challenging. This study introduces a framework for identifying and stabilizing antiphase synchronization in a biomorphic spiking CPG model embedded in a closed neuromuscular loop. A composite synchronization metric is developed, integrating phase coherence, amplitude balance, and temporal stability. Its performance is evaluated across systematically varied stimulation waveforms and synaptic configurations. Statistical analysis reveals that stimulation type dominates regime determination, with tonic drive yielding the most robust antiphase synchronization. Periodic inputs induce nonlinear saturation and context-dependent network routing. Although synaptic weights alone show limited discriminative power, they significantly modulate robustness within a given stimulation context, with reciprocal Ia interneuron connections emerging as key stabilizers. The proposed composite metric achieves robust antiphase detection, outperforming traditional phase-only measures while preserving biophysical interpretability. These findings establish a statistically validated, hierarchical modeling approach in which external drive defines the operating regime and targeted synaptic configurations fine-tune dynamic stability, providing actionable guidelines for closed-loop neuromechanical controllers and adaptive neuroprosthetic interfaces.",
-        "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2611.22639v3",
-        "published": "2026-11-17T11:55:19Z",
-        "is_arxiv": true
-      }
-    ],
-    "Topic: Directed Flow": [
-      {
-        "first_author": "Guangyu Zheng",
-        "title": "Observation of Strong Directed Flow for $φ$ Mesons in the High Baryon Density Region at RHIC",
-        "abstract": "We report measurements of the rapidity-odd directed flow ($v_{1}$) of $φ$ mesons in 10--40\\% Au+Au collisions at $\\sqrt{sNN}=3.0$--4.5 GeV from the STAR fixed-target program at RHIC, together with the collider-energy measurement at $\\sqrt{sNN}=7.7$ GeV. Despite its mesonic nature, the $φ$-meson $v_{1}$ exhibits a magnitude comparable to that of protons and $Λ$ baryons and is significantly larger than that of $K^{0}_{S}$ mesons in the high-baryon-density region. Comparisons with UrQMD calculations indicate that the observed $φ$-meson directed flow is consistent with production through high-mass baryon resonances and the collective motion of baryons influenced by baryonic mean-field interactions. These results provide new experimental constraints on baryon-resonance production and strange-hadron transport dynamics in dense QCD matter.",
-        "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2611.20400v2",
-        "published": "2026-11-16T01:59:31Z",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "Lipei Du",
-        "title": "Probing initial baryon stopping and equation of state with rapidity-dependent directed flow of identified particles",
-        "abstract": "Using a ($3+1$)-dimensional hybrid framework with parametric initial conditions, we study the rapidity-dependent directed flow ${v}_{1}(y)$ of identified particles, including pions, kaons, protons, and lambdas in heavy-ion collisions. Cases involving $\\mathrm{Au}+\\mathrm{Au}$ collisions are considered, performed at $\\sqrt{{s}_{NN}}$ ranging from 7.7 to 200 GeV. The dynamics in the beam direction is constrained using the measured pseudorapidity distribution of charged particles and the net proton rapidity distribution. Within this framework, the directed flow of mesons is driven by the sideward pressure gradient from the tilted source, and that of baryons mainly due to the initial asymmetric baryon distribution with respect to the beam axis driven by the transverse expansion. Our approach successfully reproduces the rapidity- and beam energy-dependence of ${v}_{1}$ for both mesons and baryons. We find that the ${v}_{1}(y)$ of baryons has strong constraining power on the initial baryon stopping, and together with that of mesons, the directed flow probes the equation of state of the dense nuclear matter at finite chemical potentials.",
-        "venue": "Physical review. C",
-        "link": "https://doi.org/10.1103/physrevc.108.l041901",
-        "published": "2023-10-09",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Ze-Fang Jiang",
-        "title": "Hyperon polarization and its relation with directed flow in high-energy nuclear collisions",
-        "abstract": "We investigate the hyperon polarization and its relation with the directed flow of the quark-gluon plasma (QGP) in non-central Au+Au collisions at $\\sqrt{s_{\\textrm{NN}}} = 27$ GeV. A modified 3-dimensional (3D) Glauber model is developed and coupled to a (3+1)-D viscous hydrodynamic evolution of the QGP. Within this framework, we obtain a satisfactory simultaneous description of the directed flow of identified particles and $Λ$ polarization, and show sensitivity of polarization to both the tilted geometry and the longitudinal flow profile of the QGP. A non-monotonic transverse momentum dependence of the $Λ$ polarization is found in our calculation, which is absent from hydrodynamic simulation using other initialization methods and can be tested by future experimental data with higher precision. The relation between the global polarization and directed flow of $Λ$ is explored as the longitudinal flow field or the medium deformation varies. Due to the common origin of these two observables, their combination may provide a more stringent constraint on the initial condition of the QGP.",
-        "venue": "arXiv (Cornell University)",
-        "link": "https://doi.org/10.48550/arxiv.2307.04257",
-        "published": "2023-07-09",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "the STAR Collaboration",
-        "title": "Observation of the electromagnetic field effect via charge-dependent directed flow in heavy-ion collisions at the Relativistic Heavy Ion Collider",
-        "abstract": "The deconfined quark-gluon plasma (QGP) created in relativistic heavy-ion collisions enables the exploration of the fundamental properties of matter under extreme conditions. Non-central collisions can produce strong magnetic fields on the order of $10^{18}$ Gauss, which offers a probe into the electrical conductivity of the QGP. In particular, quarks and anti-quarks carry opposite charges and receive contrary electromagnetic forces that alter their momenta. This phenomenon can be manifested in the collective motion of final-state particles, specifically in the rapidity-odd directed flow, denoted as $v_1(\\mathsf{y})$. Here we present the charge-dependent measurements of $dv_1/d\\mathsf{y}$ near midrapidities for $π^{\\pm}$, $K^{\\pm}$, and $p(\\bar{p})$ in Au+Au and isobar ($_{44}^{96}$Ru+$_{44}^{96}$Ru and $_{40}^{96}$Zr+$_{40}^{96}$Zr) collisions at $\\sqrt{s_{\\rm NN}}=$ 200 GeV, and in Au+Au collisions at 27 GeV, recorded by the STAR detector at the Relativistic Heavy Ion Collider. The combined dependence of the $v_1$ signal on collision system, particle species, and collision centrality can be qualitatively and semi-quantitatively understood as several effects on constituent quarks. While the results in central events can be explained by the $u$ and $d$ quarks transported from initial-state nuclei, those in peripheral events reveal the impacts of the electromagnetic field on the QGP. Our data put valuable constraints on the electrical conductivity of the QGP in theoretical calculations.",
-        "venue": "arXiv (Cornell University)",
-        "link": "https://doi.org/10.48550/arxiv.2304.03430",
-        "published": "2023-04-07",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "STAR Collaboration",
-        "title": "Electric-charge-dependent directed flow splitting of produced quarks in Au+Au collisions",
-        "abstract": "We report directed flow ($v_1$) of multistrange baryons ($Ξ$ and $Ω$) and improved $v_1$ data for $K^{-}$, $\\bar{p}$, $\\barΛ$ and $ϕ$ in Au+Au collisions at $\\sqrt{s_{\\mathrm{NN}}}=$27 and 200 GeV from the STAR experiment at the Relativistic Heavy Ion Collider (RHIC). We focus on particles whose constituent quarks are not transported from the incoming nuclei but instead are produced in the collisions. At intermediate impact parameters, we examine quark coalescence behavior for particle combinations with identical quark content, and search for any departure from this behavior (``splitting'') for combinations having non-identical quark content. Under the assumption of quark coalescence for produced quarks, the splitting strength appears to increase with the electric charge difference of the constituent quarks in the combinations, consistent with electromagnetic effect expectations.",
-        "venue": "arXiv (Cornell University)",
-        "link": "https://doi.org/10.48550/arxiv.2304.02831",
-        "published": "2023-04-06",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "Ze-Fang Jiang",
-        "title": "Directed flow and global polarization in Au+Au collisions across energies covered by the beam energy scan at RHIC",
-        "abstract": "We study the directed flow of identified particles in Au+Au collisions at $\\sqrt{s_\\text{NN}}=7.7$ to 62.4 GeV. The Glauber model is extended to include both a tilted deformation of the QGP fireball with respect to the longitudinal direction and a non-zero longitudinal flow velocity gradient in the initial state. By combining this improved initial condition with a (3+1)-dimensional viscous hydrodynamic model calculation, we obtain a satisfactory description of the transverse momentum spectra and the rapidity dependent directed flow coefficient of different hadron species. Our calculation indicates the sensitivity of the hadron directed flow, especially its splitting between protons and antiprotons, to both the initial geometry and the initial longitudinal flow velocity. Therefore, the combination of directed flow of different hadrons can provide a tight constraint on the initial condition of nuclear matter created in heavy-ion collisions. The initial condition extracted from the directed flow is further tested with the global polarization of $Λ$ and $\\barΛ$ within the same theoretical framework, where we obtain a reasonable description of these hyperon polarization observed at different collision energies at RHIC.",
-        "venue": "arXiv (Cornell University)",
-        "link": "https://doi.org/10.48550/arxiv.2301.02960",
-        "published": "2023-01-08",
-        "is_arxiv": true
-      }
-    ],
-    "Topic: Supervised Neuromorphic Protection": [
-      {
-        "first_author": "Saurabh Prabhakar",
-        "title": "Directionally Supervised Neuromorphic Protection for Distribution Systems Using Local Measurements",
-        "abstract": "Reliable protection under varying power system operating conditions requires rapid fault detection while preserving selectivity against external faults and non-fault disturbances. This requirement is particularly challenging in communication-free schemes, where relays must determine trip conditions solely from local electrical measurements. To address this challenge, this paper proposes a directionally supervised neuromorphic protection scheme that integrates disturbance-responsive leaky integrate-and-fire dynamics with a direction-dependent firing threshold to distinguish internal faults from reverse-direction events. The unified relay architecture combines local disturbance detection, directional discrimination, and spike-based trip generation without requiring inter-relay communication. Its performance is evaluated under grid-connected and islanded conditions using a ring microgrid and the IEEE 13-node distribution feeder. Across 240 evaluated fault scenarios, the framework achieves median operating times of 5.4--7.6 ms across the two networks, with 78% of cases operating within 10 ms and 95% within 20 ms. It also maintains protection security during load disturbances, while fault-resistance analysis confirms its response under high-resistance faults. Controller-hardware-in-the-loop (CHIL) experiments using an RTDS simulator and an external dSPACE controller demonstrate trip-command assertion in approximately 10 ms and 5 ms for the tested single-line-to-ground and three-phase-to-ground faults, respectively. The results establish real-time feasibility within the evaluated conditions and characterize operating-time variability across fault types and resistance levels for different network configurations.",
-        "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2611.16711v1",
-        "published": "2026-11-12T12:29:32Z",
-        "is_arxiv": true
-      }
-    ],
-    "Topic: Turbulence-Like Dynamics Spatial": [
-      {
-        "first_author": "Zequan Liu",
-        "title": "Spike-to-Field Mechanisms of Turbulence-Like Dynamics in Spatial Spiking Neural Networks",
-        "abstract": "Neural avalanches and turbulence-like brain dynamics are usually measured after neural activity has been coarse-grained into continuous fields, leaving open which spike-level mechanisms can generate these macroscopic observables. We build a spatial leaky integrate-and-fire spiking neural network and explicitly transform spikes into activity-density and Hilbert phase fields. A delayed, distance-dependent, passive-dendrite regime reproducibly generates turbulence-like field structure, including high-amplitude phase-defect tracks, structure-function scaling, and power-law-favored continuous-field avalanche tails. Controls show that firing rate, vortex count, and avalanche tail fits are individually insufficient: destroying delayed propagation, dendritic filtering, or spike timing suppresses key field signatures, while random-space nulls can retain many mathematical phase defects but show weaker spatial structure and synaptic-delay transfer. Biologically motivated gates further shape the regime: PV-like perisomatic inhibition clamps phase dynamics, SST-like dendritic inhibition and projection-specific inhibitory facilitation preserve long-lived tracks, and a rate-constrained projection-STP regime expresses a roughly 200-ms episode at 12.25 Hz (full-record mean) across 12 seeds. These results use SNNs as a mechanistic testbed for spike-derived brain turbulence observables and show why phase defects and avalanche-like statistics must be interpreted jointly with spatial scaling and spike-level propagation.",
-        "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2611.12627v1",
-        "published": "2026-11-09T16:09:21Z",
-        "is_arxiv": true
-      }
-    ],
-    "Topic: Control Siso Lti": [
-      {
-        "first_author": "Christian Fernandez Lorden",
-        "title": "Proportional Neuro-Impulsive Control of SISO LTI Systems",
-        "abstract": "This paper explores a controller that is at the crossroads of neuromorphic, i.e., spike-based, and impulsive control systems. The controller consists of a single integrate-and-fire-like neuron that generates an input proportional to the system output when the neuron variable reaches a threshold. We prove that any static output-feedback stabilizable single-input single-output (SISO) linear time-invariant (LTI) plant can be made semi-globally asymptotically stable (sGAS) in closed loop with the proposed neuro-impulsive controller. This improves on existing fixed-amplitude neuromorphic controllers, which only achieve practical stability, but at the price of using graded spiking inputs. Moreover, we provide an algorithm for choosing appropriate controller parameters given a set of admissible initial conditions. A numerical example of an inverted pendulum linearized around its upright equilibrium illustrates the method.",
-        "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2611.13043v2",
-        "published": "2026-11-09T12:12:20Z",
-        "is_arxiv": true
-      }
-    ],
-    "Topic: Dynamics Data Sindy": [
-      {
-        "first_author": "Chuanxing Wang",
-        "title": "Extracting Single-Mode Rayleigh--Taylor Instability dynamics from data via SINDy",
-        "abstract": "Rayleigh-Taylor instability (RTI) is of fundamental importance in fields such as inertial confinement fusion and supernova explosions, and its evolution is commonly described by potential--flow theory and buoyancy--drag models. However, both types of models struggle to accurately capture the overshoot behavior of bubble and spike velocities, as well as the subsequent reacceleration stage. To address these limitations, we develop a physics-constrained, data-driven framework based on the integral formulation of Sparse Identification of Nonlinear Dynamics (SINDy), which extracts low-dimensional dynamical equations for bubble and spike evolution directly from data. By introducing the nondimensional initial amplitude $A_0 = kη_0$ as an explicit parameter, we identify distinct dynamical equations for the bubble and the spike based on data spanning multiple Atwood numbers and initial amplitudes. The resulting low-dimensional dynamical equations not only reproduce the overshoot behavior of the velocity with good accuracy, but also capture the reacceleration stage well, while maintaining high predictive accuracy at unseen values of the wavenumber, acceleration, and Atwood number. This work provides a physics-constrained, data-driven framework complementary to conventional potential-flow and buoyancy--drag models, accurately describing the dynamical evolution of the bubble and spike at high Atwood numbers, and provides a new perspective for directly extracting the dynamical equations of interfacial instabilities from data.",
-        "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2611.07666v1",
-        "published": "2026-11-05T08:48:54Z",
-        "is_arxiv": true
       }
     ],
     "Topic: Connection Loss": [
@@ -299144,17 +299363,6 @@
         "abstract": "İnsanlık tarihi kadar eski olan suç, nedenleri ve sonuçlarıyla toplumları etkileyen bir olgudur. Suçu ortaya çıkaran ve birbiriyle etkileşim halinde olan birçok faktör bulunmaktadır. Bu faktörler değişik bilim dalları tarafından ele alınmakta ve suçu önlemeye yönelik çalışmalar yapılmaktadır. Bu bilim dallarından biri de coğrafya olup, mekânın suç oluşumundaki rolünü açıklamaya çalışmaktadır. Kuşkusuz suç bir mekân parçası üzerinde gerçekleşmektedir. Suçun mekândaki dağılışı, diğer olaylarla bağlantıları ve sebep‐sonuç ilişkisi ve dağılışı açısından coğrafyanın inceleme alanı içerisindedir. Yerleşim merkezlerinde işlenen suçların sayısı doğrudan nüfus miktarı ile ilgilidir. Bir yerleşim biriminde nüfus ne kadar fazla ise suç işlenme olasılığı da o kadar yüksektir. Bu bakımdan barındırdığı nüfus miktarı ve kozmopolit yapısıyla kentler kır yerleşmelerine göre suç üretme kapasiteleri daha yüksek olan yerleşmelerdir. Sahip olduğu zenginlik, yabancılaşma ve zayıflayan sosyal denetim mekanizmaları kentlerde suçun işlenmesi için ideal bir ortam oluşturmaktadır. Bu yerleşmelerden biri de Erzincan kentidir. Bu çalışmada Erzincan kentinde meydana gelen suç türleri ve bu suçlar arasında en fazla görülen kişiye karşı işlenen suçlar incelenmiştir. Kişiye karşı işlenen suçların dağılımı ve bu dağılıma etki eden sosyo-mekânsal farklılıklar irdelenmiştir. Bu amaç doğrultusunda Erzincan İl Emniyet Müdürlüğü 2017 yılına ait suç istatistiklerinden yararlanılmıştır. Elde edilen veriler doğrultusunda kişiye karşı işlenen suç türleri ile kent içi arazi kullanımı ve sosyoekonomik özellikler arasındaki bağlantılar ele alınmıştır. Suç olayları zaman mekân boyutuyla incelenerek coğrafi bakış açısıyla yorumlanmaya çalışılmıştır.",
         "venue": "The journal of academic social science studies/The journal of academic social science",
         "link": "https://doi.org/10.29228/jasss.29146",
-        "published": "2020-01-01",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Memristive Devices": [
-      {
-        "first_author": "Bipin Rajendran",
-        "title": "Memristive devices for spiking neural networks",
-        "abstract": "",
-        "venue": "Elsevier eBooks",
-        "link": "https://doi.org/10.1016/b978-0-08-102782-0.00015-0",
         "published": "2020-01-01",
         "is_arxiv": false
       }
