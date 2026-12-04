@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-03T00:36:09.683852+00:00",
+  "generated_at_utc": "2026-12-04T00:40:10.388611+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30682,
+  "total_papers": 30691,
   "categories": {
     "LLM": [
       {
@@ -19996,6 +19996,24 @@
         "is_arxiv": false
       },
       {
+        "first_author": "Michail Rontionov",
+        "title": "NIR2FPGA: Compiling Dataflow Accelerators from the Neuromorphic Intermediate Representation",
+        "abstract": "Neuromorphic computing algorithms and hardware exploit temporal sparsity of neural computation to reduce energy and latency relative to conventional neural networks. The co-design gap between neuromorphic hardware and software platforms remains a significant barrier to progress in the field. The Neuromorphic Intermediate Representation (NIR) addresses this by formalising computations as platform-independent graphs of dynamical systems, representing neuromorphic computations as a composition of ``primitives'' which build up complex models or spiking neural networks (SNNs). NIR has been used as a comparability layer across platforms, but its effectiveness in communicating semantics is untested. In this paper, we test this assumption by constructing a compiler that lowers a NIR graph into a digital circuit, executable by an FPGA. We (1) establish a theoretical framework to carry NIR primitives across various computational environments, (2) implement a toolchain, \\NAME, to compile an input NIR graph into a streaming dataflow accelerator optimised for throughput, and (3) evaluate our claimed advantages using the output accelerator targeting a PYNQ-Z2 FPGA. To evaluate the effectiveness of primitive-level verification, we show the discretisation and quantisation effects of our accelerator, which outlines how an accelerator can be verified bottom up. We demonstrate general applicability by successfully compiling a spiking wavelet encoder for the MIT-BIH dataset and a dense network solving MNIST. The wavelet encoder is able to effectively encode a signal from the MIT-BIH dataset at 2,848 samples per second, and the MNIST network compares favourably in performance and utilisation metrics, processing 2.8x more images than Spiker+. This work demonstrates a novel FPGA dataflow compilation using NIR as the input representation, and lays for future NIR iterations.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.04296v1",
+        "published": "2026-12-02T18:32:16Z",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Dongwhi Kim",
+        "title": "FLASCHE: A Feedforward Location Activated Spike-based Computational-CAM Hardening Edge-processor Using Hierarchical Feature Extraction for Rapid On-Chip Learning and Inference",
+        "abstract": "In this paper, we introduce a memory centric learning algorithm suitable for edge devices. In particular, an advanced spike location dependent plasticity(SLDP) algorithm suitable for hardware implementation, FLASCHE, is developed to utilize Content-Addressable Memory(CAM) in a scalable fashion. The algorithm avoids the use of multiplication. Instead, it relies on hardware-friendly pattern matching, counting, summation, and sorting. The algorithm is developed on MNIST dataset, where inputs are 8 bit values. We employ a hybrid input processing data structure where 8 bits of input are used to form convolution filters, while the learning mechanism is based on a subarray of 1 bit spike representations for a pixel location. This hybrid structure enables a compact CAM structure and allows scaling to larger images. On an MNIST dataset, we achieved 97.97% accuracy for software simulation, which could also be achieved in hardware without loss of accuracy. As a proof of concept, we programmed a scaled down learning/inferencing model for a Digits dataset based on our architecture on an FPGA to demonstrate 99.33% accuracy with core learning and inference computation times of 6.9 ms for a 1500 training image dataset and 7.5 $μ$s/image respectively, at a 50 MHz clock rate. Our architecture demonstrates that the algorithm can be applied to fields where low-power, rapid on-device learning is required.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.02491v1",
+        "published": "2026-11-29T12:20:22Z",
+        "is_arxiv": true
+      },
+      {
         "first_author": "Johel Padilla",
         "title": "A Four-Plane Neuromorphic Operating Architecture Unifying Weight-Free Structural Self-Repair, Core-Death Failover, and Scar-Free Continual Learning",
         "abstract": "Autonomous neuromorphic processors, chronic brain–computer interfaces (BCIs), and embodied edge agents must simultaneously learn continually across non-stationary environments and heal physical hardware or biological degradation—without supervision during trauma or oracle backups of synaptic weights and axonal delays. Existing continual learning and structural self-repair paradigms fail when coupled on a shared spiking substrate due to the Plasticity–Pathology–Clock Trilemma: (i) pathological disinhibition from severed vetoes or dead interneurons drives un-gated three-factor plasticity to functionally amputate channels in weight space, engraving a permanent Synaptic Scar that corrupts consolidated manifolds even after physical restoration; (ii) legitimate task learning alters baseline spike concordances, blinding static monitors into chronic spurious synaptogenesis; and (iii) synaptic sprouting onto dead somata (n_{1,u†} = 0) is futile. Here we introduce PIO-Cortical-OS, a four-plane neuromorphic operating architecture verified across 12 machine-checked Lean 4.14.0 theorems (CorticalOS.lean, 0 sorry, zero custom axioms) and 50 SHA-256 pre-registered confirmatory seeds (700 total lifecycle runs). Plane 1 pairs Dale-polarised CUSUM, multi-lag polarised Kendall tau_b, and algebraic cancellation telemetry (kappa = C_E / D_E) with a dual-timescale Topological Circuit Breaker. Plane 2 unites surprise-gated three-factor Online EWC with Post-Consolidation Topological Re-Anchoring. Plane 3 detects soma death via 5x64-bit POPCNT = 0 persistence and recruits dormant reserve LIF cores calibrated weight-free by Layer-3 dual concordance-and-rate homeostasis. Plane 4 governs polling via the Discrete Extramental Clock (RECD), compressing somatic scans by 1.68x (0.412 uJ per 102,400-tick lifecycle in 45 nm CMOS—4,543x below dense online FP32 BPTT and 101x below continuous 4-lag matrix scanning). Across five-phase cortical continual learning (2,500 multi-lag synapses) and a closed-loop 2D intracortical neuroprosthesis under progressive gliosis and 45-degree visuomotor rotation, all 8 of 8 pre-registered hypotheses (H1–H8) are confirmed (Holm FWER p_adj = 8.0e-5): PIO-Cortical-OS achieves 0.8688 lifelong accuracy (0.8880 multi-task retention vs. 0.6248 for EWC alone), eliminates 100% of spurious post-drift alarms (0.0 vs. 103.8), rescues 100% of dead somata, and elevates 0-degree washout motor retention from 0.493 (EWC) and 0.822 (un-gated scar) to 0.963 (98.3% of healthy ceiling). Includes the complete reproducible replication archive (Lean 4 proofs, SHA-256 pre-registration manifest, modular pio_cortical_os Python SDK, figure/manuscript generators, and 50-seed CSV/JSON datasets; MIT license for software code, CC BY 4.0 for manuscript and documentation).",
@@ -20039,6 +20057,15 @@
         "link": "https://doi.org/10.1007/s40766-026-00085-8",
         "published": "2026-11-24",
         "is_arxiv": false
+      },
+      {
+        "first_author": "Hamed Poursiami",
+        "title": "HDMark: Holographic Multi-Bit Model Watermarking for Intellectual Property Protection in Hyperdimensional Computing",
+        "abstract": "Hyperdimensional computing (HDC) models deployed on edge hardware are valuable intellectual property that is easy to steal, since a trained classifier consolidates its learned knowledge into a compact set of class prototype hypervectors; yet protecting their ownership through watermarking remains largely unexplored. We present HDMark, the first model watermarking framework native to HDC, which encodes ownership in the same hyperdimensional algebra the model computes with. HDMark maps a multi-bit owner identity to secret quasi-orthogonal carriers, superimposes them holographically onto the trained class prototypes, and verifies ownership with a statistical test. Across four datasets and three HDC learning rules, HDMark leaves accuracy essentially unchanged and verifies a 64-bit identity in 99.8% of trials at p < 0.001. We derive closed-form expressions for prediction fidelity and bit recovery that match measurements within 0.4 pp mean absolute error. The watermark survives fine-tuning and low-bit quantization, while attempting to erase it through noise injection, pruning, or overwriting severely degrades model accuracy. We further identify a dimension-permutation attack specific to HDC, which reorders hypervector coordinates to evade verification without altering predictions, and counter it through encoder realignment. Finally, an AMD ZCU104 FPGA implementation confirms that HDMark adds no hardware overhead, remains bit-exact under aggressive undervolting, and stays verifiable under timing faults until the classifier itself fails.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.31781",
+        "published": "2026-11-24",
+        "is_arxiv": true
       },
       {
         "first_author": "Manh V. Nguyen",
@@ -51142,6 +51169,15 @@
         "is_arxiv": false
       },
       {
+        "first_author": "John Loverich",
+        "title": "Supervised Hebbian Class Networks: Learning Without Backpropagation",
+        "abstract": "This paper introduces Supervised Hebbian Class Networks as a method for training multi- layer perceptrons and convolutional networks without gradient calculations or backpropagation. Each neuron in a learned layer is assigned a class, while connections follow the usual fully connected or convolutional pattern. The method combines a class-based supervision rule shared across layers with a Lion optimizer adapted to Hebbian activity products. All layers train together throughout the run, and their activities provide class predictions directly, without a separately trained classifier. The experiments test the method on MNIST with a multilayer perceptron and on CIFAR-10 with a convolutional networ",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.24314",
+        "published": "2026-11-18",
+        "is_arxiv": true
+      },
+      {
         "first_author": "Michelle C. Miller",
         "title": "Homeostatic Plasticity Enables Stable Yet Tunable Neuronal Assemblies",
         "abstract": "Strongly interconnected neuronal populations, called assemblies, dynamically form through synaptic plasticity mechanisms and are thought to be a substrate for memories in the brain. Many models of assembly formation use Hebbian excitatory-to-excitatory plasticity, where coordinated activity strengthens recurrent structure. However, these models typically yield binary assembly outcomes: networks with either weak (no assembly) or maximally strong (assembly) connectivity. We consider networks with a combination of Hebbian excitatory-to-excitatory plasticity and inhibitory-to-excitatory synapses with plasticity that homeostatically stabilizes excitatory neuron firing at a target value. When we set excitatory-to-excitatory plasticity to be , in that potentiation and depression are balanced at the homeostatic target firing rate, we find a stable continuum of synaptic strengths, and assembly structure is no longer binary. We use a recurrent network of spiking neuron models and an associated mean-field theory to identify this continuum as a line attractor in synaptic weight space. While along the attractor homeostasis ensures that neuronal firing rates are invariant, the dynamical response properties of the network are quite malleable, with strongly coupled networks having high gain and longer timescale responses. Using our mean-field theory we show how correlated stochastic spiking activity among the excitatory neurons can destroy the line attractor, yet this can be mitigated when correlated inputs are shared across the excitatory and inhibitory neurons. Altogether, we provide a learning framework based on homeostasis, where a tunable and flexible assembly structure is possible.",
@@ -60431,6 +60467,15 @@
         "venue": "Sensors",
         "link": "https://doi.org/10.3390/s26237462",
         "published": "2026-11-25",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Graham Findlay",
+        "title": "Local sleep in wake is widespread across the rat cortex and tracks sleep need",
+        "abstract": "During non-rapid eye movement (NREM) sleep, cortical neurons alternate between ON periods of firing and OFF periods of silence, the latter accounting for the slow waves of the EEG. Converging evidence indicates that OFF periods can also occur locally during extended wake (\"local sleep\"), at a behavioral cost, but whether this phenomenon is ubiquitous across the cortex, whether some areas are more resilient than others, and whether it can also provide any benefit, remain open questions. Here we recorded from 11 cortical areas (and claustrum) in 15 rats using high-density Neuropixels probes and detected OFF periods with a novel method that captures spatially restricted and irregularly shaped events mischaracterized or missed by traditional methods. We found OFF periods during extended wake in every region tested, with no evidence that any area is spared. Over the course of sleep deprivation, OFF periods became more frequent, longer, larger, and quieter, and their features correlated with delta power on a per-event basis in both wake and NREM sleep, consistent with the notion that they reflect accumulating sleep need. The extent to which OFF periods overlapped across areas also increased across sleep deprivation. Finally, the rate of medium and large OFF periods during sleep deprivation was negatively correlated with their rebound in subsequent recovery sleep, consistent with the possibility that local sleep in wake partially discharges sleep need before the animal falls asleep.",
+        "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "link": "https://doi.org/10.64898/2026.11.22.768422",
+        "published": "2026-11-24",
         "is_arxiv": false
       },
       {
@@ -71258,7 +71303,7 @@
         "title": "Spiking World-Action Models for Robotic Manipulation",
         "abstract": "World action models (WAMs) predict how the world responds to actions and offer a promising path toward general embodied intelligence, but they are large and run the network many times per plan, so they are hard to deploy on robots. Spiking neural networks (SNNs) compute with sparse binary spikes and use additions instead of multiplications, which saves power. However, existing WAMs use dense videos as the world state, so a spiking version would spend most of its computation on the background. We therefore introduce SpikingWAM, the first spiking WAM, which uses a sparse task skeleton as the world state. Inspired by biological motor control, which attends only to the key positions of a task, the Task Skeleton State (TSS) keeps the keypoints of the arm and the task objects, and a small spiking front end estimates the object keypoints from images. Body Frame Spike Coding (BFSC) and Grid Coincidence Attention (GCA) keep millimetre precision, and the Persistent Single Step Readout (PSR) runs the network once per plan. On the simulated benchmarks LIBERO, LIBERO-Plus and RoboTwin 2.0, SpikingWAM achieves competitive success rates with far less energy than ANN methods and surpasses all compared methods on LIBERO-Plus. Real robot experiments further confirm its effectiveness. These results show that a task skeleton lets spiking networks implement WAMs at very low energy, offering a new solution for low power embodied intelligence. Project page: https://wxqnl.github.io/spikingwam/",
         "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2611.30041v1",
+        "link": "https://arxiv.org/abs/2611.30041v2",
         "published": "2026-11-23T04:48:43Z",
         "is_arxiv": true
       },
@@ -97133,10 +97178,10 @@
       {
         "first_author": "Aymen Rayane Khouas",
         "title": "Training Machine Learning Models at the Edge: A Survey",
-        "abstract": "Edge computing has gained significant traction in recent years, promising enhanced efficiency by integrating artificial intelligence capabilities at the edge. While the focus has primarily been on the deployment and inference of Machine Learning (ML) models at the edge, the training aspect remains less explored. This survey explores the concept of edge learning, specifically the optimization of ML model training at the edge. The objective is to comprehensively explore diverse approaches and methodologies in edge learning, synthesize existing knowledge, identify challenges, and highlight future trends. Utilizing Scopus and Web of Science advanced search, relevant literature on edge learning was identified, revealing a concentration of research efforts in distributed learning methods, particularly federated learning. This survey further provides a guideline for comparing techniques used to optimize ML for edge learning, along with an exploration of the different frameworks, libraries, and simulation tools available. In doing so, the paper contributes to a holistic understanding of the current landscape and future directions in the intersection of edge computing and machine learning, paving the way for informed comparisons between optimization methods and techniques designed for training at the edge.",
+        "abstract": "Edge computing has gained significant traction in recent years, promising enhanced efficiency by integrating artificial intelligence capabilities at the edge. While the focus has primarily been on the deployment and inference of Machine Learning (ML) models at the edge, the training aspect remains less explored. This survey explores the concept of edge learning, specifically the optimization of ML model training at the edge. The objective is to comprehensively explore diverse approaches and methodologies in edge learning, synthesize existing knowledge, identify challenges, and highlight future trends. Utilizing Scopus and Web of Science advanced search, relevant literature on edge learning was identified, revealing a concentration of research efforts in distributed learning methods, particularly federated learning. This survey further provides a guideline for comparing techniques used to optimize ML for edge learning, along with an exploration of the different frameworks, libraries, and simulation tools available. In doing so, the article contributes to a holistic understanding of the current landscape and future directions in the intersection of edge computing and ML, paving the way for informed comparisons between optimization methods and techniques designed for training at the edge.",
         "venue": "ACM Transactions on Intelligent Systems and Technology",
         "link": "https://doi.org/10.1145/3848509",
-        "published": "2026-09-17",
+        "published": "2026-12-02",
         "is_arxiv": false
       },
       {
@@ -112911,7 +112956,7 @@
         "abstract": "In classical electrodynamics, light waves propagating in vacuum do not interact. In quantum physics, however, photon-photon interactions are mediated by virtual particles, giving rise to the electromagnetic nonlinearity of vacuum (EMNV). A direct measurement of EMNV would test a long-standing prediction of quantum electrodynamics and constrain new physics models. Despite its fundamental significance and extensive efforts to detect it, free-space EMNV has not yet been directly measured in the laboratory. Here, we propose a tabletop all-optical measurement of EMNV based on resonantly enhanced four-wave mixing in focusing optical resonators with a circulating power of a few megawatts. As a key experimental step toward this measurement, we demonstrate a resonator reaching a circulating power of 2.5 MW, approaching the parameter range needed to detect EMNV at the level predicted by quantum electrodynamics.",
         "venue": "Physical Review A",
         "link": "https://doi.org/10.1103/lyn8-qy7m",
-        "published": "2026-10-28",
+        "published": "2026-12-02",
         "is_arxiv": false
       },
       {
@@ -114714,7 +114759,7 @@
       {
         "first_author": "Sai Koukuntla",
         "title": "SLAy-ing oversplitting errors in high-density electrophysiology spike sorting",
-        "abstract": "High-density electrophysiological probes produce simultaneous recordings of hundreds of single neurons, enabling studies of neuronal populations at high spatiotemporal resolution. Drawing scientific insights from these large-scale data first requires spike sorting to identify the timing and neuronal identity of the recorded action potentials. While scalable, automated spike sorters systematically oversplit spikes from individual ground-truth neurons into multiple detected units—errors that require time-consuming manual curation to correct. Here we introduce the Spike-sorting Lapse Amelioration System (SLAy), an algorithm that uses spike waveform similarity and cross-correlogram metrics to automatically merge oversplit units. Across a range of animal models, brain regions and probe geometries, SLAy recovers ~97% of merges identified by human curators, and human curators agree with ~90% of SLAy’s merges. SLAy also identifies valid merges that human curators miss initially. When used alongside automated unit quality labeling, SLAy enables reliable, fully automated spike-sorting curation, a critical capability as electrophysiological recordings grow rapidly in scale.",
+        "abstract": "High-density electrophysiological probes produce simultaneous recordings of hundreds of single neurons, enabling studies of neuronal populations at high spatiotemporal resolution. Drawing scientific insights from these large-scale data first requires spike sorting to identify the timing and neuronal identity of the recorded action potentials. While scalable, automated spike sorters systematically oversplit spikes from individual ground-truth neurons into multiple detected units-errors that require time-consuming manual curation to correct. Here we introduce the Spike-sorting Lapse Amelioration System (SLAy), an algorithm that uses spike waveform similarity and cross-correlogram metrics to automatically merge oversplit units. Across a range of animal models, brain regions and probe geometries, SLAy recovers ~97% of merges identified by human curators, and human curators agree with ~90% of SLAy's merges. SLAy also identifies valid merges that human curators miss initially. When used alongside automated unit quality labeling, SLAy enables reliable, fully automated spike-sorting curation, a critical capability as electrophysiological recordings grow rapidly in scale.",
         "venue": "Nature Methods",
         "link": "https://doi.org/10.1038/s41592-026-03311-7",
         "published": "2026-12-01",
@@ -116157,6 +116202,35 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Equation State": [
+      {
+        "first_author": "Renan Góes-Hirayama",
+        "title": "The impact of phase transitions on dilepton production",
+        "abstract": "We calculate dielectron yields at beam energies relevant for the CBM experiment at FAIR and the STAR Beam Energy Scan. The production of intermediate mass dielectrons is expected to increase in presence of a phase transition due to the latent heat. In this work, we use the SMASH+vHLLE hybrid model to quantify this enhancement in two scenarios: with a toy equation of state consisting of the Bag Model and Hadron Resonance Gas, separated by a Maxwell-constructed transition; and with a more realistic equation of state containing a critical endpoint, based on the 3D Ising universality class. We confirm that the dilepton yield increases when the system passes through a first-order phase transition, by about 7% in the realistic scenario.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.32712",
+        "published": "2026-11-24",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Tristan Gyure",
+        "title": "Four-dimensional QCD equation of state with a critical surface from contours of constant entropy density",
+        "abstract": "We present a new lattice-QCD-based equation of state in the four-dimensional space of $(T,μ_B,μ_Q,μ_S)$ which features a critical surface. This is obtained by generalizing the expansion of constant entropy density contours across the multiple conserved charges of QCD. Since this expansion permits the presence of a first-order phase transition, this is the first lattice QCD based equation of state in four dimensions with a critical surface. We parametrize the chemical potential space using spherical coordinates $(μ,θ,φ)$, reducing the problem to a one-dimensional extrapolation in $(T,μ)$ at fixed angles that, together, span the full 4D space. By integrating the extrapolated entropy density, we reconstruct the pressure, from which we obtain the conserved charge densities, their susceptibilities and the speed of sound. Our results agree quantitatively with other lattice QCD constructions at low chemical potentials in the crossover region, and predict the emergence of a first-order phase transition at higher chemical potentials. We study equation of state properties in detail under heavy-ion collision (HIC) conditions for the strangeness and electric charge densities ($n_S=0,~n_Q=0.4n_B$), where we find the CP location at $(T_c,μ_{B,c},μ_{Q,c},μ_{S,c})=(115\\pm7,646\\pm72,-12\\pm3,117\\pm16)$ MeV. In particular, we find a strong non-monotonic dependence of baryon number susceptibilities along the chemical freeze-out line at $\\sqrt{s_{NN}} \\lesssim 7.7$ GeV. Finally, we outline further applications of the 4D equation of state, including charge-neutral matter relevant to neutron stars and large isospin density relevant to cosmic trajectories in the early Universe.",
+        "venue": "arXiv (Cornell University)",
+        "link": "https://doi.org/10.48550/arxiv.2610.20806",
+        "published": "2026-10-14",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Akihiko Monnai",
+        "title": "QCD equation of state at finite chemical potentials for relativistic nuclear collisions",
+        "abstract": "We review the equation of state of QCD matter at finite densities. We discuss the construction of the equation of state with net baryon number, electric charge, and strangeness using the results of lattice QCD simulations and hadron resonance gas models. Its application to the hydrodynamic analyses of relativistic nuclear collisions suggests that the interplay of multiple conserved charges is important in the quantitative understanding of the dense nuclear matter created at lower beam energies. Several different models of the QCD equation of state are discussed for comparison.",
+        "venue": "International Journal of Modern Physics A",
+        "link": "https://doi.org/10.1142/s0217751x21300076",
+        "published": "2021-03-10",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Faddeev Faddeev--Yakubovsky Equations": [
       {
         "first_author": "Rimantas Lazauskas",
@@ -116400,11 +116474,11 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Hal Qcd": [
+    "Topic: Qcd Interaction": [
       {
         "first_author": "Faisal Etminan",
-        "title": "Structure and Binding of the \\texorpdfstring{$pnΩ^-$}{pnOmega} System with a Near-Unitary \\texorpdfstring{$NΩ$}{NOmega} Interaction from Physical-Point Lattice QCD",
-        "abstract": "The binding and spatial structure of the \\(pnΩ^-\\) system are investigated in the \\(I(J^P)=0(5/2^+)\\) channel using the physical-point HAL QCD \\(NΩ({}^{5}S_2)\\) interaction. The pairwise Hamiltonian includes the spin-triplet \\(pn\\) interaction and the finite-size Coulomb attraction in the \\(pΩ^-\\) pair. The three-body Schrödinger equation is solved with the Gaussian Expansion Method (GEM), including all three Jacobi rearrangement configurations. For the central HAL QCD potential at \\(t/a=14\\), the calculated three-body binding energy is \\(18.63\\) MeV, corresponding to a separation energy of \\(16.39\\) MeV relative to the \\(d+Ω^-\\) threshold. The spatial structure is examined through interparticle root-mean-square distances, pair and spectator radial distributions, and the correlation between the two Jacobi coordinates. Relative to a frozen-deuteron folded reference, the full three-body solution exhibits a substantially more compact spectator distribution and a contracted \\(pn\\) pair. The dependence on the Euclidean-time choice of the HAL QCD potential is also assessed. The results characterize the three-body rearrangement induced by the attractive \\(NΩ\\) interaction within the adopted pairwise model.",
+        "title": "Structure and Binding of the \\(pnΩ^-\\) System with the Physical-Point Lattice QCD \\(NΩ\\) Interaction",
+        "abstract": "The binding and spatial structure of the \\(pnΩ^-\\) system are investigated in the \\(I(J^P)=0(5/2^+)\\) channel using the physical-point HAL QCD \\(NΩ({}^{5}S_2)\\) interaction. The pairwise Hamiltonian includes the spin-triplet \\(pn\\) interaction and the finite-size Coulomb attraction in the \\(pΩ^-\\) pair. The three-body Schrödinger equation is solved with the Gaussian Expansion Method (GEM), including all three Jacobi rearrangement configurations. For the central HAL QCD potential at \\(t/a=14\\), the three-body state lies \\(16.39\\pm2.0\\,(\\mathrm{stat})\\,{}^{+2.4}_{-2.2}\\,(\\mathrm{sys})\\) MeV below the \\(d+Ω^-\\) threshold, where the statistical uncertainty is obtained by mapping the lattice uncertainty of the \\(nΩ^-\\) binding energy onto the three-body system and the systematic one from the Euclidean-time dependence of the potential. The three-body binding closely follows the \\(nΩ^-\\) binding; earlier HAL QCD potentials with a larger \\(NΩ\\) binding give a correspondingly deeper state. The spatial structure is examined through interparticle root-mean-square distances, pair and spectator radial distributions, and the correlation between the two Jacobi coordinates. Relative to the free deuteron and a frozen-deuteron folded reference, the full three-body solution exhibits a contracted \\(pn\\) pair and a substantially more compact spectator distribution.",
         "venue": "arXiv",
         "link": "https://doi.org/10.48550/arxiv.2611.25573",
         "published": "2026-11-19",
@@ -120406,17 +120480,6 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Sqrt Textrm Gev": [
-      {
-        "first_author": "S.S. Liu",
-        "title": "Proton and kaon production in Au+Au collisions at $$\\sqrt{s_\\textrm{NN}}=3$$ GeV",
-        "abstract": "",
-        "venue": "Nuclear Science and Techniques",
-        "link": "https://doi.org/10.1007/s41365-026-02084-0",
-        "published": "2026-11-11",
-        "is_arxiv": false
-      }
-    ],
     "Topic: Gluon Saturation": [
       {
         "first_author": "Farid Salazar",
@@ -120426,6 +120489,17 @@
         "link": "https://doi.org/10.48550/arxiv.2611.15897",
         "published": "2026-11-11",
         "is_arxiv": true
+      }
+    ],
+    "Topic: Sqrt Textrm Gev": [
+      {
+        "first_author": "S.S. Liu",
+        "title": "Proton and kaon production in Au+Au collisions at $$\\sqrt{s_\\textrm{NN}}=3$$ GeV",
+        "abstract": "",
+        "venue": "Nuclear Science and Techniques",
+        "link": "https://doi.org/10.1007/s41365-026-02084-0",
+        "published": "2026-11-11",
+        "is_arxiv": false
       }
     ],
     "Topic: Clonal Hematopoiesis": [
@@ -121213,17 +121287,6 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Scalable Physical Deep": [
-      {
-        "first_author": "Yongbo Zhang",
-        "title": "Scalable physical deep learning using optical dynamics with state-skipping training and single-map architecture",
-        "abstract": "The escalating energy demands for high-performance machine learning have sparked growing interest in unconventional computing paradigms rooted in physical systems. At the core of this emerging direction is the leveraging of physical properties to design computing frameworks that integrate strong learning capabilities, efficient training strategies, and practical implementability. Here, we present a simple, efficient, and scalable framework aimed at achieving this, and validate it on an optoelectronic platform. This framework features our proposed training mechanism—state-skipping direct feedback alignment—which eliminates access to intermediate states of the system and thereby significantly simplifies the error backpropagation process, enhancing both training efficiency and practical feasibility. Compared to conventional deep neural networks, our approach substantially reduces computational costs and training parameter count while achieving comparable performance. Furthermore, we integrate our scheme into modern architectures, attaining improved performance with an approximately 40% reduction in computational resources. Notably, our approach challenges the scaling laws of conventional counterparts, underscoring its strong scalability and practical promise.",
-        "venue": "Nature Computational Science",
-        "link": "https://doi.org/10.1038/s43588-026-01075-w",
-        "published": "2026-11-05",
-        "is_arxiv": false
-      }
-    ],
     "Topic: Colour Glass Condensate": [
       {
         "first_author": "Edmond Iancu",
@@ -121233,6 +121296,17 @@
         "link": "https://doi.org/10.48550/arxiv.2611.07842",
         "published": "2026-11-05",
         "is_arxiv": true
+      }
+    ],
+    "Topic: Scalable Physical Deep": [
+      {
+        "first_author": "Yongbo Zhang",
+        "title": "Scalable physical deep learning using optical dynamics with state-skipping training and single-map architecture",
+        "abstract": "The escalating energy demands for high-performance machine learning have sparked growing interest in unconventional computing paradigms rooted in physical systems. At the core of this emerging direction is the leveraging of physical properties to design computing frameworks that integrate strong learning capabilities, efficient training strategies, and practical implementability. Here, we present a simple, efficient, and scalable framework aimed at achieving this, and validate it on an optoelectronic platform. This framework features our proposed training mechanism—state-skipping direct feedback alignment—which eliminates access to intermediate states of the system and thereby significantly simplifies the error backpropagation process, enhancing both training efficiency and practical feasibility. Compared to conventional deep neural networks, our approach substantially reduces computational costs and training parameter count while achieving comparable performance. Furthermore, we integrate our scheme into modern architectures, attaining improved performance with an approximately 40% reduction in computational resources. Notably, our approach challenges the scaling laws of conventional counterparts, underscoring its strong scalability and practical promise.",
+        "venue": "Nature Computational Science",
+        "link": "https://doi.org/10.1038/s43588-026-01075-w",
+        "published": "2026-11-05",
+        "is_arxiv": false
       }
     ],
     "Topic: Global Sensitivity": [
@@ -121308,14 +121382,14 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Spatial Coherence": [
+    "Topic: Sensing-Aware Polarity Coding": [
       {
-        "first_author": "Guangyu Zheng",
-        "title": "Probing the Spatial Coherence of Chiral-Imbalance Fluctuations with Hyperon Spin Correlations",
-        "abstract": "Topological fluctuations in the quark-gluon plasma can generate local chiral imbalances whose spatial coherence remains difficult to access with conventional charge-separation measurements. We propose differential hyperon-pair spin correlations as a probe of both the strength and spatial organization of these fluctuations. Fluctuations of the axial chemical potential $μ_5$ can induce pair correlations even when the mean helicity polarization vanishes. Using the AMPT model, we find that the magnitude of the hyperon spin correlation probes the magnitude and spatial coherence scale of $μ_5$, while the ratio of short- and long-range correlations varies strongly with the spatial coherence scale, but only weakly with $μ_{5}$ over the range of explored parameters. These observables provide an experimentally testable strategy for constraining the spatial structure of chiral-imbalance fluctuations.",
+        "first_author": "Yaya Etiabi",
+        "title": "Neuromorphic Integrated Sensing, Communication, and Computation: Sensing-Aware Polarity Coding of Spike-Based Waveforms for Split Inference",
+        "abstract": "This letter presents a neuromorphic integrated sensing, communication, and computation (ISCC) architecture mapping spiking neural network (SNN) activations to impulse-radio ultra-wideband waveforms with sensing-aware polarity coding. The design preserves spike values, support, and transmit energy. Compared with coding optimized on coordinate-shuffled SNN activations, it reduces mean normalized integrated sidelobe level by 42.6% and increases the probability of correctly ranging a weaker target by 9.8 percentage points at a 20-dB strong-to-weak power ratio. These results demonstrate that sensing-aware polarity coding can improve sensing without compromising communication under coherent compensation, highlighting the potential of spike-based waveforms for neuromorphic ISCC.",
         "venue": "arXiv",
-        "link": "https://doi.org/10.48550/arxiv.2611.04970",
-        "published": "2026-11-03",
+        "link": "https://arxiv.org/abs/2612.03346v1",
+        "published": "2026-12-02T07:57:35Z",
         "is_arxiv": true
       }
     ],
@@ -121327,6 +121401,17 @@
         "venue": "arXiv",
         "link": "https://arxiv.org/abs/2612.01617v1",
         "published": "2026-12-01T11:52:27Z",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: How Recall Stochastic": [
+      {
+        "first_author": "Dean Brand",
+        "title": "How to Recall Using Stochastic Quantum Spiking Neural Networks",
+        "abstract": "Quantum spiking neurons keep state information between time steps: QLIF [1] neurons store memory in the measured qubit, while SQS [2] neurons use dedicated unmeasured qubits. This note introduces an SQS ansatz that adds a read gate per memory qubit, demonstrating long-term recall.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.02535v1",
+        "published": "2026-12-01T09:26:56Z",
         "is_arxiv": true
       }
     ],
@@ -123361,6 +123446,28 @@
         "is_arxiv": true
       }
     ],
+    "Topic: Hal Qcd": [
+      {
+        "first_author": "Faisal Etminan",
+        "title": "Structure and Binding of the \\texorpdfstring{$pnΩ^-$}{pnOmega} System with a Near-Unitary \\texorpdfstring{$NΩ$}{NOmega} Interaction from Physical-Point Lattice QCD",
+        "abstract": "The binding and spatial structure of the \\(pnΩ^-\\) system are investigated in the \\(I(J^P)=0(5/2^+)\\) channel using the physical-point HAL QCD \\(NΩ({}^{5}S_2)\\) interaction. The pairwise Hamiltonian includes the spin-triplet \\(pn\\) interaction and the finite-size Coulomb attraction in the \\(pΩ^-\\) pair. The three-body Schrödinger equation is solved with the Gaussian Expansion Method (GEM), including all three Jacobi rearrangement configurations. For the central HAL QCD potential at \\(t/a=14\\), the calculated three-body binding energy is \\(18.63\\) MeV, corresponding to a separation energy of \\(16.39\\) MeV relative to the \\(d+Ω^-\\) threshold. The spatial structure is examined through interparticle root-mean-square distances, pair and spectator radial distributions, and the correlation between the two Jacobi coordinates. Relative to a frozen-deuteron folded reference, the full three-body solution exhibits a substantially more compact spectator distribution and a contracted \\(pn\\) pair. The dependence on the Euclidean-time choice of the HAL QCD potential is also assessed. The results characterize the three-body rearrangement induced by the attractive \\(NΩ\\) interaction within the adopted pairwise model.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.25573",
+        "published": "2026-11-19",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Spatial Coherence": [
+      {
+        "first_author": "Guangyu Zheng",
+        "title": "Probing the Spatial Coherence of Chiral-Imbalance Fluctuations with Hyperon Spin Correlations",
+        "abstract": "Topological fluctuations in the quark-gluon plasma can generate local chiral imbalances whose spatial coherence remains difficult to access with conventional charge-separation measurements. We propose differential hyperon-pair spin correlations as a probe of both the strength and spatial organization of these fluctuations. Fluctuations of the axial chemical potential $μ_5$ can induce pair correlations even when the mean helicity polarization vanishes. Using the AMPT model, we find that the magnitude of the hyperon spin correlation probes the magnitude and spatial coherence scale of $μ_5$, while the ratio of short- and long-range correlations varies strongly with the spatial coherence scale, but only weakly with $μ_{5}$ over the range of explored parameters. These observables provide an experimentally testable strategy for constraining the spatial structure of chiral-imbalance fluctuations.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.04970",
+        "published": "2026-11-03",
+        "is_arxiv": true
+      }
+    ],
     "Topic: Rhic Beam Energy": [
       {
         "first_author": "STAR Collaboration",
@@ -124431,26 +124538,6 @@
         "link": "https://arxiv.org/abs/2610.22484v1",
         "published": "2026-10-15T18:00:11Z",
         "is_arxiv": true
-      }
-    ],
-    "Topic: Equation State": [
-      {
-        "first_author": "Tristan Gyure",
-        "title": "Four-dimensional QCD equation of state with a critical surface from contours of constant entropy density",
-        "abstract": "We present a new lattice-QCD-based equation of state in the four-dimensional space of $(T,μ_B,μ_Q,μ_S)$ which features a critical surface. This is obtained by generalizing the expansion of constant entropy density contours across the multiple conserved charges of QCD. Since this expansion permits the presence of a first-order phase transition, this is the first lattice QCD based equation of state in four dimensions with a critical surface. We parametrize the chemical potential space using spherical coordinates $(μ,θ,φ)$, reducing the problem to a one-dimensional extrapolation in $(T,μ)$ at fixed angles that, together, span the full 4D space. By integrating the extrapolated entropy density, we reconstruct the pressure, from which we obtain the conserved charge densities, their susceptibilities and the speed of sound. Our results agree quantitatively with other lattice QCD constructions at low chemical potentials in the crossover region, and predict the emergence of a first-order phase transition at higher chemical potentials. We study equation of state properties in detail under heavy-ion collision (HIC) conditions for the strangeness and electric charge densities ($n_S=0,~n_Q=0.4n_B$), where we find the CP location at $(T_c,μ_{B,c},μ_{Q,c},μ_{S,c})=(115\\pm7,646\\pm72,-12\\pm3,117\\pm16)$ MeV. In particular, we find a strong non-monotonic dependence of baryon number susceptibilities along the chemical freeze-out line at $\\sqrt{s_{NN}} \\lesssim 7.7$ GeV. Finally, we outline further applications of the 4D equation of state, including charge-neutral matter relevant to neutron stars and large isospin density relevant to cosmic trajectories in the early Universe.",
-        "venue": "arXiv (Cornell University)",
-        "link": "https://doi.org/10.48550/arxiv.2610.20806",
-        "published": "2026-10-14",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "Akihiko Monnai",
-        "title": "QCD equation of state at finite chemical potentials for relativistic nuclear collisions",
-        "abstract": "We review the equation of state of QCD matter at finite densities. We discuss the construction of the equation of state with net baryon number, electric charge, and strangeness using the results of lattice QCD simulations and hadron resonance gas models. Its application to the hydrodynamic analyses of relativistic nuclear collisions suggests that the interplay of multiple conserved charges is important in the quantitative understanding of the dense nuclear matter created at lower beam energies. Several different models of the QCD equation of state are discussed for comparison.",
-        "venue": "International Journal of Modern Physics A",
-        "link": "https://doi.org/10.1142/s0217751x21300076",
-        "published": "2021-03-10",
-        "is_arxiv": false
       }
     ],
     "Topic: Unified State-Dynamics": [
