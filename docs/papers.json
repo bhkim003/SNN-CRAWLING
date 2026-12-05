@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-04T00:40:10.388611+00:00",
+  "generated_at_utc": "2026-12-05T00:26:33.552037+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30691,
+  "total_papers": 30701,
   "categories": {
     "LLM": [
       {
@@ -15,6 +15,15 @@
         "link": "https://doi.org/10.1145/3845814.3850063",
         "published": "2027-04-10",
         "is_arxiv": false
+      },
+      {
+        "first_author": "Wangcheng Tao",
+        "title": "SpikeRSI: Recursive Self-Improvement for Spiking Neural Network Design",
+        "abstract": "In recursive self-improvement (RSI), AI systems design better AI systems and improve how they design them. Spiking neural networks (SNNs) are ideal targets for RSI, because they respond quickly, serve diverse scenarios, offer a large design space, and train at low cost. Architecture, neuron dynamics, and temporal processing jointly define a spiking model, which is judged by both accuracy and synaptic operations (SynOps). Current neural architecture search for SNNs explores a predefined space, and program search with large language models (LLMs) uses an LLM as a variation operator inside a fixed evolutionary procedure. We present SpikeRSI, which brings RSI to SNN design. An agent improves complete spiking models together with the procedure that produces them. In a sighted search, the agent derives each change from spike-level reasoning about the trained models, for instance about the input spike rate and SynOps of each layer. The procedure includes screening runs, design rules, and plans, and later iterations inherit and refine it. Resource-aware objectives weigh accuracy against SynOps. A soft constraint trades one against the other, and a hard constraint caps SynOps. With the same initial model, LLM, and budget of 100 trained candidates, SpikeRSI outperforms EoH, FunSearch, and OpenArchEvo on four datasets under both constraints. Under the hard constraint, it improves the accuracy of the initial model by 6.5 to 19.7 points. Under the soft constraint, its selected models need 6% to 13% of the SynOps of the initial model. On CIFAR10-DVS, SpikeRSI also improves larger initial models with residual and transformer architectures.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.05516v1",
+        "published": "2026-12-03T11:40:01Z",
+        "is_arxiv": true
       },
       {
         "first_author": "Xiubo Liang",
@@ -78,6 +87,15 @@
         "link": "https://arxiv.org/abs/2611.31884v1",
         "published": "2026-11-24T03:43:51Z",
         "is_arxiv": true
+      },
+      {
+        "first_author": "Donghyun Lee",
+        "title": "SpikePool: Event-driven spiking transformer with pooling attention",
+        "abstract": "",
+        "venue": "Neurocomputing",
+        "link": "https://doi.org/10.1016/j.neucom.2026.135763",
+        "published": "2026-11-24",
+        "is_arxiv": false
       },
       {
         "first_author": "Romaric Mazna",
@@ -157,15 +175,6 @@
         "abstract": "Genomic foundation models (GFMs) such as evolutionary scale modeling (ESM) are increasingly applied to variant effect prediction in clinical genomics, yet their adversarial robustness remains underexplored. We present SafeGenes, an evaluation framework combining input-space attacks, a discrete single-nucleotide variant (SNV)-reachable HotFlip attack, and a soft-prompt-triggered backdoor. Across cardiomyopathy and arrhythmia datasets, iterative attacks severely degrade discrimination: projected gradient descent (PGD) reduces the area under the curve (AUC) by more than 30 percentage points, and the false-positive rate at 95% sensitivity collapses to nearly 1.0, misclassifying virtually all benign variants as pathogenic. The backdoor selectively elevates the pseudo-log-likelihood ratio (PLLR) scores of benign variants and transfers across ESM architectures. A single population-observed background substitution inverts pathogenicity ranking below chance, lowering the AUC from 0.76 to 0.39, showing that these vulnerabilities are biologically realizable. SafeGenes provides an open auditing framework for adversarial robustness in genomic AI.",
         "venue": "Cell Reports Methods",
         "link": "https://doi.org/10.1016/j.crmeth.2026.101667",
-        "published": "2026-11-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Donghyun Lee",
-        "title": "SpikePool: Event-driven spiking transformer with pooling attention",
-        "abstract": "",
-        "venue": "Neurocomputing",
-        "link": "https://doi.org/10.1016/j.neucom.2026.135763",
         "published": "2026-11-01",
         "is_arxiv": false
       },
@@ -60501,8 +60510,8 @@
         "title": "Understanding Spike Encoding across IoT Sensing Modalities: An Empirical Study",
         "abstract": "Spiking neural networks (SNNs) offer a path to energy-efficient sensing on Internet of Things (IoT) devices. The input encoder shapes that opportunity by changing the cues available for recognition and the work required to process them. We study these choices across wireless, inertial, surface electromyographic, and tactile sensing. For wireless activity recognition, interleaving reduces estimated energy for arithmetic in the network layers, latency from the prepared input window to returned scores, and energy on the graphics processing unit and system-on-chip (GPU/SoC) rail, compared with repeating the full window on Jetson AGX Orin. With the same input size at each SNN time step, repeating a compact input can yield higher mean development accuracy than interleaving. The inertial experiments show that higher accuracy can come at higher device cost. Direct input can also be faster and more accurate than an event encoder while using less energy on the measured rail, even when its estimated energy for arithmetic in the network layers is higher. Level crossings improve grasp recognition on a later day for previously observed users. In tactile slip detection, level crossings shift the balance between missed slips and false alarms, and checkpoint selection can reverse which input offers higher slip recall. We use these findings to outline how edge sensing systems can profile encoders against the signal structure, the errors that matter to the task, and the cost of the full inference pipeline.",
         "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2611.11317v1",
-        "published": "2026-11-08T11:42:09Z",
+        "link": "https://doi.org/10.48550/arxiv.2611.11317",
+        "published": "2026-11-08",
         "is_arxiv": true
       },
       {
@@ -104141,6 +104150,15 @@
     ],
     "Multimodal Learning": [
       {
+        "first_author": "Zhuyan Yin",
+        "title": "Cross-modal evidence conflict fusion for smart grid intrusion detection",
+        "abstract": "Smart-grid intrusion detection faces three coupled challenges: generalization to unseen events, unequal evidence quality across modalities, and false alarms caused by sensor perturbations. Random sample-level splitting can produce optimistic estimates when neighboring samples from the same event occur in both the training and test sets. This paper presents the Cross-Modal Evidence Conflict Fusion model (CMECF), which combines modal credibility, pairwise evidence conflict, conflict-conditioned message passing, and encoder-level physics-consistency constraints over four synchronized evidence streams: PMU measurements, control-panel logs, protective-relay logs, and Snort alerts. On the MSU/ORNL binary dataset, Random Forest recorded macro-F1 of 0.896 under a random split and 0.564 under an event-level split. In the seed-42 event-level evaluation, CMECF recorded macro-F1 of 0.595, weighted-F1 of 0.623, and $$\\textrm{FPR}_{\\textrm{A}}$$ of 0.604; the corresponding Random Forest macro-F1 and $$\\textrm{FPR}_{\\textrm{A}}$$ were 0.564 and 0.722. Under the PMU Gaussian perturbation at $$\\sigma =0.3$$ , macro-F1 was 0.523 for CMECF and 0.378 for Random Forest. CMECF has approximately $$105\\,\\textrm{K}$$ parameters and a model-forward latency of 1.5 ms per sample on the stated hardware. All comparative results come from a single seed-42 run and are reported descriptively. Within this evidence, CMECF records the highest observed macro-F1 and weighted-F1, the lowest measured false-positive rate, stronger performance retention under the evaluated PMU perturbation, and a compact millisecond-scale four-modality inference profile.",
+        "venue": "Discover Artificial Intelligence",
+        "link": "https://doi.org/10.1007/s44163-026-02400-y",
+        "published": "2026-11-17",
+        "is_arxiv": false
+      },
+      {
         "first_author": "Rachel A. Dalley",
         "title": "Human neocortical glutamatergic neurons revealed through multimodal profiling",
         "abstract": "The human neocortex underlies higher cognition, yet our understanding of its neuronal diversity is limited by sparse access to viable tissue, inconsistent cell-type definitions, and limited multimodal data. Although single-cell transcriptomics has transformed our understanding of cell type diversity, transcriptomic data alone cannot explain neuronal function. Here, we introduce a multimodal patch sequencing (patch-seq) resource of human neocortical glutamatergic neurons spanning cortical layers 2-6. Combining morphoelectric features with spatial transcriptomic data to provide laminar context, we sampled 39 of 42 transcriptomically defined glutamatergic neuron types. This systematic approach enabled the identification of unique phenotypes for understudied populations in the human neocortex including L4 intratelencephalic, L5/6 near-projecting, and diverse L6 neurons. Human, macaque, and mouse comparisons of transcriptomically homologous L5 neurons reveal that morphoelectric differences across species were subclass specific. This dataset provides a unified multimodal reference for studying human cortical circuitry and neuronal diversity.",
@@ -113394,6 +113412,15 @@
         "is_arxiv": false
       },
       {
+        "first_author": "Fujie Naoto",
+        "title": "Operational Nihilism and Subtractive Neural Development: The Nine Bodily Practices, Sensorimotor Plasticity, and Embodied Spiking Neural Networks",
+        "abstract": "This study proposes an engineering programme in which bodily practice changes the conditions of neural development, rather than merely improving the execution of a fixed controller. The nine bodily practices of Operational Nihilism are translated into measurable interventions on sensory coverage, movement continuity, contact dynamics, adaptive whole-body tension, motor economy and recurrent learning. The proposed unit of causal comparison is an intervention-indexed sensorimotor history, not a universal body shape or a privileged neural architecture. A minimal synthetic benchmark compares five event-input histories in a teacher-gated, plastic feedforward spiking classifier. Across 32 paired seeds (160 histories), selective attenuation of a known, constructed nuisance cue during training improves mean shifted-probe accuracy from 27.61% to 99.33%; broader attenuation reduces that result to 93.75% while increasing output spikes on the same probe. An ordinary rate decoder also benefits from selective attenuation. The reverse-order gap falls from 47.79 to 0.55 percentage points as the update rate decreases; within-channel time shuffling has little effect on this task. A second, count-balanced order task identifies dependence on retained temporal traces and signal relays, but an ordinary temporal decoder achieves equal or better accuracy. Both benchmarks are synthetic and establish no clinical, physical-robot or hardware benefit. A staged research protocol then separates human skill acquisition, tactile-body-map development, SNN plasticity, closed-loop robotic control and whole-system energy. The contribution is a testable method for separating developmental sensory-history effects from the necessity of specific neural operations. A separate nonspiking temporal-computation benchmark supplies comparison constraints for memory, intermediate-state access and learning-rule substitution; its results are not pooled with the present experiments.",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "link": "https://doi.org/10.5281/zenodo.24562363",
+        "published": "2026-11-26",
+        "is_arxiv": false
+      },
+      {
         "first_author": "Aris Karampelas Timotijevic",
         "title": "Brain-Inspired User Positioning for mmWave Beam Management",
         "abstract": "Wireless positioning is a key enabling functionality of high-frequency, highly directional wireless systems. Supporting beam tracking depends on accurately translating channel state in- formation (CSI) estimations into position predictions. However, as urban propagation environments are inherently highly complex, determining the process that connects the CSI with the mobile user position is a difficult task. Motivated by this observation, a great amount of effort was put on designing user positioning schemes that employ conventional machine learning approaches, such as k-nearest neighbors (k-NN), and convolutional neural networks (CNNs). However, conventional models achieve low energy efficiency (EE). To counterbalance this disadvantage, brain-inspired neural processing units (NPUs) has recently been introduced. For their optimum operation, NPUs require the execution of a new type of neural models, namely spiking neural networks (SNNs). Inspired by this, in this paper, we present a wireless network architecture that enables CSI acquisition, translation into mobile user position information, and beamforming adaptation through novel convolutional SNN (CSNN) models. To train and assess the models' performance, we created datasets based on realistic ray-tracing-based simulations. We applied the CSNN architecture and compared its performance against fingerprinting k-NNs, and CNNs in terms of both computing- and communication-tailored performance metrics. The results highlight a trade-off between EE and user positioning accuracy.",
@@ -114735,6 +114762,439 @@
         "is_arxiv": false
       }
     ],
+    "Etc": [
+      {
+        "first_author": "Dennis Chemnitz",
+        "title": "A Dynamical Systems Perspective on the Analysis of Neural Networks",
+        "abstract": "",
+        "venue": "Springer eBooks",
+        "link": "https://doi.org/10.1007/978-3-032-19919-5_3",
+        "published": "2027-02-02",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Wenjie Wei",
+        "title": "Event-driven learning for spiking neural networks",
+        "abstract": "",
+        "venue": "Science China Information Sciences",
+        "link": "https://doi.org/10.1007/s11432-025-5176-6",
+        "published": "2026-11-24",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Bijaya Prasad Mishra",
+        "title": "मधसम नपल कङगरस",
+        "abstract": "नेपाली काङ्ग्रेसले आन्दोलनको सुरुवात मधेसबाट गरेको थियो । मधेसमा नेपाली काङ्ग्रेसले पार्टीको महाधिवेशनदेखि सशस्त्र भूमिगत आन्दोलन र सत्याग्रह गरेका छन् । राणा राजा र पञ्चायतको विरुद्धमा नेपाली काङ्ग्रेसले गरेका आन्दोलनको पलपलमा मधेस र मधेसीको साथ सहयोग रहदै आएको छ । मधेसको योगदानलाई कदर गर्दै रामनारायण मिश्र, परशुनारायण चौधरी, महेन्द्र नारायण निधी, डा. रामबरण यादवलाई काङ्ग्रेसले महामन्त्रीसम्म बनाएको थियो । विभिन्न पदाधिकारी र केन्द्रीय सदस्य भएका मधेसमूलकाहरूमा विजयकुमार गच्छदार, विमलेन्द्र निधी, महन्थ ठाकुर, चित्रलेखा यादव र सीतादेवी यादव, सूर्यनाथ दास यादव, राधाकृष्ण थारु र देवनाथदास यादव, शेख इद्रिसलगायतको नाम आउँछ । पछिल्लो समय नेपाली काङ्ग्रेसले आफ्नो विधानमा समावेशीको अवधारणा ल्याएपछि मधेसीमूल र थारुहरूबाट तोकिएकै सङ्ख्यामा केन्द्रीय सदस्यहरू भएका थिए । नेपाली काङ्ग्रेसले नेपालमा प्रजातन्त्र ल्याउनका लागि वि.सं. २००७ साल, वि.सं. २०१८ साल र वि.सं. २०३१ सालमा गरेको सशस्त्र आन्दोलनमा सहभागी भएर मधेसमूलका धेरैले शहादत प्राप्त गरेका थिए । राणाशासनविरुद्ध गिरिजाप्रसाद कोइरालाको नेतृत्वमा विराटनगरको जुल मिलमा सञ्चालन भएको मजदुर आन्दोलनलाई हौसला दिन आएका भारतीय नागरिक कुलदीप झा शहीद भएदेखि मधेसमूलका मानिसहरूले बलिदानी दिन सुरु गरेका थिए । राजा महेन्द्रलाई जनकपुरमा बम हानेका दुर्गानन्द झालाई २०२० माघ १५ गते फाँसी दिएका थिए । नेपाली काङ्ग्रेसले आह्वान गरेको जुनसुकै आन्दोलनमा मधेसमूलकाहरू सहभागी भएर सशादत प्राप्त गरेका थिए । नेपाली काङ्ग्रेसका लागि मधेसबाट धेरै शहीद भए । नेपाली काङ्ग्रेसलेसमेत मधेसीमूलका नेतालाई सांसद, मन्त्री, उपप्रधानमन्त्री र प्रथम राष्ट्रपतिसमेत बनाएको छ तर पनि मधेसका नेपाली काङ्ग्रेसका नेता, कार्यकर्ता र समर्थकहरूले मधेसले गरेको योगदानका आधारमा अवसरहरू नपाएको बताइरहेका छन् ।",
+        "venue": "Four Star Multidisciplinary Research Journal",
+        "link": "https://doi.org/10.3126/fsmrj.v1i1.87265",
+        "published": "2025-12-11",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "M. N. Hoda",
+        "title": "Editorial",
+        "abstract": "",
+        "venue": "International Journal of Information Technology",
+        "link": "https://doi.org/10.1007/s41870-025-02880-8",
+        "published": "2025-11-10",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Ole Petter Askheim",
+        "title": "Innledning",
+        "abstract": "",
+        "venue": "",
+        "link": "https://doi.org/10.23865/cdf.266.ch1",
+        "published": "2025-01-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Ю.И. Юдин",
+        "title": "Коррекция математической модели движения судна с помощью обученной нейросети",
+        "abstract": "Аппарат нейронных сетей используется для корректировки математической модели движения судна. Модель судна создана, т.е. традиционными средствами определены её параметры. Результаты симуляций маневрирования судна с использованием полученной модели показывают, что они не в полной мере соответствуют результатам аналогичных манёвров, выполненных при проведении натурных испытаний судна. Выполнена коррекция математической модели судна с использованием аппарата нейронных сетей. Обучающий нейронную сеть набор данных получен путём случайных вариаций параметров математической модели с последующими симуляциями маневрирования судна до получения необходимых значений параметров его поворотливости. При этом параметрами поворотливости считаются основные параметры циркуляции и манёвра «Зиг-Заг». В программной среде Statistica Neural Nets (SNN) произведено обучение нейронной сети на 500-а наборах указанных данных с использованием интеллектуального решателя проблем, встроенного в среду SNN. В процессе обучения нейронной сети входными переменными являются параметры поворотливости, полученные в результате симуляций манёвров с использованием математической модели судна, выходными – параметры модели. Обученная таким образом нейронная сеть позволяет по заданным параметрам поворотливости, полученными в процессе проведения натурных испытаний судна, определять совокупность параметров его математической модели. Если нам необходимо так скорректировать модель, чтобы она соответствовала изменившимся параметрам поворотливости, то введя их значения в качестве входных данных в уже обученную нейронную сеть, мы получим совокупность соответствующих значений параметров модели. Рассмотрена наиболее полная математическая модель в перемещениях, в которой количество параметров установлено равным 19-ти. Увеличено также число параметров поворотливости, которые используются в качестве входных переменных нейронной сети. Например, кроме значений кинематических параметров движения судна, соответствующих установившемуся периоду циркуляции (радиуса циркуляции, линейная скорости, угол дрейфа, угловая скорость), дополнительно введены значения времени в моменты поворота судна на 90, 180, 270 и 360 градусов, а также соответствующие указанным моментам времени координаты центра тяжести судна. С помощью указанных параметров циркуляции, используемых в качестве входных в нейронную сеть, после её обучения получены уточненные параметры математической модели движения судна как выходные переменные сети. Сделано ряд выводов о применимости настоящего подхода и степени его эффективности. The neural network apparatus is used to adjust the mathematical model of the vessel's movement. The ship model has been created, i.e. its parameters are determined by traditional means. The results of simulations of vessel maneuvering using the resulting model show that they do not fully correspond to the results of similar maneuvers performed during full-scale testing of the vessel. The mathematical model of the vessel was corrected using neural networks. The dataset training the neural network was obtained by random variations of the parameters of the mathematical model, followed by simulations of the vessel’s maneuvering until the required values ​​of its agility parameters are obtained. In this case, the parameters of agility are considered to be the main parameters of circulation and the “Zig-Zag” maneuver. In the Statistica Neural Nets (SNN) software environment, a neural network was trained on 500 sets of specified data using an intelligent problem solver built into the SNN environment. In the process of training a neural network, the input variables are the agility parameters obtained as a result of maneuver simulations using a mathematical model of the vessel, and the output variables are the model parameters. A neural network trained in this way makes it possible to determine the set of parameters of its mathematical model based on the given parameters of agility obtained during full-scale testing of the vessel. If we need to adjust the model so that it corresponds to the changed agility parameters, then by entering their values as input data into an already trained neural network, we will obtain a set of corresponding values of the model parameters. The most complete mathematical model in displacements is considered, in which the number of parameters is set to 19. The number of agility parameters that are used as input variables to the neural network has also been increased. For example, in addition to the values of the kinematic parameters of the vessel’s movement corresponding to the steady-state period of circulation (circulation radius, linear speed, drift angle, angular velocity), the time values at the moments of the ship’s turn by 90, 180, 270 and 360 degrees, as well as those corresponding to the specified moments, are additionally entered time coordinates of the vessel's center of gravity. Using the specified circulation parameters used as input to the neural network, after training it, refined parameters of the mathematical model of the vessel's movement were obtained as output variables of the network. A number of conclusions have been made about the applicability of this approach and the degree of its effectiveness.",
+        "venue": "МОРСКИЕ ИНТЕЛЛЕКТУАЛЬНЫЕ ТЕХНОЛОГИИ",
+        "link": "https://doi.org/10.37220/mit.2024.66.4.003",
+        "published": "2024-11-27",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Анисимова Э.С.",
+        "title": "Разработка и исследование программной системы биометрической аутентификации пользователя по динамике рукописной подписи с использованием нечетких признаков",
+        "abstract": "Сложность надежной биометрической аутентификации пользователя по динамике рукописных подписей обусловлена их высокой внутриклассовой вариативностью, связанной с изменениями физического и эмоционального состояния человека, а также условий написания. Существующие подходы не всегда обеспечивают достаточную точность и устойчивость к этим вариациям. Данная работа посвящена исследованию и разработке программной системы биометрической аутентификации, использующей аппарат теории нечетких множеств для повышения надежности распознавания. В работе предложена оригинальная признаковая модель динамической рукописной подписи, включающая набор статических и динамических признаков, в том числе нечеткие, учитывающие неопределенность и вариативность почерка. В качестве эталона подписи используется совокупность функций принадлежности, построенных на основе компонентов признаковой модели. Предложена архитектура системы распознавания, состоящая из подсистем обучения, создания модели тестовой подписи и принятия решения о подлинности. Разработана программная система, реализующая предложенный подход, с использованием математического пакета SciLab и языка программирования C++. Система предоставляет функционал регистрации пользователей и формирования обучающей выборки на основе подписей, введенных с помощью графического планшета, а также распознавание тестовых подписей. Экспериментальное исследование проведено на базе коллекции подписей MCYT Signature 100. В ходе исследования экспериментально определено оптимальное значение степени компактности кластера для построения функций принадлежности признаков, минимизирующее коэффициент равного уровня ошибок. Результаты экспериментов демонстрируют снижение коэффициента равного уровня ошибок по сравнению с известными методами, что свидетельствует об эффективности предложенного подхода. Применение нечетких признаков способствует повышению устойчивости системы к вариациям в подписях и, как следствие, повышению надежности биометрической аутентификации в различных приложениях, требующих подтверждения личности. Результаты исследования могут быть использованы для повышения безопасности систем аутентификации и защиты конфиденциальной информации. The complexity of reliable biometric user authentication based on the dynamics of handwritten signatures is due to their high intra-class variability associated with changes in the physical and emotional state of a person, as well as writing conditions. Existing approaches do not always provide sufficient accuracy and resistance to these variations. This work is devoted to the study and development of a software system for biometric authentication using the apparatus of fuzzy set theory to improve the reliability of recognition. In this work, we proposed an original feature model of a dynamic handwritten signature, including a set of static and dynamic features, including fuzzy ones, taking into account the uncertainty and variability of handwriting. As a signature standard, we used a set of membership functions built on the basis of the components of the feature model. We proposed an architecture of the recognition system consisting of training subsystems, creating a test signature model, and making a decision on authenticity. We developed a software system that implements the proposed approach using the SciLab mathematical package and the C++ programming language. The system provides the functionality of user registration and formation of a training sample based on signatures entered using a graphic tablet, as well as recognition of test signatures. We conducted an experimental study based on the MCYT Signature 100 signature collection. During the study, we experimentally determined the optimal value of the cluster compactness degree for constructing feature membership functions that minimizes the equal error rate coefficient. The experimental results demonstrate a decrease in the equal error rate coefficient compared to known methods, which indicates the effectiveness of the proposed approach. The use of fuzzy features helps to increase the system's resistance to variations in signatures and, as a result, increase the reliability of biometric authentication in various applications that require identity verification. The results of the study can be used to improve the security of authentication systems and protect confidential information.",
+        "venue": "Modelirovanie, optimizaciâ i informacionnye tehnologii.",
+        "link": "https://doi.org/10.26102/2310-6018/2024.47.4.027",
+        "published": "2024-10-08",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Silje Haugen Warberg",
+        "title": "Følelsesfremmede",
+        "abstract": "",
+        "venue": "",
+        "link": "https://doi.org/10.62342/sap.oa.2020",
+        "published": "2024-09-10",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Shuaijie Shen",
+        "title": "Evolutionary spiking neural networks: a survey",
+        "abstract": "",
+        "venue": "Journal of Membrane Computing",
+        "link": "https://doi.org/10.1007/s41965-024-00156-x",
+        "published": "2024-06-17",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Alexander Rast",
+        "title": "Efficient learning in spiking neural networks",
+        "abstract": "",
+        "venue": "Neurocomputing",
+        "link": "https://doi.org/10.1016/j.neucom.2024.127962",
+        "published": "2024-06-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Rasha Karakchi",
+        "title": "Towards a Scalable Spiking Neural Network",
+        "abstract": "",
+        "venue": "Lecture notes in networks and systems",
+        "link": "https://doi.org/10.1007/978-3-031-56950-0_44",
+        "published": "2024-01-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "А.А. Белоусов",
+        "title": "Применения нейроморфных систем (спайковых нейронных систем) при инкриминировании уголовно – правовых норм",
+        "abstract": "В настоящее время в научной среде наблюдается рост внимания к искусственному интеллекту в силу того, что он может значительно упростить жизнь людей, выполняя при этом все рутинные задачи. Данную технологию и работу ИИ в этом направлении уже было рассмотрено многими учеными в области уголовного права, в связи с чем авторами было принято решение провести исследование о возможности применения нейроморфных систем в данной отрасли. Для того, чтобы полноценно провести данное исследование необходимо было разобраться с тем, что является спайковой сетью, почему ее называют еще нейроморфной сетью; далее следовало бы рассмотреть процесс генерации спайка, поскольку это в дальнейшем поможет при ответе на вопрос о применении данной системы в лечении зависимостей у людей; также из-за значительного числа камер в городах было предпринято рассмотреть возможность спайковых сетей при раскрытии преступлений и инкриминировании уголовно – правовых норм, используя данные полученные с камер видеонаблюдения и т.д.",
+        "venue": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+        "link": "https://doi.org/10.18411/trnio-01-2024-271",
+        "published": "2024-01-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Тетяна Решетняк",
+        "title": "ДІАГНОСТИКА ФІНАНСОВОГО СТАНУ МАШИНОБУДІВНОГО ПІДПРИЄМСТВА НА ОСНОВІ ВИКОРИСТАННЯ НЕЙРОМЕРЕЖЕВОГО МОДЕЛЮВАННЯ",
+        "abstract": "Метою роботи є проведення діагностики рівня фінансового стану машинобудівного підприємства за допомогою застосування нейромережевого підходу та надання прогнозу його рівня на майбутнє. У статті підкреслено важливість проведення діагностики фінансового стану підприємств України в сучасних умовах. Розглянуто методи традиційного фінансового аналізу. Підкреслено необхідність використання моделювання для підвищення якості й точності аналізу. Проведено аналіз існуючих моделей оцінки фінансового стану та банкрутства підприємств. Розглянуті різні типи моделей, що були розроблені вітчизняними й закордонними авторами: моделі, побудовані на основі багатофакторного дискримінантного аналізу, на базі методів нечіткої логіки та інші. Обґрунтовано використання нейромережевого моделювання для оцінки фінансового стану. Побудовано нейромережеву модель діагностики фінансового стану на основі фінансових даних машинобудівного підприємства. Для скорочення простору вхідних даних було запропоновано використання методу «центру тяжіння», за допомогою якого кількість вхідних змінних моделі було зменшено до п’яти. За допомогою потужного інструменту проведення нейромережевого моделювання (SSN) була побудована модель на базі багатошарового персептрону. Нейромережа була навчена методом Back Propagation. За допомогою моделі зроблено оцінку фінансового стану машинобудівного підприємства ПрАТ НКМЗ на 10 майбутніх періодів. Запропонований метод діагностики фінансового стану дозволить керівництву машинобудівного підприємства передбачити настання кризового стану та розробити план фінансового оздоровлення.",
+        "venue": "Financial and credit activity problems of theory and practice",
+        "link": "https://doi.org/10.55643/fcaptp.6.53.2023.4224",
+        "published": "2023-12-30",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Alessandro Bile",
+        "title": "Solitonic Neural Networks",
+        "abstract": "",
+        "venue": "Machine intelligence for materials science",
+        "link": "https://doi.org/10.1007/978-3-031-48655-5",
+        "published": "2023-12-21",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "G. William Chapman",
+        "title": "Predictive learning by a burst-dependent learning rule",
+        "abstract": "",
+        "venue": "Neurobiology of Learning and Memory",
+        "link": "https://doi.org/10.1016/j.nlm.2023.107826",
+        "published": "2023-09-09",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "П.П. ТРОХИМЧУК",
+        "title": "ДЕЯКІ ПИТАННЯ СИНТЕЗУ В КІБЕРНЕТИЦІ ТА ІНФОРМАТИЦI",
+        "abstract": "Проаналізовано проблему синтезу в інформатиці, зокрема в кібернетиці, штучному інтелекті та системному аналізі. Обговорюються основні методи реалізації цієї проблеми. Представлено шляхи пошуку універсального методу створення універсальної синтетичної науки. Як приклад такого універсального методу наведено поліметричний аналіз. Представлено короткий класифікаційний метод синтезу. Основними методами синтезу є дедуктивний, дедуктивно-індуктивний, індуктивний і прагматичний. Аналізуються перспективи подальшого розвитку цього дослідження, в тому числі застосування поліметричного методу для вирішення основних проблем інформатики. Дедуктивні методи використовуються для створення узагальнюючих теорій або теорій всього. Для створення цих теорій було сформульовано шість критеріїв. Дедуктивно-індуктивний метод – чотири правила висновку Ньютона у фізиці. Цей метод дозволяє створювати класичну механіку, логічні типи Б. Рассела та ін. Індуктивні методи використовують для отримання індуктивних узагальнених законів як теорема Шеннона. Прагматичні методи використовують для створення систем, необхідних для перерозв'язання конкретних завдань, наприклад, створення якогось блоку для вирішення конкретної практичної задачі. Цей метод часто використовується в техніці або в сфері людської діяльності, де вже є багато розробок і їх часто потрібно поєднувати з розробками в інших суміжних галузях. У програмуванні прикладом прагматичного синтезу є мова програмування Python, яка включає елементи попередніх мов програмування. Межі між цими чотирма видами синтезу іноді досить умовні. Сучасним прикладом дедуктивно-індуктивного синтезу є концепція сильного штучного інтелекту Владислава Дорофєєва. Сама кібернетика також є синтезом різних наук. Але синтез у сенсі Джорджа індуктивний, а в сенсі поліметричного аналізу – дедуктивний.",
+        "venue": "Applied Questions of Mathematical Modeling",
+        "link": "https://doi.org/10.32782/mathematical-modelling/2022-5-2-10",
+        "published": "2023-06-09",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Saad Mofleh Hammoud Sweileh",
+        "title": "دور أنظمة الذكاء الاصطناعي في مكافحة الشائعات الإلكترونية",
+        "abstract": "تتطلب مكافحة الشائعات عبر الإنترنت تكاتف الجهود وتحمل الأطراف المختلفة مسئولياتها في إطار من مفاهيم التصحيح السريع والانفتاح والتواصل التي ترسخ بيئة أقل قابلية لانتشار الشائعات والأخبار المزيفة وجرائم التزييف العميق؛ حيث أدَّت الطبيعة المنتشرة في كل مكان لمنصات التواصل الاجتماعي إلى وجود كمية كبيرة من بيانات الوسائط المتعددة، وصولاً إلى 4.9 مليارات مستخدم حول العالم، ومن خلال استخدام تقنيات الذكاء الاصطناعي يتم التلاعب بالوعي العام والترويج لأفكار ومعلومات مزيفة، وجاءت أهمية البحث في التعرف على مصادر الحروب النفسية والشائعات عبر بيئة الإنترنت والفضاء الإلكتروني وآليات عملها في نشر الأخبار السيئة والإضرار بالمجتمعات ومخاطر الكتائب الإلكترونية، وتم الاستعانة بالمنهج الوصفي التحليلي لعلاج مشكلة الشائعات الإلكترونية، وتوصلت النتائج إلى أن الشائعات والأكاذيب تمثل إحدى أدوات حروب الجيل الخامس عبر منصات التواصل الاجتماعي، وأصبحت في منزلة معلوماتية قوية ومؤثرة، وأصبحت وسيلة الاتصال المؤثرة في الأحداث اليومية، ولديها مخاطر على الأمن القومي، وجاءت أهم التوصيات باستخدام تطبيقات الذكاء الاصطناعي في تطوير مكافحة نشر الشائعات ومواجهة البوستات والمنشورات السيئة باستخدام (التعلم الآلي، والشبكات العصبية، والخوارزميات، وتحليل المعلومات)، وكذا تطوير إستراتيجيات أجهزة الإعلام الأمني بالجهاز الأمني ودعم إستراتيجيات الوعى ضد المخاطر داخل المجتمعات",
+        "venue": "ARAB JOURNAL FOR SECURITY STUDIES",
+        "link": "https://doi.org/10.26735/qfpp7610",
+        "published": "2023-05-29",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Limiao Ning",
+        "title": "Event-driven spiking neural networks with spike-based learning",
+        "abstract": "",
+        "venue": "Memetic Computing",
+        "link": "https://doi.org/10.1007/s12293-023-00391-2",
+        "published": "2023-05-18",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "С. О. Сідченко",
+        "title": "Основні тренди інформаційної кампанії Російської Федерації проти України на початку 2023 року",
+        "abstract": "У статті висвітлені основні тренди інформаційної кампанії Російської Федерації (РФ) проти України з початку 2023 року, зміни в цілях, пріоритетах та наративах російської пропаганди, пов’язані з новим етапом війни. Відмічається, що інформаційна кампанія РФ проти України втратила цілісний характер та почала проводитися шляхом різноспрямованих інформаційних (психологічних) операцій відповідно до поточної ситуації. Головним трендом інформаційної кампанії РФ проти України з початку 2023 року став новий великий наступ на Україну і підготовка населення РФ до довготривалої війни. Одним із завдань, що вирішуються в ході даного етапу інформаційної кампанії РФ, є інформаційне забезпечення проведення другої хвилі мобілізації як складової нового вирішального наступу. Іншим трендом інформаційної кампанії РФ проти України є дискредитація вищого військово-політичного керівництва України з метою посіяти невпевненість в оборонних можливостях нашої держави. У статті проаналізовані ставлення громадян РФ та України до СРСР та підтримка населенням РФ війни в Україні і російської влади за результатами опитування “Левада-центру”. Відмічається, що для дискредитації Збройних Сил (ЗС) України та блокування поставок зброї українським військам Росія активно використовує іноземних агентів впливу у Європі. Наведені приклади маніпуляцій цільовою аудиторією і розповсюдження фейкової інформації щодо значного перебільшення втрат особового складу і озброєння ЗС України. Наведені фейкові дані низки інтернет-видань, що демонструють зменшені у 5,4–6,2 рази втрати російських збройних сил. Відмічається активізація в інформаційному просторі України різноманітних астрологів, тарологів та інших подібних фахівців, які формують хибне уявлення щодо реального перебігу подій на полі бою і наближення військової поразки РФ. Відмічається, що РФ проводить інформаційну (психологічну) операцію, спрямовану проти українських біженців, які шукають захисту в Європі. Проаналізовані дані щодо дестабілізації РФ суспільно-політичної обстановки в Молдові. Представлені інформаційні заходи в РФ з нагоди річниці вторгнення до України.",
+        "venue": "Наука і техніка Повітряних Сил Збройних Сил України",
+        "link": "https://doi.org/10.30748/nitps.2023.50.13",
+        "published": "2023-05-12",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Zexiang Yi",
+        "title": "Learning rules in spiking neural networks: A survey",
+        "abstract": "",
+        "venue": "Neurocomputing",
+        "link": "https://doi.org/10.1016/j.neucom.2023.02.026",
+        "published": "2023-02-16",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Lazaros Iliadis",
+        "title": "Artificial Neural Networks and Machine Learning – ICANN 2023",
+        "abstract": "",
+        "venue": "Lecture notes in computer science",
+        "link": "https://doi.org/10.1007/978-3-031-44198-1",
+        "published": "2023-01-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "陈蓓 Chen Bei",
+        "title": "光学神经网络及其应用",
+        "abstract": "由于光传输具备高通量、低延迟、低能耗等优势，光学神经网络有望应对目前人工智能技术发展中所面临的能耗和计算效率的挑战，成为近年来学术界和工业界的研究热点。光学神经网络的目标在于用光子作为物理载体构建人工神经网络算法中的基本计算单元，从而实现高性能的新型计算架构，并将其应用于实际问题的解决。本综述介绍了光学神经网络中关键光子器件的工作原理和特点、系统架构特征与应用场景。在跟踪大量国内外研究进展后，进一步分析了光学神经网在系统实现上所面临的挑战及发展趋势。",
+        "venue": "Laser & Optoelectronics Progress",
+        "link": "https://doi.org/10.3788/lop222304",
+        "published": "2023-01-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Mirto M. Gasparinatou",
+        "title": "Spiking Neural Networks and Mathematical Models",
+        "abstract": "",
+        "venue": "Advances in experimental medicine and biology",
+        "link": "https://doi.org/10.1007/978-3-031-31982-2_8",
+        "published": "2023-01-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Институт лингвистических исследований РАН",
+        "title": "Дифференцированное падежное маркирование объекта в ягнобском языке",
+        "abstract": "- ,",
+        "venue": "",
+        "link": "https://doi.org/10.37892/978-5-6049527-2-6-24",
+        "published": "2023-01-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Xinjie Li",
+        "title": "Learning High-Performance Spiking Neural Networks with Multi-Compartment Spiking Neurons",
+        "abstract": "",
+        "venue": "Lecture notes in computer science",
+        "link": "https://doi.org/10.1007/978-3-031-46308-2_8",
+        "published": "2023-01-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Xiaoling Luo",
+        "title": "Temporal-Sequential Learning with Columnar-Structured Spiking Neural Networks",
+        "abstract": "",
+        "venue": "Communications in computer and information science",
+        "link": "https://doi.org/10.1007/978-981-99-1639-9_13",
+        "published": "2023-01-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Zhuoer Li",
+        "title": "Efficiency analysis of artificial vs. Spiking Neural Networks on FPGAs",
+        "abstract": "",
+        "venue": "Journal of Systems Architecture",
+        "link": "https://doi.org/10.1016/j.sysarc.2022.102765",
+        "published": "2022-10-21",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Е.В. Пальчевский",
+        "title": "Прогнозирование на основе искусственной нейронной сети второго поколения для поддержки принятия решений в особо значимых ситуациях",
+        "abstract": "",
+        "venue": "Международный журнал Программные продукты и системы",
+        "link": "https://doi.org/10.15827/0236-235x.139.384-395",
+        "published": "2022-09-23",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Saeed AL-MARRI",
+        "title": "أثر الشهرة في صحة نسبة الكتب إلى مصنفيها (دراسة حديثية تطبيقية)",
+        "abstract": "تناول البحث في مبحث تنظيري معنى الشهرة في اللغة والاصطلاح، وكونها تقتضي الصحة إلى ما وقعت الشهرة عنه، سواء كان ذلك قولا أو رواية أو مصنفًا، وأن ما لم يشتهر من ذلك لا يحكم عليه بصحة أو عدمها إلا بما يحقق ذلك من القرائن. ثم أشار البحث إلى أثر الشهرة في تصحيح الروايات عامل مهم في بيان أثر الشهرة في صحة نسبة الكتب إلى مصنفيها، مع بيان مظاهر الشهرة التي يستدل بها على شهرة الكتاب عن مؤلفه، والدواعي التي يلزم معها تلك الشهرة. وقد ذكر البحث من تلك المظاهر رواية جماعة للكتاب عن مؤلفه، وتصريح المؤلف نفسه بكتابه، ونسبة الكتاب إليه من قبل القريبين من عصره، ونحو ذلك. كما أشار البحث إلى أن دواعي الاشتهار وأنها تتوقف على عاملين رئيسيين: هما مكانة الكاتب وأهمية الكتاب، وذكر في هذا الصدد مثالين. ثم تناول البحث في مبحث تطبيقي ستة أمثلة من القرون الثلاثة الأولى، في كل قرن كتابان ينسبان إلى شخص واحدٍ أحدهما تُثبِتُ شهرتُه صحةَ نسبته إلى مصنِفِه، والآخر تنفي عدم شهرته تلك النسبة، ومن تلك الكتب التي نفت الشهرة صحة نسبتها رسالة في المواعظ تنسب للإمام مالك، وكتاب الرد على الزنادقة والجهمية المنسوب للإمام أحمد.",
+        "venue": "Tasavvur / Tekirdağ İlahiyat Dergisi",
+        "link": "https://doi.org/10.47424/tasavvur.1095512",
+        "published": "2022-06-29",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Mohsen Imani",
+        "title": "Hyperdimensional neural computation",
+        "abstract": "",
+        "venue": "Biophysical Journal",
+        "link": "https://doi.org/10.1016/j.bpj.2021.11.1400",
+        "published": "2022-02-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Yufei Guo",
+        "title": "Real Spike: Learning Real-Valued Spikes for Spiking Neural Networks",
+        "abstract": "",
+        "venue": "Lecture notes in computer science",
+        "link": "https://doi.org/10.1007/978-3-031-19775-8_4",
+        "published": "2022-01-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "عبد الحميد عبد الله الإدريسي",
+        "title": "في مفهوم «الاجتهاد المقاصدي» .. محاولة في إعادة التأصيل",
+        "abstract": "سعت هذه الدراسة إلى محاولة تبيّن حقيقة مفهوم الاجتهاد المقاصدي، تحصيلا وتأصيلا، متوسلة في ذلك بما ناسب من مناهج الاستقراء، والنقد، والاستنباط، والتركيب، وغيرها، فخرج العمل في المجمل على شطرين: الأول: في حاضر المصطلح وتاريخه، كان الكشف فيه -ابتداء- عن مجمل التقسيمات التي وضعها الأصوليون للاجتهاد، تفسيرا لبعض أسباب غياب المصطلح وتجليات حضوره لديهم، ثم البحث في استعمال المصطلح في الدراسات المعاصرة وعرض ما رافقه من تسميات قريبة أو مشابهة، وبعد ذلك استعرضت الدراسة جملة من التعريفات التي قدمها الدارسون المعاصرون مشفوعة بما سمح به المجال من نظر نقدي فاحص، على وجهي التفصيل والإجمال، ثم توج جميع ذلك ببيان طبيعة الاجتهاد المقاصدي مقارنة بالاجتهاد القياسي. وفي الشطر الثاني عمل البحث على اجتراح محاولته الخاصة في التأصيل المعرفي للمفهوم وإعادة رسم معالمه الكلية بشكل لم يتوله شيء من الدراسات السابقة القريبة منه، مستعينا في تحقيق ذلك بما عهد في الممارسة المعرفية الإسلامية من تركيب منهجي متكامل (نموذج) دأبوا على اعتماده فيما يبتغون من حسن تصور المعارف المختلفة وما لها من فروع أو أجزاء مما عرف عندهم باسم (مبادئ العلوم)، من الحد والموضوع والواضع والثمرة والنسبة والأركان والمسائل والمسالك والأدوات وغيرها. وفي خضم ذلك كله كان خلص البحث إلى جملة من المسلمات بنى عليها أيضا أثناء ذلك، من أبرزها التمييز والفصل -في الوظيفة وفي التصور- بين الاجتهاد المقاصدي ومقاصد الشريعة، مما كان له آثار ونتائج فارقة في تكييف جملة من المفاهيم والأدوات الأصولية المتداخلة. الكلمات المفتاحية: مفهوم الاجتهاد المقاصدي .. مقاصد الشريعة .. التأصيل المعرفي .. تعريف الاجتهاد المقاصدي",
+        "venue": "مجلة الشريعة والدراسات الإسلامية.",
+        "link": "https://doi.org/10.34120/jsis.v37i129.2925",
+        "published": "2022-01-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Dan F. M. Goodman",
+        "title": "Brian Spiking Neural Network Simulator",
+        "abstract": "",
+        "venue": "Encyclopedia of Computational Neuroscience",
+        "link": "https://doi.org/10.1007/978-1-0716-1006-0_253",
+        "published": "2022-01-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Биљана Стаменковић",
+        "title": "МОДИФИКАЦИЈА ЛИЧНИХ ИМЕНА СТРАНОГ ПОРЕКЛА У СРПСКОМ ЈЕЗИКУ",
+        "abstract": "Модификација личних имена страног порекла у српском језику",
+        "venue": "ГОДИШЊАК ЗА СРПСКИ ЈЕЗИК",
+        "link": "https://doi.org/10.46630/gsrj.19.2021.20",
+        "published": "2021-12-15",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Юлия В. Свиткевич",
+        "title": "Современное научное руководство в университетах: взаимодействие субъектов процесса, детерминанты эффективности результатов",
+        "abstract": "Автор рассматривает современное научное руководство в университетах и совместную научно-исследовательскую деятельность научного руководителя и руководимого. Специфичной детерминантой эффективности результатов научно-исследовательской деятельности выступает система взаимодействия субъектов научного руководства. Во «Введении» актуальность исследования обуславливается неспособностью современного научного образования покрыть все потребности 21 века. Новизной выступает рассмотрение системы взаимоотношений между научным руководителем и руководимым в процессе научно-исследовательской деятельности, описание видов взаимодействия и их влияния на эффективность научного руководства. В «Теоретическом обосновании» автором рассматриваются исследования, описывающие влияние стиля руководства и значимость научного руководства в формировании профессиональной идентичности, интереса к науке, личности в целом. Описываются результаты эмпирических наблюдений за взаимодействием научных руководителей и руководимых. Автор предлагает 4 модели взаимоотношений: «малыш», «лентяй или невежа», «некто», «партнёр». Представлена выраженность основных компонентов взаимодействия субъектов научного руководства в каждой из моделей. В исследовании делается акцент на формирование научного мышления как значимую детерминанту эффективности результатов научно-исследовательской деятельности. Рассматриваются исследовательские умения и навыки, формирующиеся с научным мышлением, и развивающие личность студента, помогающие в академической, повседневной жизни. Предлагается наставничество в качестве одной из основных форм научно-исследовательской деятельности. В «Обсуждении результатов» автор рекомендует сделать акцент в определении научного руководства на то, что субъектами, влияющими друг на друга, являются оба участника процесса. Автор подчеркивает, что в современном мире существует необходимость модернизации научного руководства. Приводятся выводы исследования. Автором подчеркивается важность дальнейших исследований по теме научного руководства. Представленные в статье рассуждения могут помочь научным руководителям оптимизировать совместную научно-исследовательскую деятельность.",
+        "venue": "Северо-Кавказский психологический вестник",
+        "link": "https://doi.org/10.21702/ncpb.2021.3.3",
+        "published": "2021-09-30",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Myoung Won Cho",
+        "title": "Supervised learning in a spiking neural network",
+        "abstract": "",
+        "venue": "Journal of the Korean Physical Society",
+        "link": "https://doi.org/10.1007/s40042-021-00254-4",
+        "published": "2021-07-20",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Elishai Ezra Tsur",
+        "title": "Learning spiking neural networks",
+        "abstract": "",
+        "venue": "",
+        "link": "https://doi.org/10.1201/9781003143499-17",
+        "published": "2021-07-19",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Inna Zhulkovska",
+        "title": "СУЧАСНІ МЕТОДИ ВИЯВЛЕННЯ ШКІДЛИВИХ ПРОГРАМ",
+        "abstract": "Виявлення та класифікація шкідливих програм стала однією з найважливіших проблеми в галузі кібербезпеки. Існує достатньо методик виявлення невідомого шкідливого програмного забезпечення, кожна з яких має свої переваги, недоліки та особливості використання.&#x0D; В роботі виконано дослідження сигнатурного та евристичного методів виявлення шкідливого програмного забезпечення. Окремий аналіз присвячений застосуванню методів машинного навчання для класифікації шкідливих програм. Досліджено різні техніки машинного навчання для класифікації та виявлення зразків шкідливих програм та їх відповідних класів, їх фільтрації. Показано корисність графічної візуалізації байтів для виявлення шаблонів проектування програмного забезпечення для подальшої автоматизації виявлення вірусів. Виконано порівняльну характеристику сучасних, головним чином, евристичних методів виявлення шкідливого програмного забезпечення та систематизовано за значеннями точності пошуку.&#x0D; Оскільки на даний момент не існує ефективної методики виявлення невідомого шкідливого програмного забезпечення, тому для проведення ефективного пошуку і знищення шкідливих програм потрібно комбінувати всі сучасні методи, способи і засоби, враховуючи всі особливості їх використання.",
+        "venue": "Математичне моделювання",
+        "link": "https://doi.org/10.31319/2519-8106.1(44)2021.235922",
+        "published": "2021-07-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Mehterhan FURKANİ",
+        "title": "علماء الفقه الحنفي الذين نشؤوا في أفغانستان",
+        "abstract": "بعد قَبُول دين الإسلام في المنطقة التي تعرف اليوم بأفغانستان، حدث هناك تطور كبير في علوم الفقه، كما وقع مثله في العلوم الدينية الأخرى، ونشأ هناك العديد من كبار العلماء في مجال الفقه .نظرا إلى الاختلاف المذهبي بين العلماء الذين ظهروا في تلك الفترة، يتبين لنا أن هناك العديد من المذاهب، ومع ذلك، عندما يؤخذ في عين الاعتبار من حيث انتشاره وتأثيره، فمن الواضح أن المذهب الحنفي في الصدارة وبالتالي فإن علماء الفقه الحنفي هم الأغلبية.&#x0D; سنتناول في هذا البحث المعلومات الببليوغرافية عن العلماء الأحناف الذين نشأوا في مناطق داخل حدود أفغانستان، وخاصة مدن التي أصبحت مراكز علمية في الفترات الأولى مثل بلخ وهَرَات وغَزْنَة. وهدفنا هو إظهار أهمية هذه المنطقة من جانب مساهمتها في الفقه.",
+        "venue": "Mütefekkir",
+        "link": "https://doi.org/10.30523/mutefekkir.849996",
+        "published": "2020-12-31",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Kanat Khismatovich Rakhimzhanov",
+        "title": "Метафорическо-метонимическая интерпретация сердца в казахском и тувинском языках: взаимодействие языка, анатомии и культуры",
+        "abstract": "В статье исследуется метафорическая и метонимическая интерпретация понятия жүрек / чүрек — сердце в казахском и тувинском языках. Установлен набор содержательных параметров их концептуализации, по которым проведено сопоставление. Большая часть параметров говорит об универсальном характере когнитивного осмысления анатомического понятия в разных языках и культурах: жүрек / чүрек представляется сосудом для эмоций; местом обитания постоянных человеческих качеств; ему приписываются определенные цвета, не связанные с реальным цветом внутреннего органа; способность перемещаться внутри тела и быть сделанным из разных материалов. В некоторых параметрах проявляется сходство казахского и тувинского языков, обусловленное генетической общностью тюркской культуры. Идиомы сопоставляемых языков демонстрируют своеобразие концептуализации представлений о жүрек / чүрек.",
+        "venue": "The New Research of Tuva",
+        "link": "https://doi.org/10.25178/nit.2020.4.18",
+        "published": "2020-12-06",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Natalia V. ANDREEVA",
+        "title": "МУЛЬТИМОДАЛЬНЫЕ НЕЙРОМОРФНЫЕ МОДУЛИ НА ОСНОВЕ МНОГОУРОВНЕВОЙ МЕМРИСТОРНОЙ ЛОГИКИ",
+        "abstract": "Рассматриваются вопросы адаптации мемристивных устройств с многоуровневым переключением сопротивления для использования в искусственных нейронных сетях в качестве электронных эквивалентов синапсов.",
+        "venue": "ELECTRONICS Science Technology Business",
+        "link": "https://doi.org/10.22184/1992-4178.2020.200.9.72.82",
+        "published": "2020-11-11",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Ismaeel Khaleel Mohammed",
+        "title": "سؤالات الترمذي لشيخه الدارمي - جمعا ودراسة",
+        "abstract": "فهذا ملخص بحثي (سؤالات الترمذي لشيخه الدارمي جمعا ودراسة) جمعت فيه تلك السؤالات فبلغت ثمانية وهي غاية في الاهمية لان فيها علما قد لا يكون في غيرها، اضف الى ذلك اهمية ومكانة الامامين الترمذي وشيخه الدارمي. فوجدها تنقسم في جملتها الى قسمين منها ما يتعلق بالرواة كما في الحديث الثاني والرابع ومنها ما يتعلق بالصناعة الحديثية كالحديث الاول والثالث والخامس والسادس والسابع والثامن، وعلى هذه الثمانية الاحاديث انقسم البحث بعد التمهيد والمقدمة ثم الخاتمة والمصادر، وقد ذكرت الحديث او الرواية التي فيها السؤال وقمت بتخريجها من دواوين السنة، وذكرت الحكم عليها من خلال دراسة اسانيدها ومن ثم مناقشة تلك المسائل وذكر اقوال العلماء وبينت الراجح منها والله اسأل ان ينفعني وينفع بعملي هذا.",
+        "venue": "Journal of Tikrit University for Humanities",
+        "link": "https://doi.org/10.25130/jtuh.27.7.2020.03",
+        "published": "2020-09-26",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Radial Flow": [
+      {
+        "first_author": "Yago Bea",
+        "title": "Relativistic Navier-Stokes description of the quark-gluon plasma radial flow",
+        "abstract": "Using relativistic Navier–Stokes in the well-posed Bemfica–Disconzi–Noronha–Kovtun (BDNK) formulation, with a QCD equation of state and transport coefficients, we perform simulations that describe the radial flow in central Pb–Pb collisions measured at the LHC, providing a proof of principle for its viability in heavy-ion phenomenology. We identify causal frames that retain the Landau-frame interpretation, and verify frame robustness. M\"uller–Israel–Stewart simulations with identical input show large second-order effects, exceeding the frame dependence of relativistic Navier–Stokes, as well as causality violations.",
+        "venue": "Physical review. D/Physical review. D.",
+        "link": "https://doi.org/10.1103/czf3-qtl7",
+        "published": "2026-12-03",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Spin Alignment": [
+      {
+        "first_author": "Ruixiang Chen",
+        "title": "Medium effect on spin alignment of strange and charm vector mesons",
+        "abstract": "Understanding the spin alignment of vector mesons in relativistic heavy-ion collisions requires a nonperturbative description of their spin-dependent in-medium properties. We investigate this problem within a unified four-flavor soft-wall holographic framework that combines an anisotropic Einstein–Maxwell–dilaton background at finite temperature, baryon chemical potential, and angular velocity. Spin alignment is determined from the medium-induced splitting of the spin-resolved vector-current spectral functions through an instantaneous freeze-out prescription. We systematically study the strange and charm vector mesons K * , ϕ , D * , D s * , and J / ψ and the dependence of their spin alignment on transverse momentum, rapidity, temperature, baryon chemical potential, and angular velocity. We find that the heavy charm vector mesons D * , D s * , and J / ψ mesons exhibit ρ 00 > 1 / 3 at low transverse momentum, whereas the light strange vector mesons K * and ϕ exhibit the opposite low-momentum behavior and angular distributions with ρ 00 < 1 / 3 . We trace this flavor-dependent separation to the different locations of the vacuum mass shell relative to the thermally shifted longitudinal and transverse spectral peaks. The results qualitatively reproduce several trends observed at low and intermediate transverse momentum. Spin alignment is insensitive to baryon chemical potential and only weakly affected by angular velocity. These results establish an equilibrium holographic baseline for vector-meson spin alignment across flavor sectors and help delineate the regimes in which additional mechanisms, such as nonequilibrium evolution, fluctuations, and hard production, become important.",
+        "venue": "Physical review. D/Physical review. D.",
+        "link": "https://doi.org/10.1103/lhxb-1bpw",
+        "published": "2026-12-03",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Wen-Bo Dong",
+        "title": "Linear response theory for spin alignment of vector mesons in thermal media",
+        "abstract": "We present a calculation of the spin alignment for unflavored vector mesons in thermalized quark-gluon plasma based on the Kubo formula in linear response theory. This is achieved by expanding the system to the first order of the coupling constant and the spatial gradient. The effect strongly relies on the vector meson's spectral functions which are determined by the interaction and medium properties. The spectral functions are calculated for the one-quark-loop self-energy with meson-quark interaction. The numerical results show that the correction to the spin alignment from the thermal shear tensor is of the order $10^{-4}\\sim10^{-5}$ for the chosen values of quark-meson coupling constant, if the magnitude of thermal shear tensor is $10^{-2}$.",
+        "venue": "arXiv (Cornell University)",
+        "link": "https://doi.org/10.48550/arxiv.2311.18400",
+        "published": "2023-11-30",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Reward States": [
+      {
+        "first_author": "Margaret L. DeMaegd",
+        "title": "A corticostriatal circuit updates subjective beliefs about latent task states",
+        "abstract": "Beliefs about states of the world profoundly affect decision-making and learning, but little is known about how neural circuits represent and update beliefs. We recorded and perturbed neurons in the orbitofrontal cortex (OFC) projecting to the intermediate or rostral caudate putamen (CPi or CPr) in rats performing a task with hidden reward states. Stimulating and recording from OFC → CPi neurons showed that they support several probabilistic computations at distinct time points, representing the rat’s belief about reward states during deliberation and then representing evidence for belief updating at the time of reward. Projection-specific perturbations at the time of belief updating disrupted behavior and OFC representations of hidden states on subsequent trials. These findings reveal a neuronal circuit involved in updating beliefs about latent task states in rats.",
+        "venue": "Science",
+        "link": "https://doi.org/10.1126/science.aeh1762",
+        "published": "2026-12-03",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Nuclear Liquid-Gas Phase": [
+      {
+        "first_author": "Mattia Recchi",
+        "title": "Imprints of the nuclear liquid-gas phase transition on net-baryon number fluctuations",
+        "abstract": "We investigate net-baryon number fluctuations in the high-density, low-temperature region of the QCD phase diagram using the parity-doublet model (PDM) under the mean-field approximation. We compute the fluctuation ratios up to sixth order around the nuclear liquid-gas (LG) phase transition, where the high-order ratios are particularly sensitive. To connect the results with heavy-ion experiments, we test several different scenarios of chemical freeze-out. We find that near the LG transition the extracted fluctuations depend strongly on the choice of freeze-out curve. We self-consistently determine four freeze-out points from preliminary results of the STAR Collaboration. Comparing the experimental data with the PDM results along these four points, we find that the model describes the low energy (sqrt(sNN) less than or equal to 4 GeV) data well. This suggests that nucleon interactions and the LG phase transition may contribute significantly to the fluctuations in low energy heavy-ion collisions.",
+        "venue": "Physical review. D/Physical review. D.",
+        "link": "https://doi.org/10.1103/h234-7fz6",
+        "published": "2026-12-03",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Memristive Devices": [
       {
         "first_author": "Benjamin Spetzler",
@@ -114752,6 +115212,17 @@
         "venue": "Elsevier eBooks",
         "link": "https://doi.org/10.1016/b978-0-08-102782-0.00015-0",
         "published": "2020-01-01",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Photocatalytic Water Splitting": [
+      {
+        "first_author": "Jubair Hossan Abir",
+        "title": "Phase-switchable photocatalytic water splitting via a paraelectric–ferroelectric transition in a Zr 2 Ge 2 S 6 monolayer: comprehensive theoretical insights",
+        "abstract": "Photocatalytic water splitting (PWS) is a promising technology for addressing the global energy crisis and producing renewable and clean hydrogen fuel. Although numerous 2D materials have recently been proposed as potential photocatalysts, effective strategies for regulating photocatalytic reactions and improving energy-conversion efficiency remain limited due to performance regulation challenges. Here, using first-principles calculations, we demonstrate that the water-splitting reaction thermodynamics and energy-conversion efficiency of a Zr2Ge2S6 monolayer can be effectively tuned through a paraelectric-ferroelectric phase transition. The Zr2Ge2S6 monolayer exhibits excellent structural stability, favorable mechanical properties, a suitable band gap, optimal band edge positions and broad-spectrum light absorption. Moreover, the ferroelectric phase of Zr2Ge2S6 provides photogenerated holes with a higher oxidation potential and a greater band-edge driving force for the oxygen evolution reaction (OER). Although its photogenerated electrons also possess greater reducing power, the paraelectric phase exhibits more favorable hydrogen evolution reaction (HER) thermodynamics owing to its lower hydrogen adsorption free-energy cost. The solar-to-hydrogen conversion efficiency is also strongly influenced by this phase transition, increasing from 7.71% in the paraelectric phase to 15.31% in the ferroelectric phase because of improved carrier utilization. Our theoretical investigation not only highlights the crucial role of ferroelectric polarization in photocatalytic water splitting but also provides an effective strategy for tuning the photocatalytic properties of 2D ferroelectric materials through ferroelectric switching.",
+        "venue": "RSC Advances",
+        "link": "https://doi.org/10.1039/d6ra09059a",
+        "published": "2026-12-02",
         "is_arxiv": false
       }
     ],
@@ -115798,377 +116269,6 @@
         "is_arxiv": false
       }
     ],
-    "Etc": [
-      {
-        "first_author": "Wenjie Wei",
-        "title": "Event-driven learning for spiking neural networks",
-        "abstract": "",
-        "venue": "Science China Information Sciences",
-        "link": "https://doi.org/10.1007/s11432-025-5176-6",
-        "published": "2026-11-24",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Bijaya Prasad Mishra",
-        "title": "मधसम नपल कङगरस",
-        "abstract": "नेपाली काङ्ग्रेसले आन्दोलनको सुरुवात मधेसबाट गरेको थियो । मधेसमा नेपाली काङ्ग्रेसले पार्टीको महाधिवेशनदेखि सशस्त्र भूमिगत आन्दोलन र सत्याग्रह गरेका छन् । राणा राजा र पञ्चायतको विरुद्धमा नेपाली काङ्ग्रेसले गरेका आन्दोलनको पलपलमा मधेस र मधेसीको साथ सहयोग रहदै आएको छ । मधेसको योगदानलाई कदर गर्दै रामनारायण मिश्र, परशुनारायण चौधरी, महेन्द्र नारायण निधी, डा. रामबरण यादवलाई काङ्ग्रेसले महामन्त्रीसम्म बनाएको थियो । विभिन्न पदाधिकारी र केन्द्रीय सदस्य भएका मधेसमूलकाहरूमा विजयकुमार गच्छदार, विमलेन्द्र निधी, महन्थ ठाकुर, चित्रलेखा यादव र सीतादेवी यादव, सूर्यनाथ दास यादव, राधाकृष्ण थारु र देवनाथदास यादव, शेख इद्रिसलगायतको नाम आउँछ । पछिल्लो समय नेपाली काङ्ग्रेसले आफ्नो विधानमा समावेशीको अवधारणा ल्याएपछि मधेसीमूल र थारुहरूबाट तोकिएकै सङ्ख्यामा केन्द्रीय सदस्यहरू भएका थिए । नेपाली काङ्ग्रेसले नेपालमा प्रजातन्त्र ल्याउनका लागि वि.सं. २००७ साल, वि.सं. २०१८ साल र वि.सं. २०३१ सालमा गरेको सशस्त्र आन्दोलनमा सहभागी भएर मधेसमूलका धेरैले शहादत प्राप्त गरेका थिए । राणाशासनविरुद्ध गिरिजाप्रसाद कोइरालाको नेतृत्वमा विराटनगरको जुल मिलमा सञ्चालन भएको मजदुर आन्दोलनलाई हौसला दिन आएका भारतीय नागरिक कुलदीप झा शहीद भएदेखि मधेसमूलका मानिसहरूले बलिदानी दिन सुरु गरेका थिए । राजा महेन्द्रलाई जनकपुरमा बम हानेका दुर्गानन्द झालाई २०२० माघ १५ गते फाँसी दिएका थिए । नेपाली काङ्ग्रेसले आह्वान गरेको जुनसुकै आन्दोलनमा मधेसमूलकाहरू सहभागी भएर सशादत प्राप्त गरेका थिए । नेपाली काङ्ग्रेसका लागि मधेसबाट धेरै शहीद भए । नेपाली काङ्ग्रेसलेसमेत मधेसीमूलका नेतालाई सांसद, मन्त्री, उपप्रधानमन्त्री र प्रथम राष्ट्रपतिसमेत बनाएको छ तर पनि मधेसका नेपाली काङ्ग्रेसका नेता, कार्यकर्ता र समर्थकहरूले मधेसले गरेको योगदानका आधारमा अवसरहरू नपाएको बताइरहेका छन् ।",
-        "venue": "Four Star Multidisciplinary Research Journal",
-        "link": "https://doi.org/10.3126/fsmrj.v1i1.87265",
-        "published": "2025-12-11",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "M. N. Hoda",
-        "title": "Editorial",
-        "abstract": "",
-        "venue": "International Journal of Information Technology",
-        "link": "https://doi.org/10.1007/s41870-025-02880-8",
-        "published": "2025-11-10",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Ole Petter Askheim",
-        "title": "Innledning",
-        "abstract": "",
-        "venue": "",
-        "link": "https://doi.org/10.23865/cdf.266.ch1",
-        "published": "2025-01-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Ю.И. Юдин",
-        "title": "Коррекция математической модели движения судна с помощью обученной нейросети",
-        "abstract": "Аппарат нейронных сетей используется для корректировки математической модели движения судна. Модель судна создана, т.е. традиционными средствами определены её параметры. Результаты симуляций маневрирования судна с использованием полученной модели показывают, что они не в полной мере соответствуют результатам аналогичных манёвров, выполненных при проведении натурных испытаний судна. Выполнена коррекция математической модели судна с использованием аппарата нейронных сетей. Обучающий нейронную сеть набор данных получен путём случайных вариаций параметров математической модели с последующими симуляциями маневрирования судна до получения необходимых значений параметров его поворотливости. При этом параметрами поворотливости считаются основные параметры циркуляции и манёвра «Зиг-Заг». В программной среде Statistica Neural Nets (SNN) произведено обучение нейронной сети на 500-а наборах указанных данных с использованием интеллектуального решателя проблем, встроенного в среду SNN. В процессе обучения нейронной сети входными переменными являются параметры поворотливости, полученные в результате симуляций манёвров с использованием математической модели судна, выходными – параметры модели. Обученная таким образом нейронная сеть позволяет по заданным параметрам поворотливости, полученными в процессе проведения натурных испытаний судна, определять совокупность параметров его математической модели. Если нам необходимо так скорректировать модель, чтобы она соответствовала изменившимся параметрам поворотливости, то введя их значения в качестве входных данных в уже обученную нейронную сеть, мы получим совокупность соответствующих значений параметров модели. Рассмотрена наиболее полная математическая модель в перемещениях, в которой количество параметров установлено равным 19-ти. Увеличено также число параметров поворотливости, которые используются в качестве входных переменных нейронной сети. Например, кроме значений кинематических параметров движения судна, соответствующих установившемуся периоду циркуляции (радиуса циркуляции, линейная скорости, угол дрейфа, угловая скорость), дополнительно введены значения времени в моменты поворота судна на 90, 180, 270 и 360 градусов, а также соответствующие указанным моментам времени координаты центра тяжести судна. С помощью указанных параметров циркуляции, используемых в качестве входных в нейронную сеть, после её обучения получены уточненные параметры математической модели движения судна как выходные переменные сети. Сделано ряд выводов о применимости настоящего подхода и степени его эффективности. The neural network apparatus is used to adjust the mathematical model of the vessel's movement. The ship model has been created, i.e. its parameters are determined by traditional means. The results of simulations of vessel maneuvering using the resulting model show that they do not fully correspond to the results of similar maneuvers performed during full-scale testing of the vessel. The mathematical model of the vessel was corrected using neural networks. The dataset training the neural network was obtained by random variations of the parameters of the mathematical model, followed by simulations of the vessel’s maneuvering until the required values ​​of its agility parameters are obtained. In this case, the parameters of agility are considered to be the main parameters of circulation and the “Zig-Zag” maneuver. In the Statistica Neural Nets (SNN) software environment, a neural network was trained on 500 sets of specified data using an intelligent problem solver built into the SNN environment. In the process of training a neural network, the input variables are the agility parameters obtained as a result of maneuver simulations using a mathematical model of the vessel, and the output variables are the model parameters. A neural network trained in this way makes it possible to determine the set of parameters of its mathematical model based on the given parameters of agility obtained during full-scale testing of the vessel. If we need to adjust the model so that it corresponds to the changed agility parameters, then by entering their values as input data into an already trained neural network, we will obtain a set of corresponding values of the model parameters. The most complete mathematical model in displacements is considered, in which the number of parameters is set to 19. The number of agility parameters that are used as input variables to the neural network has also been increased. For example, in addition to the values of the kinematic parameters of the vessel’s movement corresponding to the steady-state period of circulation (circulation radius, linear speed, drift angle, angular velocity), the time values at the moments of the ship’s turn by 90, 180, 270 and 360 degrees, as well as those corresponding to the specified moments, are additionally entered time coordinates of the vessel's center of gravity. Using the specified circulation parameters used as input to the neural network, after training it, refined parameters of the mathematical model of the vessel's movement were obtained as output variables of the network. A number of conclusions have been made about the applicability of this approach and the degree of its effectiveness.",
-        "venue": "МОРСКИЕ ИНТЕЛЛЕКТУАЛЬНЫЕ ТЕХНОЛОГИИ",
-        "link": "https://doi.org/10.37220/mit.2024.66.4.003",
-        "published": "2024-11-27",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Анисимова Э.С.",
-        "title": "Разработка и исследование программной системы биометрической аутентификации пользователя по динамике рукописной подписи с использованием нечетких признаков",
-        "abstract": "Сложность надежной биометрической аутентификации пользователя по динамике рукописных подписей обусловлена их высокой внутриклассовой вариативностью, связанной с изменениями физического и эмоционального состояния человека, а также условий написания. Существующие подходы не всегда обеспечивают достаточную точность и устойчивость к этим вариациям. Данная работа посвящена исследованию и разработке программной системы биометрической аутентификации, использующей аппарат теории нечетких множеств для повышения надежности распознавания. В работе предложена оригинальная признаковая модель динамической рукописной подписи, включающая набор статических и динамических признаков, в том числе нечеткие, учитывающие неопределенность и вариативность почерка. В качестве эталона подписи используется совокупность функций принадлежности, построенных на основе компонентов признаковой модели. Предложена архитектура системы распознавания, состоящая из подсистем обучения, создания модели тестовой подписи и принятия решения о подлинности. Разработана программная система, реализующая предложенный подход, с использованием математического пакета SciLab и языка программирования C++. Система предоставляет функционал регистрации пользователей и формирования обучающей выборки на основе подписей, введенных с помощью графического планшета, а также распознавание тестовых подписей. Экспериментальное исследование проведено на базе коллекции подписей MCYT Signature 100. В ходе исследования экспериментально определено оптимальное значение степени компактности кластера для построения функций принадлежности признаков, минимизирующее коэффициент равного уровня ошибок. Результаты экспериментов демонстрируют снижение коэффициента равного уровня ошибок по сравнению с известными методами, что свидетельствует об эффективности предложенного подхода. Применение нечетких признаков способствует повышению устойчивости системы к вариациям в подписях и, как следствие, повышению надежности биометрической аутентификации в различных приложениях, требующих подтверждения личности. Результаты исследования могут быть использованы для повышения безопасности систем аутентификации и защиты конфиденциальной информации. The complexity of reliable biometric user authentication based on the dynamics of handwritten signatures is due to their high intra-class variability associated with changes in the physical and emotional state of a person, as well as writing conditions. Existing approaches do not always provide sufficient accuracy and resistance to these variations. This work is devoted to the study and development of a software system for biometric authentication using the apparatus of fuzzy set theory to improve the reliability of recognition. In this work, we proposed an original feature model of a dynamic handwritten signature, including a set of static and dynamic features, including fuzzy ones, taking into account the uncertainty and variability of handwriting. As a signature standard, we used a set of membership functions built on the basis of the components of the feature model. We proposed an architecture of the recognition system consisting of training subsystems, creating a test signature model, and making a decision on authenticity. We developed a software system that implements the proposed approach using the SciLab mathematical package and the C++ programming language. The system provides the functionality of user registration and formation of a training sample based on signatures entered using a graphic tablet, as well as recognition of test signatures. We conducted an experimental study based on the MCYT Signature 100 signature collection. During the study, we experimentally determined the optimal value of the cluster compactness degree for constructing feature membership functions that minimizes the equal error rate coefficient. The experimental results demonstrate a decrease in the equal error rate coefficient compared to known methods, which indicates the effectiveness of the proposed approach. The use of fuzzy features helps to increase the system's resistance to variations in signatures and, as a result, increase the reliability of biometric authentication in various applications that require identity verification. The results of the study can be used to improve the security of authentication systems and protect confidential information.",
-        "venue": "Modelirovanie, optimizaciâ i informacionnye tehnologii.",
-        "link": "https://doi.org/10.26102/2310-6018/2024.47.4.027",
-        "published": "2024-10-08",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Silje Haugen Warberg",
-        "title": "Følelsesfremmede",
-        "abstract": "",
-        "venue": "",
-        "link": "https://doi.org/10.62342/sap.oa.2020",
-        "published": "2024-09-10",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Shuaijie Shen",
-        "title": "Evolutionary spiking neural networks: a survey",
-        "abstract": "",
-        "venue": "Journal of Membrane Computing",
-        "link": "https://doi.org/10.1007/s41965-024-00156-x",
-        "published": "2024-06-17",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Alexander Rast",
-        "title": "Efficient learning in spiking neural networks",
-        "abstract": "",
-        "venue": "Neurocomputing",
-        "link": "https://doi.org/10.1016/j.neucom.2024.127962",
-        "published": "2024-06-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Rasha Karakchi",
-        "title": "Towards a Scalable Spiking Neural Network",
-        "abstract": "",
-        "venue": "Lecture notes in networks and systems",
-        "link": "https://doi.org/10.1007/978-3-031-56950-0_44",
-        "published": "2024-01-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "А.А. Белоусов",
-        "title": "Применения нейроморфных систем (спайковых нейронных систем) при инкриминировании уголовно – правовых норм",
-        "abstract": "В настоящее время в научной среде наблюдается рост внимания к искусственному интеллекту в силу того, что он может значительно упростить жизнь людей, выполняя при этом все рутинные задачи. Данную технологию и работу ИИ в этом направлении уже было рассмотрено многими учеными в области уголовного права, в связи с чем авторами было принято решение провести исследование о возможности применения нейроморфных систем в данной отрасли. Для того, чтобы полноценно провести данное исследование необходимо было разобраться с тем, что является спайковой сетью, почему ее называют еще нейроморфной сетью; далее следовало бы рассмотреть процесс генерации спайка, поскольку это в дальнейшем поможет при ответе на вопрос о применении данной системы в лечении зависимостей у людей; также из-за значительного числа камер в городах было предпринято рассмотреть возможность спайковых сетей при раскрытии преступлений и инкриминировании уголовно – правовых норм, используя данные полученные с камер видеонаблюдения и т.д.",
-        "venue": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
-        "link": "https://doi.org/10.18411/trnio-01-2024-271",
-        "published": "2024-01-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Тетяна Решетняк",
-        "title": "ДІАГНОСТИКА ФІНАНСОВОГО СТАНУ МАШИНОБУДІВНОГО ПІДПРИЄМСТВА НА ОСНОВІ ВИКОРИСТАННЯ НЕЙРОМЕРЕЖЕВОГО МОДЕЛЮВАННЯ",
-        "abstract": "Метою роботи є проведення діагностики рівня фінансового стану машинобудівного підприємства за допомогою застосування нейромережевого підходу та надання прогнозу його рівня на майбутнє. У статті підкреслено важливість проведення діагностики фінансового стану підприємств України в сучасних умовах. Розглянуто методи традиційного фінансового аналізу. Підкреслено необхідність використання моделювання для підвищення якості й точності аналізу. Проведено аналіз існуючих моделей оцінки фінансового стану та банкрутства підприємств. Розглянуті різні типи моделей, що були розроблені вітчизняними й закордонними авторами: моделі, побудовані на основі багатофакторного дискримінантного аналізу, на базі методів нечіткої логіки та інші. Обґрунтовано використання нейромережевого моделювання для оцінки фінансового стану. Побудовано нейромережеву модель діагностики фінансового стану на основі фінансових даних машинобудівного підприємства. Для скорочення простору вхідних даних було запропоновано використання методу «центру тяжіння», за допомогою якого кількість вхідних змінних моделі було зменшено до п’яти. За допомогою потужного інструменту проведення нейромережевого моделювання (SSN) була побудована модель на базі багатошарового персептрону. Нейромережа була навчена методом Back Propagation. За допомогою моделі зроблено оцінку фінансового стану машинобудівного підприємства ПрАТ НКМЗ на 10 майбутніх періодів. Запропонований метод діагностики фінансового стану дозволить керівництву машинобудівного підприємства передбачити настання кризового стану та розробити план фінансового оздоровлення.",
-        "venue": "Financial and credit activity problems of theory and practice",
-        "link": "https://doi.org/10.55643/fcaptp.6.53.2023.4224",
-        "published": "2023-12-30",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Alessandro Bile",
-        "title": "Solitonic Neural Networks",
-        "abstract": "",
-        "venue": "Machine intelligence for materials science",
-        "link": "https://doi.org/10.1007/978-3-031-48655-5",
-        "published": "2023-12-21",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "G. William Chapman",
-        "title": "Predictive learning by a burst-dependent learning rule",
-        "abstract": "",
-        "venue": "Neurobiology of Learning and Memory",
-        "link": "https://doi.org/10.1016/j.nlm.2023.107826",
-        "published": "2023-09-09",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "П.П. ТРОХИМЧУК",
-        "title": "ДЕЯКІ ПИТАННЯ СИНТЕЗУ В КІБЕРНЕТИЦІ ТА ІНФОРМАТИЦI",
-        "abstract": "Проаналізовано проблему синтезу в інформатиці, зокрема в кібернетиці, штучному інтелекті та системному аналізі. Обговорюються основні методи реалізації цієї проблеми. Представлено шляхи пошуку універсального методу створення універсальної синтетичної науки. Як приклад такого універсального методу наведено поліметричний аналіз. Представлено короткий класифікаційний метод синтезу. Основними методами синтезу є дедуктивний, дедуктивно-індуктивний, індуктивний і прагматичний. Аналізуються перспективи подальшого розвитку цього дослідження, в тому числі застосування поліметричного методу для вирішення основних проблем інформатики. Дедуктивні методи використовуються для створення узагальнюючих теорій або теорій всього. Для створення цих теорій було сформульовано шість критеріїв. Дедуктивно-індуктивний метод – чотири правила висновку Ньютона у фізиці. Цей метод дозволяє створювати класичну механіку, логічні типи Б. Рассела та ін. Індуктивні методи використовують для отримання індуктивних узагальнених законів як теорема Шеннона. Прагматичні методи використовують для створення систем, необхідних для перерозв'язання конкретних завдань, наприклад, створення якогось блоку для вирішення конкретної практичної задачі. Цей метод часто використовується в техніці або в сфері людської діяльності, де вже є багато розробок і їх часто потрібно поєднувати з розробками в інших суміжних галузях. У програмуванні прикладом прагматичного синтезу є мова програмування Python, яка включає елементи попередніх мов програмування. Межі між цими чотирма видами синтезу іноді досить умовні. Сучасним прикладом дедуктивно-індуктивного синтезу є концепція сильного штучного інтелекту Владислава Дорофєєва. Сама кібернетика також є синтезом різних наук. Але синтез у сенсі Джорджа індуктивний, а в сенсі поліметричного аналізу – дедуктивний.",
-        "venue": "Applied Questions of Mathematical Modeling",
-        "link": "https://doi.org/10.32782/mathematical-modelling/2022-5-2-10",
-        "published": "2023-06-09",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Saad Mofleh Hammoud Sweileh",
-        "title": "دور أنظمة الذكاء الاصطناعي في مكافحة الشائعات الإلكترونية",
-        "abstract": "تتطلب مكافحة الشائعات عبر الإنترنت تكاتف الجهود وتحمل الأطراف المختلفة مسئولياتها في إطار من مفاهيم التصحيح السريع والانفتاح والتواصل التي ترسخ بيئة أقل قابلية لانتشار الشائعات والأخبار المزيفة وجرائم التزييف العميق؛ حيث أدَّت الطبيعة المنتشرة في كل مكان لمنصات التواصل الاجتماعي إلى وجود كمية كبيرة من بيانات الوسائط المتعددة، وصولاً إلى 4.9 مليارات مستخدم حول العالم، ومن خلال استخدام تقنيات الذكاء الاصطناعي يتم التلاعب بالوعي العام والترويج لأفكار ومعلومات مزيفة، وجاءت أهمية البحث في التعرف على مصادر الحروب النفسية والشائعات عبر بيئة الإنترنت والفضاء الإلكتروني وآليات عملها في نشر الأخبار السيئة والإضرار بالمجتمعات ومخاطر الكتائب الإلكترونية، وتم الاستعانة بالمنهج الوصفي التحليلي لعلاج مشكلة الشائعات الإلكترونية، وتوصلت النتائج إلى أن الشائعات والأكاذيب تمثل إحدى أدوات حروب الجيل الخامس عبر منصات التواصل الاجتماعي، وأصبحت في منزلة معلوماتية قوية ومؤثرة، وأصبحت وسيلة الاتصال المؤثرة في الأحداث اليومية، ولديها مخاطر على الأمن القومي، وجاءت أهم التوصيات باستخدام تطبيقات الذكاء الاصطناعي في تطوير مكافحة نشر الشائعات ومواجهة البوستات والمنشورات السيئة باستخدام (التعلم الآلي، والشبكات العصبية، والخوارزميات، وتحليل المعلومات)، وكذا تطوير إستراتيجيات أجهزة الإعلام الأمني بالجهاز الأمني ودعم إستراتيجيات الوعى ضد المخاطر داخل المجتمعات",
-        "venue": "ARAB JOURNAL FOR SECURITY STUDIES",
-        "link": "https://doi.org/10.26735/qfpp7610",
-        "published": "2023-05-29",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Limiao Ning",
-        "title": "Event-driven spiking neural networks with spike-based learning",
-        "abstract": "",
-        "venue": "Memetic Computing",
-        "link": "https://doi.org/10.1007/s12293-023-00391-2",
-        "published": "2023-05-18",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "С. О. Сідченко",
-        "title": "Основні тренди інформаційної кампанії Російської Федерації проти України на початку 2023 року",
-        "abstract": "У статті висвітлені основні тренди інформаційної кампанії Російської Федерації (РФ) проти України з початку 2023 року, зміни в цілях, пріоритетах та наративах російської пропаганди, пов’язані з новим етапом війни. Відмічається, що інформаційна кампанія РФ проти України втратила цілісний характер та почала проводитися шляхом різноспрямованих інформаційних (психологічних) операцій відповідно до поточної ситуації. Головним трендом інформаційної кампанії РФ проти України з початку 2023 року став новий великий наступ на Україну і підготовка населення РФ до довготривалої війни. Одним із завдань, що вирішуються в ході даного етапу інформаційної кампанії РФ, є інформаційне забезпечення проведення другої хвилі мобілізації як складової нового вирішального наступу. Іншим трендом інформаційної кампанії РФ проти України є дискредитація вищого військово-політичного керівництва України з метою посіяти невпевненість в оборонних можливостях нашої держави. У статті проаналізовані ставлення громадян РФ та України до СРСР та підтримка населенням РФ війни в Україні і російської влади за результатами опитування “Левада-центру”. Відмічається, що для дискредитації Збройних Сил (ЗС) України та блокування поставок зброї українським військам Росія активно використовує іноземних агентів впливу у Європі. Наведені приклади маніпуляцій цільовою аудиторією і розповсюдження фейкової інформації щодо значного перебільшення втрат особового складу і озброєння ЗС України. Наведені фейкові дані низки інтернет-видань, що демонструють зменшені у 5,4–6,2 рази втрати російських збройних сил. Відмічається активізація в інформаційному просторі України різноманітних астрологів, тарологів та інших подібних фахівців, які формують хибне уявлення щодо реального перебігу подій на полі бою і наближення військової поразки РФ. Відмічається, що РФ проводить інформаційну (психологічну) операцію, спрямовану проти українських біженців, які шукають захисту в Європі. Проаналізовані дані щодо дестабілізації РФ суспільно-політичної обстановки в Молдові. Представлені інформаційні заходи в РФ з нагоди річниці вторгнення до України.",
-        "venue": "Наука і техніка Повітряних Сил Збройних Сил України",
-        "link": "https://doi.org/10.30748/nitps.2023.50.13",
-        "published": "2023-05-12",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Zexiang Yi",
-        "title": "Learning rules in spiking neural networks: A survey",
-        "abstract": "",
-        "venue": "Neurocomputing",
-        "link": "https://doi.org/10.1016/j.neucom.2023.02.026",
-        "published": "2023-02-16",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Lazaros Iliadis",
-        "title": "Artificial Neural Networks and Machine Learning – ICANN 2023",
-        "abstract": "",
-        "venue": "Lecture notes in computer science",
-        "link": "https://doi.org/10.1007/978-3-031-44198-1",
-        "published": "2023-01-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "陈蓓 Chen Bei",
-        "title": "光学神经网络及其应用",
-        "abstract": "由于光传输具备高通量、低延迟、低能耗等优势，光学神经网络有望应对目前人工智能技术发展中所面临的能耗和计算效率的挑战，成为近年来学术界和工业界的研究热点。光学神经网络的目标在于用光子作为物理载体构建人工神经网络算法中的基本计算单元，从而实现高性能的新型计算架构，并将其应用于实际问题的解决。本综述介绍了光学神经网络中关键光子器件的工作原理和特点、系统架构特征与应用场景。在跟踪大量国内外研究进展后，进一步分析了光学神经网在系统实现上所面临的挑战及发展趋势。",
-        "venue": "Laser & Optoelectronics Progress",
-        "link": "https://doi.org/10.3788/lop222304",
-        "published": "2023-01-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Mirto M. Gasparinatou",
-        "title": "Spiking Neural Networks and Mathematical Models",
-        "abstract": "",
-        "venue": "Advances in experimental medicine and biology",
-        "link": "https://doi.org/10.1007/978-3-031-31982-2_8",
-        "published": "2023-01-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Институт лингвистических исследований РАН",
-        "title": "Дифференцированное падежное маркирование объекта в ягнобском языке",
-        "abstract": "- ,",
-        "venue": "",
-        "link": "https://doi.org/10.37892/978-5-6049527-2-6-24",
-        "published": "2023-01-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Xinjie Li",
-        "title": "Learning High-Performance Spiking Neural Networks with Multi-Compartment Spiking Neurons",
-        "abstract": "",
-        "venue": "Lecture notes in computer science",
-        "link": "https://doi.org/10.1007/978-3-031-46308-2_8",
-        "published": "2023-01-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Xiaoling Luo",
-        "title": "Temporal-Sequential Learning with Columnar-Structured Spiking Neural Networks",
-        "abstract": "",
-        "venue": "Communications in computer and information science",
-        "link": "https://doi.org/10.1007/978-981-99-1639-9_13",
-        "published": "2023-01-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Zhuoer Li",
-        "title": "Efficiency analysis of artificial vs. Spiking Neural Networks on FPGAs",
-        "abstract": "",
-        "venue": "Journal of Systems Architecture",
-        "link": "https://doi.org/10.1016/j.sysarc.2022.102765",
-        "published": "2022-10-21",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Е.В. Пальчевский",
-        "title": "Прогнозирование на основе искусственной нейронной сети второго поколения для поддержки принятия решений в особо значимых ситуациях",
-        "abstract": "",
-        "venue": "Международный журнал Программные продукты и системы",
-        "link": "https://doi.org/10.15827/0236-235x.139.384-395",
-        "published": "2022-09-23",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Saeed AL-MARRI",
-        "title": "أثر الشهرة في صحة نسبة الكتب إلى مصنفيها (دراسة حديثية تطبيقية)",
-        "abstract": "تناول البحث في مبحث تنظيري معنى الشهرة في اللغة والاصطلاح، وكونها تقتضي الصحة إلى ما وقعت الشهرة عنه، سواء كان ذلك قولا أو رواية أو مصنفًا، وأن ما لم يشتهر من ذلك لا يحكم عليه بصحة أو عدمها إلا بما يحقق ذلك من القرائن. ثم أشار البحث إلى أثر الشهرة في تصحيح الروايات عامل مهم في بيان أثر الشهرة في صحة نسبة الكتب إلى مصنفيها، مع بيان مظاهر الشهرة التي يستدل بها على شهرة الكتاب عن مؤلفه، والدواعي التي يلزم معها تلك الشهرة. وقد ذكر البحث من تلك المظاهر رواية جماعة للكتاب عن مؤلفه، وتصريح المؤلف نفسه بكتابه، ونسبة الكتاب إليه من قبل القريبين من عصره، ونحو ذلك. كما أشار البحث إلى أن دواعي الاشتهار وأنها تتوقف على عاملين رئيسيين: هما مكانة الكاتب وأهمية الكتاب، وذكر في هذا الصدد مثالين. ثم تناول البحث في مبحث تطبيقي ستة أمثلة من القرون الثلاثة الأولى، في كل قرن كتابان ينسبان إلى شخص واحدٍ أحدهما تُثبِتُ شهرتُه صحةَ نسبته إلى مصنِفِه، والآخر تنفي عدم شهرته تلك النسبة، ومن تلك الكتب التي نفت الشهرة صحة نسبتها رسالة في المواعظ تنسب للإمام مالك، وكتاب الرد على الزنادقة والجهمية المنسوب للإمام أحمد.",
-        "venue": "Tasavvur / Tekirdağ İlahiyat Dergisi",
-        "link": "https://doi.org/10.47424/tasavvur.1095512",
-        "published": "2022-06-29",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Mohsen Imani",
-        "title": "Hyperdimensional neural computation",
-        "abstract": "",
-        "venue": "Biophysical Journal",
-        "link": "https://doi.org/10.1016/j.bpj.2021.11.1400",
-        "published": "2022-02-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Yufei Guo",
-        "title": "Real Spike: Learning Real-Valued Spikes for Spiking Neural Networks",
-        "abstract": "",
-        "venue": "Lecture notes in computer science",
-        "link": "https://doi.org/10.1007/978-3-031-19775-8_4",
-        "published": "2022-01-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "عبد الحميد عبد الله الإدريسي",
-        "title": "في مفهوم «الاجتهاد المقاصدي» .. محاولة في إعادة التأصيل",
-        "abstract": "سعت هذه الدراسة إلى محاولة تبيّن حقيقة مفهوم الاجتهاد المقاصدي، تحصيلا وتأصيلا، متوسلة في ذلك بما ناسب من مناهج الاستقراء، والنقد، والاستنباط، والتركيب، وغيرها، فخرج العمل في المجمل على شطرين: الأول: في حاضر المصطلح وتاريخه، كان الكشف فيه -ابتداء- عن مجمل التقسيمات التي وضعها الأصوليون للاجتهاد، تفسيرا لبعض أسباب غياب المصطلح وتجليات حضوره لديهم، ثم البحث في استعمال المصطلح في الدراسات المعاصرة وعرض ما رافقه من تسميات قريبة أو مشابهة، وبعد ذلك استعرضت الدراسة جملة من التعريفات التي قدمها الدارسون المعاصرون مشفوعة بما سمح به المجال من نظر نقدي فاحص، على وجهي التفصيل والإجمال، ثم توج جميع ذلك ببيان طبيعة الاجتهاد المقاصدي مقارنة بالاجتهاد القياسي. وفي الشطر الثاني عمل البحث على اجتراح محاولته الخاصة في التأصيل المعرفي للمفهوم وإعادة رسم معالمه الكلية بشكل لم يتوله شيء من الدراسات السابقة القريبة منه، مستعينا في تحقيق ذلك بما عهد في الممارسة المعرفية الإسلامية من تركيب منهجي متكامل (نموذج) دأبوا على اعتماده فيما يبتغون من حسن تصور المعارف المختلفة وما لها من فروع أو أجزاء مما عرف عندهم باسم (مبادئ العلوم)، من الحد والموضوع والواضع والثمرة والنسبة والأركان والمسائل والمسالك والأدوات وغيرها. وفي خضم ذلك كله كان خلص البحث إلى جملة من المسلمات بنى عليها أيضا أثناء ذلك، من أبرزها التمييز والفصل -في الوظيفة وفي التصور- بين الاجتهاد المقاصدي ومقاصد الشريعة، مما كان له آثار ونتائج فارقة في تكييف جملة من المفاهيم والأدوات الأصولية المتداخلة. الكلمات المفتاحية: مفهوم الاجتهاد المقاصدي .. مقاصد الشريعة .. التأصيل المعرفي .. تعريف الاجتهاد المقاصدي",
-        "venue": "مجلة الشريعة والدراسات الإسلامية.",
-        "link": "https://doi.org/10.34120/jsis.v37i129.2925",
-        "published": "2022-01-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Dan F. M. Goodman",
-        "title": "Brian Spiking Neural Network Simulator",
-        "abstract": "",
-        "venue": "Encyclopedia of Computational Neuroscience",
-        "link": "https://doi.org/10.1007/978-1-0716-1006-0_253",
-        "published": "2022-01-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Биљана Стаменковић",
-        "title": "МОДИФИКАЦИЈА ЛИЧНИХ ИМЕНА СТРАНОГ ПОРЕКЛА У СРПСКОМ ЈЕЗИКУ",
-        "abstract": "Модификација личних имена страног порекла у српском језику",
-        "venue": "ГОДИШЊАК ЗА СРПСКИ ЈЕЗИК",
-        "link": "https://doi.org/10.46630/gsrj.19.2021.20",
-        "published": "2021-12-15",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Юлия В. Свиткевич",
-        "title": "Современное научное руководство в университетах: взаимодействие субъектов процесса, детерминанты эффективности результатов",
-        "abstract": "Автор рассматривает современное научное руководство в университетах и совместную научно-исследовательскую деятельность научного руководителя и руководимого. Специфичной детерминантой эффективности результатов научно-исследовательской деятельности выступает система взаимодействия субъектов научного руководства. Во «Введении» актуальность исследования обуславливается неспособностью современного научного образования покрыть все потребности 21 века. Новизной выступает рассмотрение системы взаимоотношений между научным руководителем и руководимым в процессе научно-исследовательской деятельности, описание видов взаимодействия и их влияния на эффективность научного руководства. В «Теоретическом обосновании» автором рассматриваются исследования, описывающие влияние стиля руководства и значимость научного руководства в формировании профессиональной идентичности, интереса к науке, личности в целом. Описываются результаты эмпирических наблюдений за взаимодействием научных руководителей и руководимых. Автор предлагает 4 модели взаимоотношений: «малыш», «лентяй или невежа», «некто», «партнёр». Представлена выраженность основных компонентов взаимодействия субъектов научного руководства в каждой из моделей. В исследовании делается акцент на формирование научного мышления как значимую детерминанту эффективности результатов научно-исследовательской деятельности. Рассматриваются исследовательские умения и навыки, формирующиеся с научным мышлением, и развивающие личность студента, помогающие в академической, повседневной жизни. Предлагается наставничество в качестве одной из основных форм научно-исследовательской деятельности. В «Обсуждении результатов» автор рекомендует сделать акцент в определении научного руководства на то, что субъектами, влияющими друг на друга, являются оба участника процесса. Автор подчеркивает, что в современном мире существует необходимость модернизации научного руководства. Приводятся выводы исследования. Автором подчеркивается важность дальнейших исследований по теме научного руководства. Представленные в статье рассуждения могут помочь научным руководителям оптимизировать совместную научно-исследовательскую деятельность.",
-        "venue": "Северо-Кавказский психологический вестник",
-        "link": "https://doi.org/10.21702/ncpb.2021.3.3",
-        "published": "2021-09-30",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Myoung Won Cho",
-        "title": "Supervised learning in a spiking neural network",
-        "abstract": "",
-        "venue": "Journal of the Korean Physical Society",
-        "link": "https://doi.org/10.1007/s40042-021-00254-4",
-        "published": "2021-07-20",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Elishai Ezra Tsur",
-        "title": "Learning spiking neural networks",
-        "abstract": "",
-        "venue": "",
-        "link": "https://doi.org/10.1201/9781003143499-17",
-        "published": "2021-07-19",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Inna Zhulkovska",
-        "title": "СУЧАСНІ МЕТОДИ ВИЯВЛЕННЯ ШКІДЛИВИХ ПРОГРАМ",
-        "abstract": "Виявлення та класифікація шкідливих програм стала однією з найважливіших проблеми в галузі кібербезпеки. Існує достатньо методик виявлення невідомого шкідливого програмного забезпечення, кожна з яких має свої переваги, недоліки та особливості використання.&#x0D; В роботі виконано дослідження сигнатурного та евристичного методів виявлення шкідливого програмного забезпечення. Окремий аналіз присвячений застосуванню методів машинного навчання для класифікації шкідливих програм. Досліджено різні техніки машинного навчання для класифікації та виявлення зразків шкідливих програм та їх відповідних класів, їх фільтрації. Показано корисність графічної візуалізації байтів для виявлення шаблонів проектування програмного забезпечення для подальшої автоматизації виявлення вірусів. Виконано порівняльну характеристику сучасних, головним чином, евристичних методів виявлення шкідливого програмного забезпечення та систематизовано за значеннями точності пошуку.&#x0D; Оскільки на даний момент не існує ефективної методики виявлення невідомого шкідливого програмного забезпечення, тому для проведення ефективного пошуку і знищення шкідливих програм потрібно комбінувати всі сучасні методи, способи і засоби, враховуючи всі особливості їх використання.",
-        "venue": "Математичне моделювання",
-        "link": "https://doi.org/10.31319/2519-8106.1(44)2021.235922",
-        "published": "2021-07-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Mehterhan FURKANİ",
-        "title": "علماء الفقه الحنفي الذين نشؤوا في أفغانستان",
-        "abstract": "بعد قَبُول دين الإسلام في المنطقة التي تعرف اليوم بأفغانستان، حدث هناك تطور كبير في علوم الفقه، كما وقع مثله في العلوم الدينية الأخرى، ونشأ هناك العديد من كبار العلماء في مجال الفقه .نظرا إلى الاختلاف المذهبي بين العلماء الذين ظهروا في تلك الفترة، يتبين لنا أن هناك العديد من المذاهب، ومع ذلك، عندما يؤخذ في عين الاعتبار من حيث انتشاره وتأثيره، فمن الواضح أن المذهب الحنفي في الصدارة وبالتالي فإن علماء الفقه الحنفي هم الأغلبية.&#x0D; سنتناول في هذا البحث المعلومات الببليوغرافية عن العلماء الأحناف الذين نشأوا في مناطق داخل حدود أفغانستان، وخاصة مدن التي أصبحت مراكز علمية في الفترات الأولى مثل بلخ وهَرَات وغَزْنَة. وهدفنا هو إظهار أهمية هذه المنطقة من جانب مساهمتها في الفقه.",
-        "venue": "Mütefekkir",
-        "link": "https://doi.org/10.30523/mutefekkir.849996",
-        "published": "2020-12-31",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Kanat Khismatovich Rakhimzhanov",
-        "title": "Метафорическо-метонимическая интерпретация сердца в казахском и тувинском языках: взаимодействие языка, анатомии и культуры",
-        "abstract": "В статье исследуется метафорическая и метонимическая интерпретация понятия жүрек / чүрек — сердце в казахском и тувинском языках. Установлен набор содержательных параметров их концептуализации, по которым проведено сопоставление. Большая часть параметров говорит об универсальном характере когнитивного осмысления анатомического понятия в разных языках и культурах: жүрек / чүрек представляется сосудом для эмоций; местом обитания постоянных человеческих качеств; ему приписываются определенные цвета, не связанные с реальным цветом внутреннего органа; способность перемещаться внутри тела и быть сделанным из разных материалов. В некоторых параметрах проявляется сходство казахского и тувинского языков, обусловленное генетической общностью тюркской культуры. Идиомы сопоставляемых языков демонстрируют своеобразие концептуализации представлений о жүрек / чүрек.",
-        "venue": "The New Research of Tuva",
-        "link": "https://doi.org/10.25178/nit.2020.4.18",
-        "published": "2020-12-06",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Natalia V. ANDREEVA",
-        "title": "МУЛЬТИМОДАЛЬНЫЕ НЕЙРОМОРФНЫЕ МОДУЛИ НА ОСНОВЕ МНОГОУРОВНЕВОЙ МЕМРИСТОРНОЙ ЛОГИКИ",
-        "abstract": "Рассматриваются вопросы адаптации мемристивных устройств с многоуровневым переключением сопротивления для использования в искусственных нейронных сетях в качестве электронных эквивалентов синапсов.",
-        "venue": "ELECTRONICS Science Technology Business",
-        "link": "https://doi.org/10.22184/1992-4178.2020.200.9.72.82",
-        "published": "2020-11-11",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Ismaeel Khaleel Mohammed",
-        "title": "سؤالات الترمذي لشيخه الدارمي - جمعا ودراسة",
-        "abstract": "فهذا ملخص بحثي (سؤالات الترمذي لشيخه الدارمي جمعا ودراسة) جمعت فيه تلك السؤالات فبلغت ثمانية وهي غاية في الاهمية لان فيها علما قد لا يكون في غيرها، اضف الى ذلك اهمية ومكانة الامامين الترمذي وشيخه الدارمي. فوجدها تنقسم في جملتها الى قسمين منها ما يتعلق بالرواة كما في الحديث الثاني والرابع ومنها ما يتعلق بالصناعة الحديثية كالحديث الاول والثالث والخامس والسادس والسابع والثامن، وعلى هذه الثمانية الاحاديث انقسم البحث بعد التمهيد والمقدمة ثم الخاتمة والمصادر، وقد ذكرت الحديث او الرواية التي فيها السؤال وقمت بتخريجها من دواوين السنة، وذكرت الحكم عليها من خلال دراسة اسانيدها ومن ثم مناقشة تلك المسائل وذكر اقوال العلماء وبينت الراجح منها والله اسأل ان ينفعني وينفع بعملي هذا.",
-        "venue": "Journal of Tikrit University for Humanities",
-        "link": "https://doi.org/10.25130/jtuh.27.7.2020.03",
-        "published": "2020-09-26",
-        "is_arxiv": false
-      }
-    ],
     "Topic: Set Points": [
       {
         "first_author": "Gergely Kiss",
@@ -116187,17 +116287,6 @@
         "abstract": "",
         "venue": "Neural Networks",
         "link": "https://doi.org/10.1016/j.neunet.2026.109953",
-        "published": "2026-11-24",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Ultraperipheral Collisions Eic": [
-      {
-        "first_author": "F. C. Sobrinho",
-        "title": "Probing the X (3700) through two-photon D D ¯ production in ultraperipheral collisions and at the EIC",
-        "abstract": "We investigate near-threshold production of the scalar D D ¯ molecular candidate X (3700) through two-photon fusion in ultraperipheral collisions and at the EIC. The charged and neutral production amplitudes are dressed with a three-channel Bethe-Salpeter interaction in the { D + D −, D 0 D ¯ 0, D s + D s − } basis. Including the virtual D s D ¯ s channel shifts the bound-state pole from 3.7162 to 3.7205 GeV while preserving the characteristic continuum pattern: final-state interactions enhance the charged channel and suppress the neutral one. Over 3.70 ≤ W ≤ 3.85 GeV, the central calculation gives a charged-channel enhancement of order 13 and a neutral-channel ratio of about 0.34 in both collision systems. Variations of the main model inputs produce sizeable, nonstatistical sensitivity ranges without changing this qualitative behavior. The most direct normalization-independent observable is the integrated charged-to-neutral ratio, which changes from about 0.043 at bare level to 1.70 after final-state interactions.",
-        "venue": "Physical review. D/Physical review. D.",
-        "link": "https://doi.org/10.1103/w6qz-cckc",
         "published": "2026-11-24",
         "is_arxiv": false
       }
@@ -116228,6 +116317,17 @@
         "venue": "International Journal of Modern Physics A",
         "link": "https://doi.org/10.1142/s0217751x21300076",
         "published": "2021-03-10",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Ultraperipheral Collisions Eic": [
+      {
+        "first_author": "F. C. Sobrinho",
+        "title": "Probing the X (3700) through two-photon D D ¯ production in ultraperipheral collisions and at the EIC",
+        "abstract": "We investigate near-threshold production of the scalar D D ¯ molecular candidate X (3700) through two-photon fusion in ultraperipheral collisions and at the EIC. The charged and neutral production amplitudes are dressed with a three-channel Bethe-Salpeter interaction in the { D + D −, D 0 D ¯ 0, D s + D s − } basis. Including the virtual D s D ¯ s channel shifts the bound-state pole from 3.7162 to 3.7205 GeV while preserving the characteristic continuum pattern: final-state interactions enhance the charged channel and suppress the neutral one. Over 3.70 ≤ W ≤ 3.85 GeV, the central calculation gives a charged-channel enhancement of order 13 and a neutral-channel ratio of about 0.34 in both collision systems. Variations of the main model inputs produce sizeable, nonstatistical sensitivity ranges without changing this qualitative behavior. The most direct normalization-independent observable is the integrated charged-to-neutral ratio, which changes from about 0.043 at bare level to 1.70 after final-state interactions.",
+        "venue": "Physical review. D/Physical review. D.",
+        "link": "https://doi.org/10.1103/w6qz-cckc",
+        "published": "2026-11-24",
         "is_arxiv": false
       }
     ],
@@ -116430,15 +116530,15 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Photocatalytic Water Splitting": [
+    "Topic: Holographic Gradients": [
       {
-        "first_author": "Jubair Hossan Abir",
-        "title": "Phase-switchable photocatalytic water splitting via a paraelectric–ferroelectric transition in a Zr 2 Ge 2 S 6 monolayer: comprehensive theoretical insights",
-        "abstract": "Photocatalytic water splitting (PWS) is a promising technology for addressing the global energy crisis and producing renewable and clean hydrogen fuel. Although numerous 2D materials have recently been proposed as potential photocatalysts, effective strategies for regulating photocatalytic reactions and improving energy-conversion efficiency remain limited due to performance regulation challenges. Here, using first-principles calculations, we demonstrate that the water-splitting reaction thermodynamics and energy-conversion efficiency of a Zr2Ge2S6 monolayer can be effectively tuned through a paraelectric-ferroelectric phase transition. The Zr2Ge2S6 monolayer exhibits excellent structural stability, favorable mechanical properties, a suitable band gap, optimal band edge positions and broad-spectrum light absorption. Moreover, the ferroelectric phase of Zr2Ge2S6 provides photogenerated holes with a higher oxidation potential and a greater band-edge driving force for the oxygen evolution reaction (OER). Although its photogenerated electrons also possess greater reducing power, the paraelectric phase exhibits more favorable hydrogen evolution reaction (HER) thermodynamics owing to its lower hydrogen adsorption free-energy cost. The solar-to-hydrogen conversion efficiency is also strongly influenced by this phase transition, increasing from 7.71% in the paraelectric phase to 15.31% in the ferroelectric phase because of improved carrier utilization. Our theoretical investigation not only highlights the crucial role of ferroelectric polarization in photocatalytic water splitting but also provides an effective strategy for tuning the photocatalytic properties of 2D ferroelectric materials through ferroelectric switching.",
-        "venue": "RSC Advances",
-        "link": "https://doi.org/10.1039/d6ra09059a",
+        "first_author": "Kerem Ekec",
+        "title": "Single-shot holographic gradients for training wavefronts through disorder",
+        "abstract": "Training optical systems in situ needs the gradient of their loss, yet a camera records only intensity and the medium is never exactly known. We show that one off-axis hologram gives this gradient, an approach we call holographic gradients. Light passes through the medium only forward; the hologram measures the error, and a compact adjoint, fitted to ten probes, is refreshed in seconds during training. Each step costs one modulated pattern. Through a thin diffuser, it focuses light and forms images as well as a measured transmission matrix, without its thousands of patterns. Under controlled drift, refreshing the adjoint recovers a grating to 17.6 dB, against 9.1 dB for a frozen model and 19.5 dB without drift, and training succeeds through a thick diffuser. Trained offline, the reference beam becomes a computing layer that plays a video game. Holographic gradients let optical systems learn while they operate, from imaging through dynamic media to self-correcting processors.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.27439",
         "published": "2026-11-20",
-        "is_arxiv": false
+        "is_arxiv": true
       }
     ],
     "Topic: Survey Hyperdimensional Encoding": [
@@ -116547,6 +116647,44 @@
         "link": "https://doi.org/10.1103/qzdm-dj69",
         "published": "2026-11-17",
         "is_arxiv": false
+      }
+    ],
+    "Topic: Collisions Sqrt Gev": [
+      {
+        "first_author": "Xiang-Yu Wu",
+        "title": "The production of lepton pairs in heavy-ion collisions at SPS and RHIC energies",
+        "abstract": "We perform a quantitative study of dilepton production and elliptic flow in In+In collisions at $\\sqrt{s_{\\rm NN}}=17.3$ GeV and isobar collisions at $\\sqrt{s_{\\rm NN}}=200$ GeV, concentrating on the low and intermediate invariant mass regions. The medium evolution is simulated event-by-event with the multistage iEBE-MUSIC framework, and the electromagnetic emission combines for the first time quark-gluon plasma (QGP) emission calculated at next-to-leading order (NLO) in the strong coupling with in-medium radiation calculated with hadronic many-body theory. Freeze-out and surviving primordial $ρ$ decays are also included. The calculations are compared with the high-precision dimuon spectra measured by the NA60 Collaboration, and with STAR preliminary measurements of dielectron spectra and elliptic flow. We obtain effective temperatures extracted from the transverse-mass spectra, and we calculate the elliptic flow of the different dilepton sources. Our results suggest that dilepton measurements in the low-mass and high $p_T$ region can provide insight into higher-order corrections to the QGP emission rate.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.23506",
+        "published": "2026-11-17",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Kaiser Shafi",
+        "title": "Flow harmonic correlations via multi-particle symmetric and asymmetric cumulants in Au+Au collisions at \\(\\sqrt{s_{NN}}\\) = 200 GeV",
+        "abstract": "We study multi-particle azimuthal correlations in Au+Au collisions at $\\sqrt{s_{NN}}$ = 200 GeV. We use initial conditions obtained from a Monte-Carlo Glauber model and evolve them within a viscous relativistic hydrodynamics framework that eventually gives way to a transport model in the late hadronic stage of the evolution. We compute the multi-particle symmetric and asymmetric cumulants and present the results for their sensitivity to the shear and bulk viscosities during the hydrodynamic evolution. We also check their sensitivity to resonance decay and hadronic interactions. We demonstrate that while some of these observables are more sensitive to transport properties than traditional flow observables, others are less sensitive, making them suitable for studying different stages of the evolution.",
+        "venue": "ArXiv.org",
+        "link": "https://doi.org/10.48550/arxiv.2405.02245",
+        "published": "2024-05-03",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "N. J. Abdulameer",
+        "title": "Disentangling centrality bias and final-state effects in the production of high-$p_T$ $π^0$ using direct $γ$ in $d$$+$Au collisions at $\\sqrt{s_{_{NN}}}=200$ GeV",
+        "abstract": "PHENIX presents a simultaneous measurement of the production of direct $γ$ and $π^0$ in $d$$+$Au collisions at $\\sqrt{s_{_{NN}}}=200$ GeV over a $p_T$ range of 7.5 to 18 GeV/$c$ for different event samples selected by event activity, i.e. charged-particle multiplicity detected at forward rapidity. Direct-photon yields are used to empirically estimate the contribution of hard-scattering processes in the different event samples. Using this estimate, the average nuclear-modification factor $R_{d\\rm Au,EXP}^{γ^{\\rm dir}}$ is $0.925{\\pm}0.023({\\rm stat}){\\pm}0.15^{\\rm (scale)}$, consistent with unity for minimum-bias (MB) $d$$+$Au events. For event classes with moderate event activity, $R_{d\\rm Au,EXP}^{γ^{\\rm dir}}$ is consistent with the MB value within 5\\% uncertainty. These results confirm that the previously observed enhancement of high-$p_T$ $π^0$ production found in small-system collisions with low event activity is a result of a bias in interpreting event activity within the Glauber framework. In contrast, for the top 5\\% of events with the highest event activity, $R_{d\\rm Au,EXP}^{γ^{\\rm dir}}$ is suppressed by 20\\% relative to the MB value with a significance of $4.5σ$, which may be due to final-state effects.",
+        "venue": "arXiv (Cornell University)",
+        "link": "https://doi.org/10.48550/arxiv.2303.12899",
+        "published": "2023-03-22",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "N. J. Abdulameer",
+        "title": "Transverse single-spin asymmetry of charged hadrons at forward and backward rapidity in polarized $p$+$p$, $p$+Al, and $p$+Au collisions at $\\sqrt{s_{NN}}=200$ GeV}",
+        "abstract": "Reported here are transverse single-spin asymmetries ($A_{N}$) in the production of charged hadrons as a function of transverse momentum ($p_T$) and Feynman-$x$ ($x_F$) in polarized $p^{\\uparrow}$+$p$, $p^{\\uparrow}$+Al, and $p^{\\uparrow}$+Au collisions at $\\sqrt{s_{_{NN}}}=200$ GeV. The measurements have been performed at forward and backward rapidity ($1.4&lt;|η|&lt;2.4$) over the range of $1.50$) in $p^{\\uparrow}$+$p$ collisions, whereas the $p^{\\uparrow}$+Al and $p^{\\uparrow}$+Au results show smaller asymmetries. This finding provides new opportunities to investigate the origin of transverse single-spin asymmetries and a tool to study nuclear effects in $p$+$A$ collisions.",
+        "venue": "arXiv (Cornell University)",
+        "link": "https://doi.org/10.48550/arxiv.2303.07191",
+        "published": "2023-03-13",
+        "is_arxiv": true
       }
     ],
     "Topic: Qcd Matter": [
@@ -121276,6 +121414,17 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Scalable Physical Deep": [
+      {
+        "first_author": "Yongbo Zhang",
+        "title": "Scalable physical deep learning using optical dynamics with state-skipping training and single-map architecture",
+        "abstract": "The escalating energy demands for high-performance machine learning have sparked growing interest in unconventional computing paradigms rooted in physical systems. At the core of this emerging direction is the leveraging of physical properties to design computing frameworks that integrate strong learning capabilities, efficient training strategies, and practical implementability. Here, we present a simple, efficient, and scalable framework aimed at achieving this, and validate it on an optoelectronic platform. This framework features our proposed training mechanism—state-skipping direct feedback alignment—which eliminates access to intermediate states of the system and thereby significantly simplifies the error backpropagation process, enhancing both training efficiency and practical feasibility. Compared to conventional deep neural networks, our approach substantially reduces computational costs and training parameter count while achieving comparable performance. Furthermore, we integrate our scheme into modern architectures, attaining improved performance with an approximately 40% reduction in computational resources. Notably, our approach challenges the scaling laws of conventional counterparts, underscoring its strong scalability and practical promise.",
+        "venue": "Nature Computational Science",
+        "link": "https://doi.org/10.1038/s43588-026-01075-w",
+        "published": "2026-11-05",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Flow Mesons High": [
       {
         "first_author": "Guangyu Zheng",
@@ -121298,17 +121447,6 @@
         "is_arxiv": true
       }
     ],
-    "Topic: Scalable Physical Deep": [
-      {
-        "first_author": "Yongbo Zhang",
-        "title": "Scalable physical deep learning using optical dynamics with state-skipping training and single-map architecture",
-        "abstract": "The escalating energy demands for high-performance machine learning have sparked growing interest in unconventional computing paradigms rooted in physical systems. At the core of this emerging direction is the leveraging of physical properties to design computing frameworks that integrate strong learning capabilities, efficient training strategies, and practical implementability. Here, we present a simple, efficient, and scalable framework aimed at achieving this, and validate it on an optoelectronic platform. This framework features our proposed training mechanism—state-skipping direct feedback alignment—which eliminates access to intermediate states of the system and thereby significantly simplifies the error backpropagation process, enhancing both training efficiency and practical feasibility. Compared to conventional deep neural networks, our approach substantially reduces computational costs and training parameter count while achieving comparable performance. Furthermore, we integrate our scheme into modern architectures, attaining improved performance with an approximately 40% reduction in computational resources. Notably, our approach challenges the scaling laws of conventional counterparts, underscoring its strong scalability and practical promise.",
-        "venue": "Nature Computational Science",
-        "link": "https://doi.org/10.1038/s43588-026-01075-w",
-        "published": "2026-11-05",
-        "is_arxiv": false
-      }
-    ],
     "Topic: Global Sensitivity": [
       {
         "first_author": "T. Duguet",
@@ -121318,68 +121456,6 @@
         "link": "https://doi.org/10.48550/arxiv.2611.08122",
         "published": "2026-11-05",
         "is_arxiv": true
-      }
-    ],
-    "Topic: Cbm Physics Program": [
-      {
-        "first_author": "Closest to the interaction point and still inside the target vacuum",
-        "title": "CBM physics program and recent experimental developments",
-        "abstract": "The Compressed Baryonic Matter (CBM) fixed-target experiment is under construction at the Facility for Antiproton and Ion Research. It aims to explore the phase structure of strong interaction (QCD) matter at high net-baryon densities and moderate temperatures using heavy-ion collisions in the center-of-mass energy range per nucleon pair $$\\sqrt{s_{\\textrm{NN}}} =$$ s NN = 2.7–4.9 GeV. Equipped with fast and radiation-hard detector systems and an advanced triggerless data acquisition scheme, CBM will collect data at interaction rates of up to 10 MHz by performing online reconstruction and event selection. This will facilitate measurements of rare probes not accessible so far in this energy range, including multi-strange hadron production and their flow coefficients, high-order net-baryon cumulants, dileptons, as well as production of double-strange hypernuclei. The CBM detector is outlined and selected physics performance results based on realistic simulations are discussed.",
-        "venue": "The European Physical Journal Special Topics",
-        "link": "https://doi.org/10.1140/epjs/s11734-026-02582-7",
-        "published": "2026-11-04",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Bayesian Inference": [
-      {
-        "first_author": "Yu Guo",
-        "title": "Bayesian inference of the magnetic component in the quark-gluon plasma",
-        "abstract": "The chromomagnetic monopoles (CMM), emergent topological excitations of non-Abelian gauge fields carrying chromomagnetic charge, have long been postulated to play an important role in the vacuum confinement of quantum chromodynamics (QCD), the deconfinement transition at temperature T c ≈ 160 MeV, as well as the strongly coupled nature of quark-gluon plasma (QGP). While such CMMs were found to help provide resolutions for challenging puzzles from heavy-ion collision measurements, they were typically introduced as model assumptions in the past. Here we perform a data-driven Bayesian inference of the chromomagnetic component, within the CUJET framework, and extract its temperature-dependent abundance for the first time. Using the 3 framework for calculations of jet energy loss and analyzing a comprehensive experimental dataset for nuclear modification factor (R AA) and elliptic flow (v 2) of high-transverse-momentum hadrons, the fraction of CMMs in the QGP is obtained by Bayesian inference and is found to be substantial in the 1 ∼ 2 T c region. The posterior CMM fraction is further tested against additional data and is also shown to predict QGP transport properties that are quantitatively consistent with the state-of-the-art knowledge.",
-        "venue": "Physical review. D/Physical review. D.",
-        "link": "https://doi.org/10.1103/svh2-j38f",
-        "published": "2026-11-04",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Sepideh Adamiat",
-        "title": "Spike-based Belief Propagation in Nonlinear Dynamical Systems",
-        "abstract": "This paper presents a Bayesian control framework that integrates spike-based dynamics with probabilistic inference for adaptive control. Bayesian inference is widely regarded as a core computational principle of brain function, providing a normative framework for perception, decision-making, and learning under uncertainty. By combining a biologically inspired spiking neural model with Bayesian inference principles, we propose a brain-like control algorithm capable of operating in uncertain environments. We use the mountain car parking problem as a benchmark with non-linear dynamics. Our results demonstrate that the proposed controller can successfully update states in real time and generate goal-directed action plans through spike-driven dynamics. The results highlight the proposed model's potential as a bridge between computational neuroscience and probabilistic control theory.",
-        "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2608.19907v1",
-        "published": "2026-08-20T11:20:22Z",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "R. J. Ehlers",
-        "title": "Bayesian Inference analysis of jet quenching using inclusive jet and hadron suppression measurements",
-        "abstract": "The JETSCAPE Collaboration reports a new determination of the jet transport parameter $\\hat{q}$ in the Quark-Gluon Plasma (QGP) using Bayesian Inference, incorporating all available inclusive hadron and jet yield suppression data measured in heavy-ion collisions at RHIC and the LHC. This multi-observable analysis extends the previously published JETSCAPE Bayesian Inference determination of $\\hat{q}$, which was based solely on a selection of inclusive hadron suppression data. JETSCAPE is a modular framework incorporating detailed dynamical models of QGP formation and evolution, and jet propagation and interaction in the QGP. Virtuality-dependent partonic energy loss in the QGP is modeled as a thermalized weakly-coupled plasma, with parameters determined from Bayesian calibration using soft-sector observables. This Bayesian calibration of $\\hat{q}$ utilizes Active Learning, a machine--learning approach, for efficient exploitation of computing resources. The experimental data included in this analysis span a broad range in collision energy and centrality, and in transverse momentum. In order to explore the systematic dependence of the extracted parameter posterior distributions, several different calibrations are reported, based on combined jet and hadron data; on jet or hadron data separately; and on restricted kinematic or centrality ranges of the jet and hadron data. Tension is observed in comparison of these variations, providing new insights into the physics of jet transport in the QGP and its theoretical formulation.",
-        "venue": "arXiv (Cornell University)",
-        "link": "https://doi.org/10.48550/arxiv.2408.08247",
-        "published": "2024-08-15",
-        "is_arxiv": true
-      }
-    ],
-    "Topic: Small Towns": [
-      {
-        "first_author": "Erika Nagy",
-        "title": "Industrial restructuring and labour dynamics beyond metropolitan spaces: Understanding uneven development through path change in small towns in the era of multiple transitions",
-        "abstract": "This paper addresses the complex causal mechanisms of socio-spatial transitions and regional inequalities. We placed the industrial restructuring of small towns in the focus to grasp the transformative impact of productive capital and state agency on labour mobility and incomes in peripheral regions. We consider small towns as laboratories of peripheral industrialisation in the accumulation regime which unfolded after the global financial crisis, and discuss how technological change, postcrisis institutional fixes and local processes intersected, entailing not only diverse development paths, but new patterns of social inequalities and fragmentation in Central and Eastern Europe. We adopted a geographical political economic approach and mobilised Doreen Massey’s place concept to relate the social transformation in small towns to macro-scale processes of capital accumulation. The key argument is that in the post-crisis institutional fix, small towns emerged as important scenes to job-making and mobilising labour assets, and such processes had unintended consequences. In this paper, we highlight two powerful outcomes, i.e. (i) new patterns of inequalities within the small town network and also in urban-rural relations; moreover (ii), the reproduction of multiple external dependencies (peripherality) of non-metropolitan spaces. The argumentation rests on the statistical analysis of socio-economic indicators of 168 small towns (each of 5-30 thousand inhabitants) in the pre- and post-financial crisis (2001–2022) periods. The spatial focus is on Hungary, where the rapid and thorough centralisation of power to take control over local resources entailed a radical shift in geographical patterns and also in the agency of local economic restructuring. The statistical analysis highlights the structural changes in local labour markets and commuting patterns, income inequalities and population dynamics at a local scale; in this way, we can get a more fine-grained understanding how place-making through peripheral industrialisation and socio-spatial inequalities are related.",
-        "venue": "Tér és Társadalom",
-        "link": "https://doi.org/10.17649/tet.40.3.3745",
-        "published": "2026-11-04",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Collisions Rhic Energies": [
-      {
-        "first_author": "Gaoguo Yan",
-        "title": "Collision energy and system size dependence of longitudinal flow decorrelation in heavy-ion collisions at RHIC energies",
-        "abstract": "",
-        "venue": "Nuclear Science and Techniques",
-        "link": "https://doi.org/10.1007/s41365-026-02087-x",
-        "published": "2026-11-04",
-        "is_arxiv": false
       }
     ],
     "Topic: Sensing-Aware Polarity Coding": [
@@ -123444,6 +123520,68 @@
         "link": "https://arxiv.org/abs/2611.07666v1",
         "published": "2026-11-05T08:48:54Z",
         "is_arxiv": true
+      }
+    ],
+    "Topic: Cbm Physics Program": [
+      {
+        "first_author": "Closest to the interaction point and still inside the target vacuum",
+        "title": "CBM physics program and recent experimental developments",
+        "abstract": "The Compressed Baryonic Matter (CBM) fixed-target experiment is under construction at the Facility for Antiproton and Ion Research. It aims to explore the phase structure of strong interaction (QCD) matter at high net-baryon densities and moderate temperatures using heavy-ion collisions in the center-of-mass energy range per nucleon pair $$\\sqrt{s_{\\textrm{NN}}} =$$ s NN = 2.7–4.9 GeV. Equipped with fast and radiation-hard detector systems and an advanced triggerless data acquisition scheme, CBM will collect data at interaction rates of up to 10 MHz by performing online reconstruction and event selection. This will facilitate measurements of rare probes not accessible so far in this energy range, including multi-strange hadron production and their flow coefficients, high-order net-baryon cumulants, dileptons, as well as production of double-strange hypernuclei. The CBM detector is outlined and selected physics performance results based on realistic simulations are discussed.",
+        "venue": "The European Physical Journal Special Topics",
+        "link": "https://doi.org/10.1140/epjs/s11734-026-02582-7",
+        "published": "2026-11-04",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Bayesian Inference": [
+      {
+        "first_author": "Yu Guo",
+        "title": "Bayesian inference of the magnetic component in the quark-gluon plasma",
+        "abstract": "The chromomagnetic monopoles (CMM), emergent topological excitations of non-Abelian gauge fields carrying chromomagnetic charge, have long been postulated to play an important role in the vacuum confinement of quantum chromodynamics (QCD), the deconfinement transition at temperature T c ≈ 160 MeV, as well as the strongly coupled nature of quark-gluon plasma (QGP). While such CMMs were found to help provide resolutions for challenging puzzles from heavy-ion collision measurements, they were typically introduced as model assumptions in the past. Here we perform a data-driven Bayesian inference of the chromomagnetic component, within the CUJET framework, and extract its temperature-dependent abundance for the first time. Using the 3 framework for calculations of jet energy loss and analyzing a comprehensive experimental dataset for nuclear modification factor (R AA) and elliptic flow (v 2) of high-transverse-momentum hadrons, the fraction of CMMs in the QGP is obtained by Bayesian inference and is found to be substantial in the 1 ∼ 2 T c region. The posterior CMM fraction is further tested against additional data and is also shown to predict QGP transport properties that are quantitatively consistent with the state-of-the-art knowledge.",
+        "venue": "Physical review. D/Physical review. D.",
+        "link": "https://doi.org/10.1103/svh2-j38f",
+        "published": "2026-11-04",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Sepideh Adamiat",
+        "title": "Spike-based Belief Propagation in Nonlinear Dynamical Systems",
+        "abstract": "This paper presents a Bayesian control framework that integrates spike-based dynamics with probabilistic inference for adaptive control. Bayesian inference is widely regarded as a core computational principle of brain function, providing a normative framework for perception, decision-making, and learning under uncertainty. By combining a biologically inspired spiking neural model with Bayesian inference principles, we propose a brain-like control algorithm capable of operating in uncertain environments. We use the mountain car parking problem as a benchmark with non-linear dynamics. Our results demonstrate that the proposed controller can successfully update states in real time and generate goal-directed action plans through spike-driven dynamics. The results highlight the proposed model's potential as a bridge between computational neuroscience and probabilistic control theory.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2608.19907v1",
+        "published": "2026-08-20T11:20:22Z",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "R. J. Ehlers",
+        "title": "Bayesian Inference analysis of jet quenching using inclusive jet and hadron suppression measurements",
+        "abstract": "The JETSCAPE Collaboration reports a new determination of the jet transport parameter $\\hat{q}$ in the Quark-Gluon Plasma (QGP) using Bayesian Inference, incorporating all available inclusive hadron and jet yield suppression data measured in heavy-ion collisions at RHIC and the LHC. This multi-observable analysis extends the previously published JETSCAPE Bayesian Inference determination of $\\hat{q}$, which was based solely on a selection of inclusive hadron suppression data. JETSCAPE is a modular framework incorporating detailed dynamical models of QGP formation and evolution, and jet propagation and interaction in the QGP. Virtuality-dependent partonic energy loss in the QGP is modeled as a thermalized weakly-coupled plasma, with parameters determined from Bayesian calibration using soft-sector observables. This Bayesian calibration of $\\hat{q}$ utilizes Active Learning, a machine--learning approach, for efficient exploitation of computing resources. The experimental data included in this analysis span a broad range in collision energy and centrality, and in transverse momentum. In order to explore the systematic dependence of the extracted parameter posterior distributions, several different calibrations are reported, based on combined jet and hadron data; on jet or hadron data separately; and on restricted kinematic or centrality ranges of the jet and hadron data. Tension is observed in comparison of these variations, providing new insights into the physics of jet transport in the QGP and its theoretical formulation.",
+        "venue": "arXiv (Cornell University)",
+        "link": "https://doi.org/10.48550/arxiv.2408.08247",
+        "published": "2024-08-15",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Small Towns": [
+      {
+        "first_author": "Erika Nagy",
+        "title": "Industrial restructuring and labour dynamics beyond metropolitan spaces: Understanding uneven development through path change in small towns in the era of multiple transitions",
+        "abstract": "This paper addresses the complex causal mechanisms of socio-spatial transitions and regional inequalities. We placed the industrial restructuring of small towns in the focus to grasp the transformative impact of productive capital and state agency on labour mobility and incomes in peripheral regions. We consider small towns as laboratories of peripheral industrialisation in the accumulation regime which unfolded after the global financial crisis, and discuss how technological change, postcrisis institutional fixes and local processes intersected, entailing not only diverse development paths, but new patterns of social inequalities and fragmentation in Central and Eastern Europe. We adopted a geographical political economic approach and mobilised Doreen Massey’s place concept to relate the social transformation in small towns to macro-scale processes of capital accumulation. The key argument is that in the post-crisis institutional fix, small towns emerged as important scenes to job-making and mobilising labour assets, and such processes had unintended consequences. In this paper, we highlight two powerful outcomes, i.e. (i) new patterns of inequalities within the small town network and also in urban-rural relations; moreover (ii), the reproduction of multiple external dependencies (peripherality) of non-metropolitan spaces. The argumentation rests on the statistical analysis of socio-economic indicators of 168 small towns (each of 5-30 thousand inhabitants) in the pre- and post-financial crisis (2001–2022) periods. The spatial focus is on Hungary, where the rapid and thorough centralisation of power to take control over local resources entailed a radical shift in geographical patterns and also in the agency of local economic restructuring. The statistical analysis highlights the structural changes in local labour markets and commuting patterns, income inequalities and population dynamics at a local scale; in this way, we can get a more fine-grained understanding how place-making through peripheral industrialisation and socio-spatial inequalities are related.",
+        "venue": "Tér és Társadalom",
+        "link": "https://doi.org/10.17649/tet.40.3.3745",
+        "published": "2026-11-04",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Collisions Rhic Energies": [
+      {
+        "first_author": "Gaoguo Yan",
+        "title": "Collision energy and system size dependence of longitudinal flow decorrelation in heavy-ion collisions at RHIC energies",
+        "abstract": "",
+        "venue": "Nuclear Science and Techniques",
+        "link": "https://doi.org/10.1007/s41365-026-02087-x",
+        "published": "2026-11-04",
+        "is_arxiv": false
       }
     ],
     "Topic: Hal Qcd": [
@@ -171043,35 +171181,6 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Collisions Sqrt Gev": [
-      {
-        "first_author": "Kaiser Shafi",
-        "title": "Flow harmonic correlations via multi-particle symmetric and asymmetric cumulants in Au+Au collisions at \\(\\sqrt{s_{NN}}\\) = 200 GeV",
-        "abstract": "We study multi-particle azimuthal correlations in Au+Au collisions at $\\sqrt{s_{NN}}$ = 200 GeV. We use initial conditions obtained from a Monte-Carlo Glauber model and evolve them within a viscous relativistic hydrodynamics framework that eventually gives way to a transport model in the late hadronic stage of the evolution. We compute the multi-particle symmetric and asymmetric cumulants and present the results for their sensitivity to the shear and bulk viscosities during the hydrodynamic evolution. We also check their sensitivity to resonance decay and hadronic interactions. We demonstrate that while some of these observables are more sensitive to transport properties than traditional flow observables, others are less sensitive, making them suitable for studying different stages of the evolution.",
-        "venue": "ArXiv.org",
-        "link": "https://doi.org/10.48550/arxiv.2405.02245",
-        "published": "2024-05-03",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "N. J. Abdulameer",
-        "title": "Disentangling centrality bias and final-state effects in the production of high-$p_T$ $π^0$ using direct $γ$ in $d$$+$Au collisions at $\\sqrt{s_{_{NN}}}=200$ GeV",
-        "abstract": "PHENIX presents a simultaneous measurement of the production of direct $γ$ and $π^0$ in $d$$+$Au collisions at $\\sqrt{s_{_{NN}}}=200$ GeV over a $p_T$ range of 7.5 to 18 GeV/$c$ for different event samples selected by event activity, i.e. charged-particle multiplicity detected at forward rapidity. Direct-photon yields are used to empirically estimate the contribution of hard-scattering processes in the different event samples. Using this estimate, the average nuclear-modification factor $R_{d\\rm Au,EXP}^{γ^{\\rm dir}}$ is $0.925{\\pm}0.023({\\rm stat}){\\pm}0.15^{\\rm (scale)}$, consistent with unity for minimum-bias (MB) $d$$+$Au events. For event classes with moderate event activity, $R_{d\\rm Au,EXP}^{γ^{\\rm dir}}$ is consistent with the MB value within 5\\% uncertainty. These results confirm that the previously observed enhancement of high-$p_T$ $π^0$ production found in small-system collisions with low event activity is a result of a bias in interpreting event activity within the Glauber framework. In contrast, for the top 5\\% of events with the highest event activity, $R_{d\\rm Au,EXP}^{γ^{\\rm dir}}$ is suppressed by 20\\% relative to the MB value with a significance of $4.5σ$, which may be due to final-state effects.",
-        "venue": "arXiv (Cornell University)",
-        "link": "https://doi.org/10.48550/arxiv.2303.12899",
-        "published": "2023-03-22",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "N. J. Abdulameer",
-        "title": "Transverse single-spin asymmetry of charged hadrons at forward and backward rapidity in polarized $p$+$p$, $p$+Al, and $p$+Au collisions at $\\sqrt{s_{NN}}=200$ GeV}",
-        "abstract": "Reported here are transverse single-spin asymmetries ($A_{N}$) in the production of charged hadrons as a function of transverse momentum ($p_T$) and Feynman-$x$ ($x_F$) in polarized $p^{\\uparrow}$+$p$, $p^{\\uparrow}$+Al, and $p^{\\uparrow}$+Au collisions at $\\sqrt{s_{_{NN}}}=200$ GeV. The measurements have been performed at forward and backward rapidity ($1.4&lt;|η|&lt;2.4$) over the range of $1.50$) in $p^{\\uparrow}$+$p$ collisions, whereas the $p^{\\uparrow}$+Al and $p^{\\uparrow}$+Au results show smaller asymmetries. This finding provides new opportunities to investigate the origin of transverse single-spin asymmetries and a tool to study nuclear effects in $p$+$A$ collisions.",
-        "venue": "arXiv (Cornell University)",
-        "link": "https://doi.org/10.48550/arxiv.2303.07191",
-        "published": "2023-03-13",
-        "is_arxiv": true
-      }
-    ],
     "Topic: Negative Differential Resistance": [
       {
         "first_author": "Ruoyu Yang",
@@ -188307,17 +188416,6 @@
         "link": "https://doi.org/10.20990/kilisiibfakademik.1258019",
         "published": "2023-11-30",
         "is_arxiv": false
-      }
-    ],
-    "Topic: Spin Alignment": [
-      {
-        "first_author": "Wen-Bo Dong",
-        "title": "Linear response theory for spin alignment of vector mesons in thermal media",
-        "abstract": "We present a calculation of the spin alignment for unflavored vector mesons in thermalized quark-gluon plasma based on the Kubo formula in linear response theory. This is achieved by expanding the system to the first order of the coupling constant and the spatial gradient. The effect strongly relies on the vector meson's spectral functions which are determined by the interaction and medium properties. The spectral functions are calculated for the one-quark-loop self-energy with meson-quark interaction. The numerical results show that the correction to the spin alignment from the thermal shear tensor is of the order $10^{-4}\\sim10^{-5}$ for the chosen values of quark-meson coupling constant, if the magnitude of thermal shear tensor is $10^{-2}$.",
-        "venue": "arXiv (Cornell University)",
-        "link": "https://doi.org/10.48550/arxiv.2311.18400",
-        "published": "2023-11-30",
-        "is_arxiv": true
       }
     ],
     "Topic: Analogue Memristive Devices": [
