@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-05T00:26:33.552037+00:00",
+  "generated_at_utc": "2026-12-06T00:28:39.727302+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30701,
+  "total_papers": 30705,
   "categories": {
     "LLM": [
       {
@@ -12876,15 +12876,6 @@
       },
       {
         "first_author": "Eric Jahns",
-        "title": "Learning Neuron Dynamics within Deep Spiking Neural Networks",
-        "abstract": "Spiking Neural Networks (SNNs) offer a promising energy-efficient alternative to Artificial Neural Networks (ANNs) by utilizing sparse and asynchronous processing through discrete spike-based computation. However, the performance of deep SNNs remains limited by their reliance on simple neuron models, such as the Leaky Integrate-and-Fire (LIF) model, which cannot capture rich temporal dynamics. While more expressive neuron models exist, they require careful manual tuning of hyperparameters and are difficult to scale effectively. This difficulty is evident in the lack of successful implementations of complex neuron models in high-performance deep SNNs. In this work, we address this limitation by introducing Learnable Neuron Models (LNMs). LNMs are a general, parametric formulation for non-linear integrate-and-fire dynamics that learn neuron dynamics during training. By learning neuron dynamics directly from data, LNMs enhance the performance of deep SNNs. We instantiate LNMs using low-degree polynomial parameterizations, enabling efficient and stable training. We demonstrate state-of-the-art performance in a variety of datasets, including CIFAR-10, CIFAR-100, ImageNet, and CIFAR-10 DVS. LNMs offer a promising path toward more scalable and high-performing spiking architectures.",
-        "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2510.07341v1",
-        "published": "2025-10-07T18:16:57Z",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "Eric Jahns",
         "title": "Discretized Quadratic Integrate-and-Fire Neuron Model for Deep Spiking Neural Networks",
         "abstract": "Spiking Neural Networks (SNNs) have emerged as energy-efficient alternatives to traditional artificial neural networks, leveraging asynchronous and biologically inspired neuron dynamics. Among existing neuron models, the Leaky Integrate-and-Fire (LIF) neuron has become widely adopted in deep SNNs due to its simplicity and computational efficiency. However, this efficiency comes at the expense of expressiveness, as LIF dynamics are constrained to linear decay at each timestep. In contrast, more complex models, such as the Quadratic Integrate-and-Fire (QIF) neuron, exhibit richer, nonlinear dynamics but have seen limited adoption due to their training instability. On that note, we propose the first discretization of the QIF neuron model tailored for high-performance deep spiking neural networks and provide an in-depth analysis of its dynamics. To ensure training stability, we derive an analytical formulation for surrogate gradient windows directly from our discretizations' parameter set, minimizing gradient mismatch. We evaluate our method on CIFAR-10, CIFAR-100, ImageNet, and CIFAR-10 DVS, demonstrating its ability to outperform state-of-the-art LIF-based methods. These results establish our discretization of the QIF neuron as a compelling alternative to LIF neurons for deep SNNs, combining richer dynamics with practical scalability.",
         "venue": "arXiv",
@@ -20002,6 +19993,15 @@
         "venue": "International Journal for Multidimensional Research Perspectives",
         "link": "https://doi.org/10.61877/ijmrp.v3i7.293",
         "published": "2027-07-25",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "James B. Aimone",
+        "title": "A structure-trace framework for identifying neuromorphic computing advantages",
+        "abstract": "Neuromorphic computing is often proposed as a low-power alternative to conventional architectures, but its value proposition remains difficult to state precisely. We introduce a framework that distinguishes the instantiated structure of a neuromorphic algorithm from its realized execution trace and use this distinction to analyze time, footprint, and energy scaling. In the ideal parallel limit, neuromorphic time and footprint obey the same depth-size trade-offs that govern classical parallel computation, implying no generic asymptotic time or space advantage from “being neuromorphic.” The central difference is energy: Because neuromorphic execution is fully event-driven, energy scales with realized activity rather than scheduled work. This produces conditional advantages when computation is expressed with sparse, decaying, or heterogeneous traces relative to the circuit structure. The resulting picture is that neuromorphic computing is best understood as a trace-sensitive architecture: Its advantages arise not from neural implementation or spike-based representations alone but from computations whose realized activity is substantially smaller than their instantiated interaction structure.",
+        "venue": "Science Advances",
+        "link": "https://doi.org/10.1126/sciadv.aej6790",
+        "published": "2026-12-04",
         "is_arxiv": false
       },
       {
@@ -115142,6 +115142,28 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Qcd Critical Endpoint": [
+      {
+        "first_author": "Zhibin Li",
+        "title": "Flavor-dependent QCD critical endpoint and dual-channel fluctuations from multicharge holography",
+        "abstract": "We construct a thermodynamically self-consistent holographic QCD framework incorporating multiple conserved charges. By introducing three independent bulk U ( 1 ) gauge fields, our Einstein-Maxwells-dilaton (EMsD) model naturally accommodates the coupled chemical potential landscape ( μ B , μ Q , μ S ) inherent to realistic heavy-ion collisions. Crucially, thermodynamic consistency is enforced at the level of holographic renormalization, ensuring exact Maxwell cross-derivative relations without ad hoc patching. Calibrated exclusively at zero density, the model exhibits genuine predictive power for finite-density thermodynamics. We reveal that finite charge and strangeness densities induce pronounced nonmonotonic shifts in the critical endpoint (CEP) location. Furthermore, by mapping the freeze-out trajectories, we demonstrate that the allowed parameter bands robustly encompass empirical hadron resonance gas (HRG) fits. Within this physical regime, higher-order cumulant ratios for both net-baryon and net-charge channels exhibit coherent critical peaks at S N N ≈ 5 – 7 GeV , and the theoretical calculations show improved agreement with experimental results under the heavy-ion collision conditions ( ρ S = 0 , ρ Q / ρ B = 0.4 ) compared to the case μ S = μ Q = 0 . This hierarchical dual-channel signature provides a decisive, background-free strategy for the ongoing experimental search for the QCD critical point.",
+        "venue": "Physical review. D/Physical review. D.",
+        "link": "https://doi.org/10.1103/svtn-mc8x",
+        "published": "2026-12-04",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Logic On-Chip Photon": [
+      {
+        "first_author": "Gabriel Le Guay",
+        "title": "Reconfigurable Superconducting Logic for On-Chip Photon Coincidence Detection",
+        "abstract": "Scaling photonic quantum-information platforms requires arrays of superconducting nanowire single-photon detectors (SNSPDs) for feedforward control, in which optical operations are conditioned on Bell-state measurements relying on photon-coincidence detections. On-chip superconducting cryotron electronics, performing logic on detector outputs and driving optical modulators, could reduce latency and room-temperature interconnect complexity for feedforward schemes. To date, no cryotron circuits designed for this purpose have been demonstrated. We demonstrate a bias-programmable logic gate based on three nanocryotrons (nTrons) that implements selectable AND (coincidence), XOR (odd-parity), and OR functions. It operates on two electrical pulses at 4.2 K, with bit-error rates below 10–3, bias margins up to ±20.2%, and operation extending to 25 MHz over narrower bias windows. It performs coincidence and odd-parity detection on two SNSPDs’ outputs with bit-error rates below 3.2 × 10–2. As proof-of-concept, we show that nTrons can drive capacitive loads up to 1.15 V, potentially enabling compatibility with electro-optic modulators in feedforward schemes.",
+        "venue": "Nano Letters",
+        "link": "https://doi.org/10.1021/acs.nanolett.6c04016",
+        "published": "2026-12-04",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Radial Flow": [
       {
         "first_author": "Yago Bea",
@@ -115177,7 +115199,7 @@
       {
         "first_author": "Margaret L. DeMaegd",
         "title": "A corticostriatal circuit updates subjective beliefs about latent task states",
-        "abstract": "Beliefs about states of the world profoundly affect decision-making and learning, but little is known about how neural circuits represent and update beliefs. We recorded and perturbed neurons in the orbitofrontal cortex (OFC) projecting to the intermediate or rostral caudate putamen (CPi or CPr) in rats performing a task with hidden reward states. Stimulating and recording from OFC → CPi neurons showed that they support several probabilistic computations at distinct time points, representing the rat’s belief about reward states during deliberation and then representing evidence for belief updating at the time of reward. Projection-specific perturbations at the time of belief updating disrupted behavior and OFC representations of hidden states on subsequent trials. These findings reveal a neuronal circuit involved in updating beliefs about latent task states in rats.",
+        "abstract": "Beliefs about states of the world profoundly affect decision-making and learning, but little is known about how neural circuits represent and update beliefs. We recorded and perturbed neurons in the orbitofrontal cortex (OFC) projecting to the intermediate or rostral caudate putamen (CPi or CPr) in rats performing a task with hidden reward states. Stimulating and recording from OFC → CPi neurons showed that they support several probabilistic computations at distinct time points, representing the rat's belief about reward states during deliberation and then representing evidence for belief updating at the time of reward. Projection-specific perturbations at the time of belief updating disrupted behavior and OFC representations of hidden states on subsequent trials. These findings reveal a neuronal circuit involved in updating beliefs about latent task states in rats.",
         "venue": "Science",
         "link": "https://doi.org/10.1126/science.aeh1762",
         "published": "2026-12-03",
@@ -115244,6 +115266,64 @@
         "abstract": "Gluon saturation limits the growth of parton densities at small Bjorken- x and is expected to be most pronounced in heavy nuclei. Yet quantitative extractions of the nuclear gluon dipole amplitude have long relied on parametrized initial conditions, introducing uncontrolled model dependence that obscures genuine nuclear effects. We introduce a physics-informed neural-network framework that embeds the collinearly improved Balitsky-Kovchegov evolution equation directly into the training objective, allowing the impact-parameter-averaged dipole amplitude to be determined from data without assuming a functional form for its initial condition. Applying this framework to forward-hadron nuclear-modification-factor and coherent J / ψ photoproduction data, we extract the Pb 208 dipole amplitude at x 0 = 0.01 with QCD evolution and momentum-space positivity enforced throughout training. The evolved amplitude reproduces the measured cross sections across the available kinematic range and yields a saturation-scale ratio Q s 0, Pb 2 / Q s 0, p 2 = 3.1 7 − 0.10 + 0.17, consistent with simple geometric scaling. The extracted Pb initial condition is well described by a McLerran-Venugopalan-type form, in contrast to the proton, reflecting the higher color-charge density of a large nucleus. Using the same amplitude, we predict the rapidity dependence of the transverse-momentum ratio in p p, p Pb, and Pb p collisions, finding agreement with recent LHCb measurements at low multiplicity without any system-dependent parameters. This work provides the first unbiased, data-driven determination of nuclear structure in the saturation regime and establishes a general strategy for embedding nonlinear evolution equations into machine-learning extractions of dynamically constrained observables.",
         "venue": "Physical review. D/Physical review. D.",
         "link": "https://doi.org/10.1103/yncx-zx1c",
+        "published": "2026-12-01",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Lung Adenocarcinoma": [
+      {
+        "first_author": "Matthew Zatzman",
+        "title": "Coupled MAPK output and lineage identity define modes of osimertinib resistance in EGFR-mutant lung adenocarcinoma",
+        "abstract": "Epidermal growth factor receptor ( EGFR )-mutant lung adenocarcinoma comprises ∼20% of non-small cell lung cancers, and nearly all patients relapse on EGFR tyrosine kinase inhibitors. To study how tumor evolution and cell-state plasticity shape therapeutic resistance, we mapped transcriptional state differentiation from single-nucleus RNA sequencing alongside secondary mitogen-activated protein kinase (MAPK) alterations from clinical genomic sequencing across 83 patient samples. Contrasting treatment-naive, minimal residual disease (MRD) and progressive disease reveals a coupling of MAPK signaling and lineage identity, leading to archetypal modes of resistance: MAPK reactivation with retained adenocarcinoma identity and lineage plasticity coincident with MAPK-low transcriptional states. Poorly differentiated states are rare but detectable pre-treatment, enriched at progression with or without overt histologic transformation, and confirmed in matched longitudinal samples. Lastly, we report a convergent phenotypic bottleneck at MRD, motivating a proactive therapeutic strategy guided by signaling output, lineage identity, and genomic context.",
+        "venue": "Cancer Cell",
+        "link": "https://doi.org/10.1016/j.ccell.2026.11.005",
+        "published": "2026-12-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Fengqiang Yu",
+        "title": "Integrated analysis of single-cell and bulk-RNA sequencing for the cellular senescence in prognosis of lung adenocarcinoma",
+        "abstract": "Non-small cell lung cancer (NSCLC), half of which are lung adenocarcinoma (LUAD), is one of the most widely spread cancers in the world. Telomerase, which maintains telomere length and chromosomal integrity, enables cancer cells to avoid replicative senescence. When telomerase is inhibited, cancer cells' senescence began, preventing them from growing indefinitely. Cellular senescence and telomeres are intrinsically linked. As of yet, still laking a systematic study of the involvement of telomere-senescence related genes in lung adenocarcinoma development. In this study, myeloid cells were identified as the cell type which are most correlated with cellular senescence based on its highest telomere-related gene activity. GO, KEGG, GSEA and GSVA analyses were used to explore the biological function of telomere-senescence related genes in LUAD. The combined analysis of single-cell RNA-sequencing and bulk-RNA sequencing identified a gene signature composed of 14 genes which can accurately predict the prognosis of patients with LUAD. In one training and four validation sets, patients with higher Telomere Related Gene Signature (TRGS) had a worse prognosis than those with lower TRGS. Different TRGS patient groups showed varying degrees of immune cell infiltration, frequency of gene missense mutation, sensitivity to different drugs, and tumor mutation burden (TMB). Collectively, we developed a brand new signature composed of telomere-senescence related genes that can accurately predicts patients' prognosis in LUAD, which provides new insights for future research into the role of cellular senescence in LUAD.",
+        "venue": "Scientific Reports",
+        "link": "https://doi.org/10.1038/s41598-025-85758-w",
+        "published": "2025-01-09",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Anastasia‐Maria Zavitsanou",
+        "title": "KEAP1 mutation in lung adenocarcinoma promotes immune evasion and immunotherapy resistance",
+        "abstract": "Lung cancer treatment has benefited greatly through advancements in immunotherapies. However, immunotherapy often fails in patients with specific mutations like KEAP1, which are frequently found in lung adenocarcinoma. We established an antigenic lung cancer model and used it to explore how Keap1 mutations remodel the tumor immune microenvironment. Using single-cell technology and depletion studies, we demonstrate that Keap1-mutant tumors diminish dendritic cell and T cell responses driving immunotherapy resistance. This observation was corroborated in patient samples. CRISPR-Cas9-mediated gene targeting revealed that hyperactivation of the NRF2 antioxidant pathway is responsible for diminished immune responses in Keap1-mutant tumors. Importantly, we demonstrate that combining glutaminase inhibition with immune checkpoint blockade can reverse immunosuppression, making Keap1-mutant tumors susceptible to immunotherapy. Our study provides new insight into the role of KEAP1 mutations in immune evasion, paving the way for novel immune-based therapeutic strategies for KEAP1-mutant cancers.",
+        "venue": "Cell Reports",
+        "link": "https://doi.org/10.1016/j.celrep.2023.113295",
+        "published": "2023-10-25",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Han Zhang",
+        "title": "Prognostic analysis of lung adenocarcinoma based on cancer-associated fibroblasts genes using scRNA-sequencing",
+        "abstract": "Cancer-associated fibroblasts (CAFs) are an important component of the tumor microenvironment (TME). CAFs can promote tumor occurrence and metastasis by promoting cancer cell proliferation, angiogenesis, extracellular matrix (ECM) remodeling, and drug resistance. Nevertheless, how CAFs are related to Lung adenocarcinoma (LUAD) has not yet been revealed, especially since the CAFs-related prediction model has yet to be established. We combined Single-cell RNA-sequencing (scRNA-seq) and Bulk-RNA data to develop a predictive model of 8 CAFs-associated genes. Our model predicted LUAD prognosis and immunotherapy efficacy. TME, mutation landscape and drug sensitivity differences were also systematically analyzed between the LUAD patients of high- and low-risk. Moreover, the model prognostic performance was validated in four independent validation cohorts in the Gene expression omnibus (GEO) and the IMvigor210 immunotherapy cohort.",
+        "venue": "Aging",
+        "link": "https://doi.org/10.18632/aging.204838",
+        "published": "2023-07-11",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Yuanyuan Chen",
+        "title": "Diverse routes of Club cell evolution in lung adenocarcinoma",
+        "abstract": "Summary The high plasticity of lung epithelial cells, has for many years, confounded the correct identification of the cell-of-origin of lung adenocarcinoma (LUAD), one of the deadliest malignancies worldwide. Here, we address the cell-of-origin of LUAD, by employing lineage-tracing mouse models combined with a CRISPR/Cas9 system to induce an oncogenic Eml4-Alk rearrangement in virtually all epithelial cell types of the lung. We find that Club cells give rise to lung tumours with a higher frequency than AT2 cells. Based on whole genome methylome, we identified that tumours retain an ‘epigenetic memory’ derived from their originating cell type but also develop a tumour-specific pattern regardless of their origin. Single-cell transcriptomic analyses identified two trajectories of Club cell evolution which are similar to the ones used during lung regeneration, providing a link between lung regeneration and cancer initiation. On both routes, tumours lose their Club cell identity and gain an AT2- like phenotype. Together, this study highlights the role of Club cells in LUAD initiation and unveils key mechanisms conferring LUAD heterogeneity.",
+        "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "link": "https://doi.org/10.1101/2021.06.10.447936",
+        "published": "2021-06-11",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Dynamics Within Deep": [
+      {
+        "first_author": "Eric Jahns",
+        "title": "Learning Neuron Dynamics within Deep Spiking Neural Networks",
+        "abstract": "",
+        "venue": "Neural Networks",
+        "link": "https://doi.org/10.1016/j.neunet.2026.110024",
         "published": "2026-12-01",
         "is_arxiv": false
       }
@@ -116322,7 +116402,7 @@
     ],
     "Topic: Ultraperipheral Collisions Eic": [
       {
-        "first_author": "F. C. Sobrinho",
+        "first_author": "Fernando César Sobrinho",
         "title": "Probing the X (3700) through two-photon D D ¯ production in ultraperipheral collisions and at the EIC",
         "abstract": "We investigate near-threshold production of the scalar D D ¯ molecular candidate X (3700) through two-photon fusion in ultraperipheral collisions and at the EIC. The charged and neutral production amplitudes are dressed with a three-channel Bethe-Salpeter interaction in the { D + D −, D 0 D ¯ 0, D s + D s − } basis. Including the virtual D s D ¯ s channel shifts the bound-state pole from 3.7162 to 3.7205 GeV while preserving the characteristic continuum pattern: final-state interactions enhance the charged channel and suppress the neutral one. Over 3.70 ≤ W ≤ 3.85 GeV, the central calculation gives a charged-channel enhancement of order 13 and a neutral-channel ratio of about 0.34 in both collision systems. Variations of the main model inputs produce sizeable, nonstatistical sensitivity ranges without changing this qualitative behavior. The most direct normalization-independent observable is the integrated charged-to-neutral ratio, which changes from about 0.043 at bare level to 1.70 after final-state interactions.",
         "venue": "Physical review. D/Physical review. D.",
@@ -121403,61 +121483,6 @@
         "is_arxiv": true
       }
     ],
-    "Topic: Enough Mlps Also": [
-      {
-        "first_author": "Anastasis Kratsios",
-        "title": "Is in-context universality enough? MLPs are also universal in-context",
-        "abstract": "",
-        "venue": "Neural Networks",
-        "link": "https://doi.org/10.1016/j.neunet.2026.109858",
-        "published": "2026-11-05",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Scalable Physical Deep": [
-      {
-        "first_author": "Yongbo Zhang",
-        "title": "Scalable physical deep learning using optical dynamics with state-skipping training and single-map architecture",
-        "abstract": "The escalating energy demands for high-performance machine learning have sparked growing interest in unconventional computing paradigms rooted in physical systems. At the core of this emerging direction is the leveraging of physical properties to design computing frameworks that integrate strong learning capabilities, efficient training strategies, and practical implementability. Here, we present a simple, efficient, and scalable framework aimed at achieving this, and validate it on an optoelectronic platform. This framework features our proposed training mechanism—state-skipping direct feedback alignment—which eliminates access to intermediate states of the system and thereby significantly simplifies the error backpropagation process, enhancing both training efficiency and practical feasibility. Compared to conventional deep neural networks, our approach substantially reduces computational costs and training parameter count while achieving comparable performance. Furthermore, we integrate our scheme into modern architectures, attaining improved performance with an approximately 40% reduction in computational resources. Notably, our approach challenges the scaling laws of conventional counterparts, underscoring its strong scalability and practical promise.",
-        "venue": "Nature Computational Science",
-        "link": "https://doi.org/10.1038/s43588-026-01075-w",
-        "published": "2026-11-05",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Flow Mesons High": [
-      {
-        "first_author": "Guangyu Zheng",
-        "title": "Observation of strong directed flow for ϕ mesons in the high baryon density region at RHIC",
-        "abstract": "",
-        "venue": "Journal of subatomic particles and cosmology.",
-        "link": "https://doi.org/10.1016/j.jspc.2026.100594",
-        "published": "2026-11-05",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Colour Glass Condensate": [
-      {
-        "first_author": "Edmond Iancu",
-        "title": "The Colour Glass Condensate",
-        "abstract": "We present a comprehensive introduction to the Colour Glass Condensate (CGC) effective theory, a first-principles framework for hadronic interactions in high-energy Quantum Chromodynamics (QCD) at large parton densities. The focus is on the underlying physical picture and associated emergent phenomena, such as gluon saturation, transverse momentum broadening, and geometric scaling. We introduce the key components of the CGC formalism: the semiclassical approximation for dense gluon systems at saturation, the nonlinear JIMWLK equation governing the energy evolution of multi-gluon correlations, and its mean-field approximation, the BK equation. The formalism is illustrated through applications to selected \"dilute-dense\" processes, namely high-energy electron-nucleus and proton-nucleus collisions. Finally, we briefly discuss advanced topics including higher-order radiative corrections, the Langevin formulation of the JIMWLK equation, and the emergence of transverse-momentum-dependent (TMD) factorisation from the CGC effective theory.",
-        "venue": "arXiv",
-        "link": "https://doi.org/10.48550/arxiv.2611.07842",
-        "published": "2026-11-05",
-        "is_arxiv": true
-      }
-    ],
-    "Topic: Global Sensitivity": [
-      {
-        "first_author": "T. Duguet",
-        "title": "Linking chiral nuclear forces to light-ion collisions: a global sensitivity analysis",
-        "abstract": "Ultrarelativistic $^{16}$O+$^{16}$O and $^{20}$Ne+$^{20}$Ne collisions recently performed at the Large Hadron Collider have imaged quadrupole and octupole correlations between nucleons through the collective flow of emitted hadrons. We establish a quantitative link between these correlations and the low-energy constants (LECs) that enter chiral inter-nucleon interactions. Emulators built using the subspace-projected coupled-cluster method enable a global sensitivity analysis of the ground-state quadrupole mean-square eccentricity, revealing that quadrupole correlations respond linearly and additively to all 16 LECs at next-to-next-to-leading order in the chiral expansion. The sensitivities differ markedly in $^{16}$O and $^{20}$Ne, and are complementary to those of the binding energy and charge radius, the bulk observables to which nuclear interactions are typically calibrated. In particular, $^{20}$Ne collisions dominantly probe the spin-orbit part of two-nucleon interactions. Soft-particle correlations in light-ion collisions thus constitute a new type of data to study nuclear forces and their emergence from quantum chromodynamics.",
-        "venue": "arXiv",
-        "link": "https://doi.org/10.48550/arxiv.2611.08122",
-        "published": "2026-11-05",
-        "is_arxiv": true
-      }
-    ],
     "Topic: Sensing-Aware Polarity Coding": [
       {
         "first_author": "Yaya Etiabi",
@@ -123508,6 +123533,61 @@
         "venue": "arXiv",
         "link": "https://arxiv.org/abs/2611.13043v2",
         "published": "2026-11-09T12:12:20Z",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Enough Mlps Also": [
+      {
+        "first_author": "Anastasis Kratsios",
+        "title": "Is in-context universality enough? MLPs are also universal in-context",
+        "abstract": "",
+        "venue": "Neural Networks",
+        "link": "https://doi.org/10.1016/j.neunet.2026.109858",
+        "published": "2026-11-05",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Scalable Physical Deep": [
+      {
+        "first_author": "Yongbo Zhang",
+        "title": "Scalable physical deep learning using optical dynamics with state-skipping training and single-map architecture",
+        "abstract": "The escalating energy demands for high-performance machine learning have sparked growing interest in unconventional computing paradigms rooted in physical systems. At the core of this emerging direction is the leveraging of physical properties to design computing frameworks that integrate strong learning capabilities, efficient training strategies, and practical implementability. Here, we present a simple, efficient, and scalable framework aimed at achieving this, and validate it on an optoelectronic platform. This framework features our proposed training mechanism—state-skipping direct feedback alignment—which eliminates access to intermediate states of the system and thereby significantly simplifies the error backpropagation process, enhancing both training efficiency and practical feasibility. Compared to conventional deep neural networks, our approach substantially reduces computational costs and training parameter count while achieving comparable performance. Furthermore, we integrate our scheme into modern architectures, attaining improved performance with an approximately 40% reduction in computational resources. Notably, our approach challenges the scaling laws of conventional counterparts, underscoring its strong scalability and practical promise.",
+        "venue": "Nature Computational Science",
+        "link": "https://doi.org/10.1038/s43588-026-01075-w",
+        "published": "2026-11-05",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Flow Mesons High": [
+      {
+        "first_author": "Guangyu Zheng",
+        "title": "Observation of strong directed flow for ϕ mesons in the high baryon density region at RHIC",
+        "abstract": "",
+        "venue": "Journal of subatomic particles and cosmology.",
+        "link": "https://doi.org/10.1016/j.jspc.2026.100594",
+        "published": "2026-11-05",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Colour Glass Condensate": [
+      {
+        "first_author": "Edmond Iancu",
+        "title": "The Colour Glass Condensate",
+        "abstract": "We present a comprehensive introduction to the Colour Glass Condensate (CGC) effective theory, a first-principles framework for hadronic interactions in high-energy Quantum Chromodynamics (QCD) at large parton densities. The focus is on the underlying physical picture and associated emergent phenomena, such as gluon saturation, transverse momentum broadening, and geometric scaling. We introduce the key components of the CGC formalism: the semiclassical approximation for dense gluon systems at saturation, the nonlinear JIMWLK equation governing the energy evolution of multi-gluon correlations, and its mean-field approximation, the BK equation. The formalism is illustrated through applications to selected \"dilute-dense\" processes, namely high-energy electron-nucleus and proton-nucleus collisions. Finally, we briefly discuss advanced topics including higher-order radiative corrections, the Langevin formulation of the JIMWLK equation, and the emergence of transverse-momentum-dependent (TMD) factorisation from the CGC effective theory.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.07842",
+        "published": "2026-11-05",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Global Sensitivity": [
+      {
+        "first_author": "T. Duguet",
+        "title": "Linking chiral nuclear forces to light-ion collisions: a global sensitivity analysis",
+        "abstract": "Ultrarelativistic $^{16}$O+$^{16}$O and $^{20}$Ne+$^{20}$Ne collisions recently performed at the Large Hadron Collider have imaged quadrupole and octupole correlations between nucleons through the collective flow of emitted hadrons. We establish a quantitative link between these correlations and the low-energy constants (LECs) that enter chiral inter-nucleon interactions. Emulators built using the subspace-projected coupled-cluster method enable a global sensitivity analysis of the ground-state quadrupole mean-square eccentricity, revealing that quadrupole correlations respond linearly and additively to all 16 LECs at next-to-next-to-leading order in the chiral expansion. The sensitivities differ markedly in $^{16}$O and $^{20}$Ne, and are complementary to those of the binding energy and charge radius, the bulk observables to which nuclear interactions are typically calibrated. In particular, $^{20}$Ne collisions dominantly probe the spin-orbit part of two-nucleon interactions. Soft-particle correlations in light-ion collisions thus constitute a new type of data to study nuclear forces and their emergence from quantum chromodynamics.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.08122",
+        "published": "2026-11-05",
         "is_arxiv": true
       }
     ],
@@ -147314,44 +147394,6 @@
         "venue": "Cluster Computing",
         "link": "https://doi.org/10.1007/s10586-022-03590-7",
         "published": "2022-04-22",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Lung Adenocarcinoma": [
-      {
-        "first_author": "Fengqiang Yu",
-        "title": "Integrated analysis of single-cell and bulk-RNA sequencing for the cellular senescence in prognosis of lung adenocarcinoma",
-        "abstract": "Non-small cell lung cancer (NSCLC), half of which are lung adenocarcinoma (LUAD), is one of the most widely spread cancers in the world. Telomerase, which maintains telomere length and chromosomal integrity, enables cancer cells to avoid replicative senescence. When telomerase is inhibited, cancer cells' senescence began, preventing them from growing indefinitely. Cellular senescence and telomeres are intrinsically linked. As of yet, still laking a systematic study of the involvement of telomere-senescence related genes in lung adenocarcinoma development. In this study, myeloid cells were identified as the cell type which are most correlated with cellular senescence based on its highest telomere-related gene activity. GO, KEGG, GSEA and GSVA analyses were used to explore the biological function of telomere-senescence related genes in LUAD. The combined analysis of single-cell RNA-sequencing and bulk-RNA sequencing identified a gene signature composed of 14 genes which can accurately predict the prognosis of patients with LUAD. In one training and four validation sets, patients with higher Telomere Related Gene Signature (TRGS) had a worse prognosis than those with lower TRGS. Different TRGS patient groups showed varying degrees of immune cell infiltration, frequency of gene missense mutation, sensitivity to different drugs, and tumor mutation burden (TMB). Collectively, we developed a brand new signature composed of telomere-senescence related genes that can accurately predicts patients' prognosis in LUAD, which provides new insights for future research into the role of cellular senescence in LUAD.",
-        "venue": "Scientific Reports",
-        "link": "https://doi.org/10.1038/s41598-025-85758-w",
-        "published": "2025-01-09",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Anastasia‐Maria Zavitsanou",
-        "title": "KEAP1 mutation in lung adenocarcinoma promotes immune evasion and immunotherapy resistance",
-        "abstract": "Lung cancer treatment has benefited greatly through advancements in immunotherapies. However, immunotherapy often fails in patients with specific mutations like KEAP1, which are frequently found in lung adenocarcinoma. We established an antigenic lung cancer model and used it to explore how Keap1 mutations remodel the tumor immune microenvironment. Using single-cell technology and depletion studies, we demonstrate that Keap1-mutant tumors diminish dendritic cell and T cell responses driving immunotherapy resistance. This observation was corroborated in patient samples. CRISPR-Cas9-mediated gene targeting revealed that hyperactivation of the NRF2 antioxidant pathway is responsible for diminished immune responses in Keap1-mutant tumors. Importantly, we demonstrate that combining glutaminase inhibition with immune checkpoint blockade can reverse immunosuppression, making Keap1-mutant tumors susceptible to immunotherapy. Our study provides new insight into the role of KEAP1 mutations in immune evasion, paving the way for novel immune-based therapeutic strategies for KEAP1-mutant cancers.",
-        "venue": "Cell Reports",
-        "link": "https://doi.org/10.1016/j.celrep.2023.113295",
-        "published": "2023-10-25",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Han Zhang",
-        "title": "Prognostic analysis of lung adenocarcinoma based on cancer-associated fibroblasts genes using scRNA-sequencing",
-        "abstract": "Cancer-associated fibroblasts (CAFs) are an important component of the tumor microenvironment (TME). CAFs can promote tumor occurrence and metastasis by promoting cancer cell proliferation, angiogenesis, extracellular matrix (ECM) remodeling, and drug resistance. Nevertheless, how CAFs are related to Lung adenocarcinoma (LUAD) has not yet been revealed, especially since the CAFs-related prediction model has yet to be established. We combined Single-cell RNA-sequencing (scRNA-seq) and Bulk-RNA data to develop a predictive model of 8 CAFs-associated genes. Our model predicted LUAD prognosis and immunotherapy efficacy. TME, mutation landscape and drug sensitivity differences were also systematically analyzed between the LUAD patients of high- and low-risk. Moreover, the model prognostic performance was validated in four independent validation cohorts in the Gene expression omnibus (GEO) and the IMvigor210 immunotherapy cohort.",
-        "venue": "Aging",
-        "link": "https://doi.org/10.18632/aging.204838",
-        "published": "2023-07-11",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Yuanyuan Chen",
-        "title": "Diverse routes of Club cell evolution in lung adenocarcinoma",
-        "abstract": "Summary The high plasticity of lung epithelial cells, has for many years, confounded the correct identification of the cell-of-origin of lung adenocarcinoma (LUAD), one of the deadliest malignancies worldwide. Here, we address the cell-of-origin of LUAD, by employing lineage-tracing mouse models combined with a CRISPR/Cas9 system to induce an oncogenic Eml4-Alk rearrangement in virtually all epithelial cell types of the lung. We find that Club cells give rise to lung tumours with a higher frequency than AT2 cells. Based on whole genome methylome, we identified that tumours retain an ‘epigenetic memory’ derived from their originating cell type but also develop a tumour-specific pattern regardless of their origin. Single-cell transcriptomic analyses identified two trajectories of Club cell evolution which are similar to the ones used during lung regeneration, providing a link between lung regeneration and cancer initiation. On both routes, tumours lose their Club cell identity and gain an AT2- like phenotype. Together, this study highlights the role of Club cells in LUAD initiation and unveils key mechanisms conferring LUAD heterogeneity.",
-        "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
-        "link": "https://doi.org/10.1101/2021.06.10.447936",
-        "published": "2021-06-11",
         "is_arxiv": false
       }
     ],
