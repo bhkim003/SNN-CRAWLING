@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-06T00:28:39.727302+00:00",
+  "generated_at_utc": "2026-12-07T00:28:44.974548+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30705,
+  "total_papers": 30707,
   "categories": {
     "LLM": [
       {
@@ -19996,9 +19996,18 @@
         "is_arxiv": false
       },
       {
+        "first_author": "Venkatesh Swaminathan",
+        "title": "Maya-Vaidya P13 (Raktapa): A wave of energy failure in spiking networks that share a thin supply: greed or plain shortage starts it, spare supply stops only the shortage",
+        "abstract": "Maya-Vaidya P13: Raktapa (रक्तप; Sanskrit for “blood-drinker”, Monier-Williams 1872; used here as a label only) asks whether harm can travel between spiking networks that share one energy supply. Brain tissue draws on a shared blood supply, and neuromorphic chips share power among the programs they run; in both, one part taking more than its share is a familiar worry. This work asks a narrow question in a model: if one network of spiking neurons is greedy, does the harm stay with its neighbour, or does it reach networks that never touch it? The substrate is four “islands” of 300 leaky integrate-and-fire neurons, each neuron with its own energy budget (the neuron and energy equations of Maya-Vaidya P12, unchanged, ageing off), joined in a chain by channels that move supply towards the island that pulls harder. Every island follows one rule, to pull harder as it starves, and starving neurons fire more because their resting potential rises, an assumption carried over from P12. Only one island, the vampire V, is greedy. Switches turn the hunger rule and the energy-to-excitability drift on and off. 20 seeds per arm, pure NumPy/SciPy on a two-core CPU. (1) The readout was tested before it was trusted. The turning detector flagged planted turning in 20/20 seeds and impossible turning in 0/20 at the main setting, and passed in 5 of 9 cells; the other 4 are below its detection floor and are never read as “no spread”. A world with no vampire stays healthy at 20% and 10% spare supply (19/20 and 19/20 seeds) and fails below that (16/20 at 5%, 0/20 at 0). (2) Harm reaches islands that never touch the vampire. With 10% spare supply, a vampire of greed 2 stays as healthy as control (1.5% of its neurons dead) but kills 57.9% of its neighbour H1, 48.5% of H2 and 64.1% ± 10.0% of H3, two islands away, against 1.6% ± 1.5% in control (two-sided Wilcoxon signed-rank, paired by seed, p = 8.8 × 10⁻⁵, n = 20). (3) The spread needs both rules, and the drift sets its reach. The hunger rule alone protects the neighbour (H1 0.5%); the drift alone spreads two steps in 1/20 seeds; both together in 20/20 (Fisher’s exact test, p = 3.0 × 10⁻¹⁰). H3 loses 0.4%, 34.5%, 64.1% and 81.0% as the drift rises from 0 to 0.25, 0.45 and 0.70. (4) Removing the greed changes no death. Setting the vampire’s greed back to 1 at night 20 leaves every death unchanged, in every island and seed (Wilcoxon p = 1): the damage shows hysteresis. (5) Near the supply limit, a plain shortage starts the same wave. Cutting H1’s supply by 18.7% for 20 nights, the size the vampire took, with no greed anywhere, collapses 13 of 20 chains: H3 loses 44.6% ± 33.1% against 1.6% (Holm p = 0.0059), not distinguishable from the vampire arm (Holm p = 0.2). The source island dies too (49.7%, against 1.5% when it is the vampire): greed decides who survives, not whether the collapse happens. (6) Spare supply stops only the shortage. With 20% spare supply, cuts of the same kind leave every island identical to control in every seed, and H3 is protected (1.6% at greed 2 and 1.6% at greed 3, against 1.6%). But greed still kills 25.6% (greed 2) and 53.4% (greed 3) of the vampire’s neighbour, against 0.9% (raw p = 9.8 × 10⁻⁴ and 8.8 × 10⁻⁵; descriptive). (7) Arrival time decides a newcomer’s fate. Two healthy islands that join the chain after the wave lose 1.1% and 1.2%, as in control; joining while it moves, they lose 43.1% and 61.8% (Wilcoxon p = 8.8 × 10⁻⁵). Reported against itself. The design, the readouts and six kill conditions were fixed in writing before any run (LOCK_01, 3 December 2026), and two later amendments (LOCK_02 and LOCK_03, 4 December 2026) were each fixed before the runs they govern. The kill conditions are published with their verdicts, including those that did not go the author’s way. K0 — FAILED below 10% spare supply: there, ordinary islands turn on each other with no vampire, so vampire arms were run only where K0 passes. K3 — met but fragile: two-step spread in 20/20 and 19/20 seeds, but at greed 2 only 4/20 if an island must keep taking for 4 nights instead of 3; the main evidence was therefore moved to the threshold-free deaths at a distance, and that move is post hoc. K4 — the prediction failed: hysteresis. No stopping rule stopped the spread cleanly (a flow cap removed the second step in 0/20 seeds; a pull cap failed the healthy control; a supply floor met the locked rule at greed 3 (19/20) but not at greed 2 (18/20), and still let H3 lose 24.9% at greed 2, so no rule is counted as a real stop). The adversary pass was written after the first results; its sharpest objection, that the vampire might be only a spark, was tested by LOCK_02 and turned out to be right near the supply limit, and the headline changed. No biological novelty is claimed. The real patterns named in the paper (reversed Robin Hood syndrome in stroke, spreading depolarisation, tumours that take from nerves, cascading failure in infrastructure networks) are parallels, not claims. The closest model is a Kuramoto-oscillator preprint by Kroma-Wiley and colleagues in which one population starves another through a shared bath; it has no spikes, no per-neuron energy and no test of whether a drained population turns on a third. The contribution is that test, in spiking networks. Confounds stated plainly: one small world (chains of four islands, one network recipe, 60 nights, two supply margins); the hunger rule and the drift are assumptions; the channel equation is invented; constants carried over from P12 were not varied; supply is a flow, not a store; several arms split into seeds that collapse and seeds that do not, so every figure shows every seed; and cited findings were checked through tool summaries of full texts or abstracts, not read word by word. Scope-lock per Maya-Meta P2 (DOI 10.5281/zenodo.20621503): a reproducible signature within THIS architecture under THIS protocol — Property, not Law. Try it. Open the interactive dashboard in your web browser, with its plain-language FAQ; nothing to download. It replays every seed night by night and computes nothing new; its data are the results file behind Figures 1–3, 4A–B and 5, embedded unchanged. Reproducibility: the code, all 20 seeds of every arm, the per-seed results, the three locks, the equations (E1–E15), the adversary pass, the citation check and a reproduction test suite are kept together in the IPNL repository for this paper. The repository is private; access is available on request. MEDICAL ADVISORY: a model result only — NOT a medical device, NOT clinical decision support, NOT medical advice, and not a claim about any patient or any chip. No drug or treatment is evaluated. For medical emergencies in India: 112. Series: Part of the Maya-Vaidya Series — neuromorphic AI for clinical neuroscience. India-first. P13 builds on the neuron and energy model of P12 (Nidāna, concept DOI 10.5281/zenodo.24712416). Links: GitHub Repository | Full Series Index — immanispraeses.com | Code and data: private repository, available on request — research@immanispraeses.com Venkatesh Swaminathan · Candidate for M.Sc. (Data Science and AI), BITS Pilani · founder@immanispraeses.comImmanis Praeses Niralamba Learning Labs, Bengaluru, India · Immanis Praeses Niralamba Learning Labs Private Limited · CIN U72100KA2026PTC227157 · Udyam UDYAM-KR-02-0138043 · DPIIT-recognised startup, certificate DIPP291539 · ORCID: 0000-0002-3315-7907 · Canary: MayaNexusVS2026NLL_BengaluruContinuing the work published as Nexus Learning Labs, 2025–2026.",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "link": "https://doi.org/10.5281/zenodo.24784064",
+        "published": "2026-12-04",
+        "is_arxiv": false
+      },
+      {
         "first_author": "James B. Aimone",
         "title": "A structure-trace framework for identifying neuromorphic computing advantages",
-        "abstract": "Neuromorphic computing is often proposed as a low-power alternative to conventional architectures, but its value proposition remains difficult to state precisely. We introduce a framework that distinguishes the instantiated structure of a neuromorphic algorithm from its realized execution trace and use this distinction to analyze time, footprint, and energy scaling. In the ideal parallel limit, neuromorphic time and footprint obey the same depth-size trade-offs that govern classical parallel computation, implying no generic asymptotic time or space advantage from “being neuromorphic.” The central difference is energy: Because neuromorphic execution is fully event-driven, energy scales with realized activity rather than scheduled work. This produces conditional advantages when computation is expressed with sparse, decaying, or heterogeneous traces relative to the circuit structure. The resulting picture is that neuromorphic computing is best understood as a trace-sensitive architecture: Its advantages arise not from neural implementation or spike-based representations alone but from computations whose realized activity is substantially smaller than their instantiated interaction structure.",
+        "abstract": "Neuromorphic computing is often proposed as a low-power alternative to conventional architectures, but its value proposition remains difficult to state precisely. We introduce a framework that distinguishes the instantiated structure of a neuromorphic algorithm from its realized execution trace and use this distinction to analyze time, footprint, and energy scaling. In the ideal parallel limit, neuromorphic time and footprint obey the same depth-size trade-offs that govern classical parallel computation, implying no generic asymptotic time or space advantage from \"being neuromorphic.\" The central difference is energy: Because neuromorphic execution is fully event-driven, energy scales with realized activity rather than scheduled work. This produces conditional advantages when computation is expressed with sparse, decaying, or heterogeneous traces relative to the circuit structure. The resulting picture is that neuromorphic computing is best understood as a trace-sensitive architecture: Its advantages arise not from neural implementation or spike-based representations alone but from computations whose realized activity is substantially smaller than their instantiated interaction structure.",
         "venue": "Science Advances",
         "link": "https://doi.org/10.1126/sciadv.aej6790",
         "published": "2026-12-04",
@@ -60485,6 +60494,15 @@
         "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
         "link": "https://doi.org/10.64898/2026.11.22.768422",
         "published": "2026-11-24",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Marco Cafiso",
+        "title": "A microcircuit model of astrocytic potassium buffering and neural synchronization",
+        "abstract": "Neural synchronization is fundamental to brain function and, when it becomes excessive, underlies pathological conditions such as epilepsy. Among brain regions, the temporal lobes, and the hippocampus in particular, exhibit the highest epileptogenic potential, with mesial temporal lobe epilepsy representing the most prevalent form of the condition in humans. Within the hippocampus, extracellular potassium dynamics are central to non-synaptic epileptiform activity, and astrocytic potassium buffering mechanisms have emerged as key regulators of network excitability. Yet the specific contributions of astrocytic gap-junction coupling and potassium spatial buffering to neuronal synchronization across different spatial scales remain poorly understood. To address this gap, we developed a microcircuit biophysical model consisting of two astrocyte-neuron modules, each comprising one astrocyte coupled to five neurons. Astrocyte-neuron interactions are mediated exclusively through shared extracellular potassium dynamics. Using a reduced astrocyte model that captures both local membrane and syncytial potassium buffering, we systematically investigated how astrocytic potassium handling shapes neuronal activity patterns and inter-module synchronization. Our results demonstrate that astrocytes prevent the emergence of pathological states - such as sustained ictal activity and depolarization block, by stabilizing extracellular potassium levels. Furthermore, we show that astrocytic gap-junction coupling strength critically regulates phase synchronization between neuronal modules: stronger coupling increases inter-module phase synchronization in lower-excitability model regimes, whereas impaired astrocytic buffering is associated with strongly synchronized seizure-like activity when extracellular potassium is elevated. These findings support the hypothesis that astrocytic networks could enhance modularity on hippocampal neuronal assemblies, and suggest that astrocytic connexins may represent a relevant therapeutic target in epilepsy and other disorders characterized by aberrant neural synchronization.",
+        "venue": "Brain Research",
+        "link": "https://doi.org/10.1016/j.brainres.2026.150630",
+        "published": "2026-11-19",
         "is_arxiv": false
       },
       {
@@ -115157,7 +115175,7 @@
       {
         "first_author": "Gabriel Le Guay",
         "title": "Reconfigurable Superconducting Logic for On-Chip Photon Coincidence Detection",
-        "abstract": "Scaling photonic quantum-information platforms requires arrays of superconducting nanowire single-photon detectors (SNSPDs) for feedforward control, in which optical operations are conditioned on Bell-state measurements relying on photon-coincidence detections. On-chip superconducting cryotron electronics, performing logic on detector outputs and driving optical modulators, could reduce latency and room-temperature interconnect complexity for feedforward schemes. To date, no cryotron circuits designed for this purpose have been demonstrated. We demonstrate a bias-programmable logic gate based on three nanocryotrons (nTrons) that implements selectable AND (coincidence), XOR (odd-parity), and OR functions. It operates on two electrical pulses at 4.2 K, with bit-error rates below 10–3, bias margins up to ±20.2%, and operation extending to 25 MHz over narrower bias windows. It performs coincidence and odd-parity detection on two SNSPDs’ outputs with bit-error rates below 3.2 × 10–2. As proof-of-concept, we show that nTrons can drive capacitive loads up to 1.15 V, potentially enabling compatibility with electro-optic modulators in feedforward schemes.",
+        "abstract": "Scaling photonic quantum-information platforms requires arrays of superconducting nanowire single-photon detectors (SNSPDs) for feedforward control, in which optical operations are conditioned on Bell-state measurements relying on photon-coincidence detections. On-chip superconducting cryotron electronics, performing logic on detector outputs and driving optical modulators, could reduce latency and room-temperature interconnect complexity for feedforward schemes. To date, no cryotron circuits designed for this purpose have been demonstrated. We demonstrate a bias-programmable logic gate based on three nanocryotrons (nTrons) that implements selectable AND (coincidence), XOR (odd-parity), and OR functions. It operates on two electrical pulses at 4.2 K, with bit-error rates below 10-3, bias margins up to ±20.2%, and operation extending to 25 MHz over narrower bias windows. It performs coincidence and odd-parity detection on two SNSPDs' outputs with bit-error rates below 3.2 × 10-2. As proof-of-concept, we show that nTrons can drive capacitive loads up to 1.15 V, potentially enabling compatibility with electro-optic modulators in feedforward schemes.",
         "venue": "Nano Letters",
         "link": "https://doi.org/10.1021/acs.nanolett.6c04016",
         "published": "2026-12-04",
@@ -115274,7 +115292,7 @@
       {
         "first_author": "Matthew Zatzman",
         "title": "Coupled MAPK output and lineage identity define modes of osimertinib resistance in EGFR-mutant lung adenocarcinoma",
-        "abstract": "Epidermal growth factor receptor ( EGFR )-mutant lung adenocarcinoma comprises ∼20% of non-small cell lung cancers, and nearly all patients relapse on EGFR tyrosine kinase inhibitors. To study how tumor evolution and cell-state plasticity shape therapeutic resistance, we mapped transcriptional state differentiation from single-nucleus RNA sequencing alongside secondary mitogen-activated protein kinase (MAPK) alterations from clinical genomic sequencing across 83 patient samples. Contrasting treatment-naive, minimal residual disease (MRD) and progressive disease reveals a coupling of MAPK signaling and lineage identity, leading to archetypal modes of resistance: MAPK reactivation with retained adenocarcinoma identity and lineage plasticity coincident with MAPK-low transcriptional states. Poorly differentiated states are rare but detectable pre-treatment, enriched at progression with or without overt histologic transformation, and confirmed in matched longitudinal samples. Lastly, we report a convergent phenotypic bottleneck at MRD, motivating a proactive therapeutic strategy guided by signaling output, lineage identity, and genomic context.",
+        "abstract": "Epidermal growth factor receptor (EGFR)-mutant lung adenocarcinoma comprises ∼20% of non-small cell lung cancers, and nearly all patients relapse on EGFR tyrosine kinase inhibitors. To study how tumor evolution and cell-state plasticity shape therapeutic resistance, we mapped transcriptional state differentiation from single-nucleus RNA sequencing alongside secondary mitogen-activated protein kinase (MAPK) alterations from clinical genomic sequencing across 83 patient samples. Contrasting treatment-naive, minimal residual disease (MRD) and progressive disease reveals a coupling of MAPK signaling and lineage identity, leading to archetypal modes of resistance: MAPK reactivation with retained adenocarcinoma identity and lineage plasticity coincident with MAPK-low transcriptional states. Poorly differentiated states are rare but detectable pre-treatment, enriched at progression with or without overt histologic transformation, and confirmed in matched longitudinal samples. Lastly, we report a convergent phenotypic bottleneck at MRD, motivating a proactive therapeutic strategy guided by signaling output, lineage identity, and genomic context.",
         "venue": "Cancer Cell",
         "link": "https://doi.org/10.1016/j.ccell.2026.11.005",
         "published": "2026-12-01",
@@ -121452,37 +121470,6 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Mental Lexicon": [
-      {
-        "first_author": "Bernd J. Kröger",
-        "title": "A Spiking Neural Model of the Mental Lexicon: Representations, Similarity Structure, and Associative Retrieval in Perception and Production",
-        "abstract": "A neural account of lexical access requires an explicit distinction between the structure of lexical representations, the associations linking representational levels, and the activity generated during retrieval. This paper specifies a spiking neural implementation of the mental lexicon within the Neural Engineering Framework and Semantic Pointer Architecture. Conceptual and phonological form representations are constructed recursively from relational graphs, whereas lemma representations provide independent lexical identities. The implementation contains 613 lexical entries and supports two directed processing pathways: perception maps a phonological form to its associated concept via a lemma, whereas production maps a concept to its associated phonological form via a lemma. Each pathway combines two associative-memory variants, winner-take-all (WTA) selection (competition) and thresholded transfer, and uses 199,400 leaky integrate-and-fire neurons. We formalize within-level similarity, cross-level associative retrieval, and the interpretation of decoded activity. Simulations show successful retrieval of eight selected words from the lexicon in both processing directions, with retrieval evaluated against all 613 lexical entries. These simulations use complete phonological forms as input for perception and complete concepts as input for production, illustrating lexical retrieval through the corresponding processing pathways. This paper provides a transparent description of lexical representations and neural retrieval mechanisms, supported by accessible code, lexical data, and online simulation documentation.",
-        "venue": "arXiv",
-        "link": "https://doi.org/10.48550/arxiv.2611.09402",
-        "published": "2026-11-06",
-        "is_arxiv": true
-      }
-    ],
-    "Topic: Baryon Number": [
-      {
-        "first_author": "Deepak Kumar",
-        "title": "Baryon Number Susceptibilities of Hot and Dense Nuclear Matter in Relativistic Mean-Field Models",
-        "abstract": "We develop a fully analytical framework for calculating baryon number susceptibilities in relativistic mean-field (RMF) models of hot and dense nuclear matter at finite temperature and baryon chemical potential. The formalism is applied to representative nonlinear RMF parameterization sets to investigate the model dependence of baryon number fluctuations over a wide range of temperatures and baryon chemical potentials. All the considered RMF parameterizations reproduce the overall qualitative beam-energy dependence of the cumulant ratios. The observed skewness and kurtosis within the RMF models satisfy the experimental values. Specifically, the FSU-family parameterizations exhibit relatively small deviations from the measured heavy-ion observables i.e. cumulant ratios.",
-        "venue": "arXiv",
-        "link": "https://doi.org/10.48550/arxiv.2611.09033",
-        "published": "2026-11-06",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "Wei‐jie Fu",
-        "title": "Ripples of the QCD Critical Point",
-        "abstract": "We investigate the impact of a critical end point (CEP) on the experimentally accessible baryon number fluctuations of different orders. By now, its potential location has been constrained fairly accurately within first principles functional QCD, together with the location of the chiral crossover line and further thermodynamic observables. This information is incorporated in an advanced QCD-assisted low energy effective theory which is used for the computation of baryon number fluctuations at the chemical freeze-out. This computation also takes care of global baryon number conservation at larger density, where the system changes from grand-canonical to canonical statistics. We observe a prominent peak structure, whose amplitude depends on the location of the CEP, while its position is more sensitive to the location of the freeze-out curve. Our results provide guidance for future low energy heavy-ion experiments.",
-        "venue": "arXiv (Cornell University)",
-        "link": "https://doi.org/10.48550/arxiv.2308.15508",
-        "published": "2023-08-29",
-        "is_arxiv": true
-      }
-    ],
     "Topic: Sensing-Aware Polarity Coding": [
       {
         "first_author": "Yaya Etiabi",
@@ -123533,6 +123520,37 @@
         "venue": "arXiv",
         "link": "https://arxiv.org/abs/2611.13043v2",
         "published": "2026-11-09T12:12:20Z",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Mental Lexicon": [
+      {
+        "first_author": "Bernd J. Kröger",
+        "title": "A Spiking Neural Model of the Mental Lexicon: Representations, Similarity Structure, and Associative Retrieval in Perception and Production",
+        "abstract": "A neural account of lexical access requires an explicit distinction between the structure of lexical representations, the associations linking representational levels, and the activity generated during retrieval. This paper specifies a spiking neural implementation of the mental lexicon within the Neural Engineering Framework and Semantic Pointer Architecture. Conceptual and phonological form representations are constructed recursively from relational graphs, whereas lemma representations provide independent lexical identities. The implementation contains 613 lexical entries and supports two directed processing pathways: perception maps a phonological form to its associated concept via a lemma, whereas production maps a concept to its associated phonological form via a lemma. Each pathway combines two associative-memory variants, winner-take-all (WTA) selection (competition) and thresholded transfer, and uses 199,400 leaky integrate-and-fire neurons. We formalize within-level similarity, cross-level associative retrieval, and the interpretation of decoded activity. Simulations show successful retrieval of eight selected words from the lexicon in both processing directions, with retrieval evaluated against all 613 lexical entries. These simulations use complete phonological forms as input for perception and complete concepts as input for production, illustrating lexical retrieval through the corresponding processing pathways. This paper provides a transparent description of lexical representations and neural retrieval mechanisms, supported by accessible code, lexical data, and online simulation documentation.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.09402",
+        "published": "2026-11-06",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Baryon Number": [
+      {
+        "first_author": "Deepak Kumar",
+        "title": "Baryon Number Susceptibilities of Hot and Dense Nuclear Matter in Relativistic Mean-Field Models",
+        "abstract": "We develop a fully analytical framework for calculating baryon number susceptibilities in relativistic mean-field (RMF) models of hot and dense nuclear matter at finite temperature and baryon chemical potential. The formalism is applied to representative nonlinear RMF parameterization sets to investigate the model dependence of baryon number fluctuations over a wide range of temperatures and baryon chemical potentials. All the considered RMF parameterizations reproduce the overall qualitative beam-energy dependence of the cumulant ratios. The observed skewness and kurtosis within the RMF models satisfy the experimental values. Specifically, the FSU-family parameterizations exhibit relatively small deviations from the measured heavy-ion observables i.e. cumulant ratios.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.09033",
+        "published": "2026-11-06",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Wei‐jie Fu",
+        "title": "Ripples of the QCD Critical Point",
+        "abstract": "We investigate the impact of a critical end point (CEP) on the experimentally accessible baryon number fluctuations of different orders. By now, its potential location has been constrained fairly accurately within first principles functional QCD, together with the location of the chiral crossover line and further thermodynamic observables. This information is incorporated in an advanced QCD-assisted low energy effective theory which is used for the computation of baryon number fluctuations at the chemical freeze-out. This computation also takes care of global baryon number conservation at larger density, where the system changes from grand-canonical to canonical statistics. We observe a prominent peak structure, whose amplitude depends on the location of the CEP, while its position is more sensitive to the location of the freeze-out curve. Our results provide guidance for future low energy heavy-ion experiments.",
+        "venue": "arXiv (Cornell University)",
+        "link": "https://doi.org/10.48550/arxiv.2308.15508",
+        "published": "2023-08-29",
         "is_arxiv": true
       }
     ],
