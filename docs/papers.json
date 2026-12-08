@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-07T00:28:44.974548+00:00",
+  "generated_at_utc": "2026-12-08T00:26:38.525644+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30707,
+  "total_papers": 30715,
   "categories": {
     "LLM": [
       {
@@ -15,6 +15,15 @@
         "link": "https://doi.org/10.1145/3845814.3850063",
         "published": "2027-04-10",
         "is_arxiv": false
+      },
+      {
+        "first_author": "Glenn Grant Richards",
+        "title": "Scaling Parallel Spiking Language Models on WikiText-2: Benchmarking StateLeaky and Two Higher-Order Extensions",
+        "abstract": "Spiking neural networks (SNNs) promise sparse, event-driven computation, but training them on language has been limited by sequential backpropagation through time. StateLeaky, a reset-free leaky integrate-and-fire layer that trains as a parallel convolution, removes this bottleneck. We benchmark it on WikiText-2 against parameter-matched Transformer and GRU baselines, and we add two parallelizable extensions: ComplexStateLeaky, which uses oscillatory complex eigenvalues, and SecondOrderStateLeaky, which cascades two leaky filters and reads out both states. A grid of 109 runs covers three model sizes (1.9M to 17.5M parameters), five context lengths (128 to 2048), and two ablations under an identical 40M-token budget. At the small scale, StateLeaky trails the GRU by 49 test perplexity points and the Transformer by about 2 points at context 512, but it degrades by 7% from context 128 to 2048 while the Transformer degrades by 50%. Neither extension improved on StateLeaky. The dual-state readout was the best second-order design, and zero-frequency initialization restored StateLeaky-level quality for the complex model. Estimated energy per token is 13% to 18% below the Transformer, mostly because the sequence mixer is cheaper, not because of spike sparsity. Models were still improving when the budget ended, so all findings are fixed-budget comparisons rather than converged results.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.06446v1",
+        "published": "2026-12-03T19:17:23Z",
+        "is_arxiv": true
       },
       {
         "first_author": "Wangcheng Tao",
@@ -113,6 +122,15 @@
         "venue": "arXiv",
         "link": "https://arxiv.org/abs/2611.26419v1",
         "published": "2026-11-19T17:02:29Z",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Byeongju Kim",
+        "title": "CECAR: Cache & Expert Co-Aware Routing Accelerates On-Device Inference of MoE LLMs",
+        "abstract": "Despite growing interest in on-device LLM deployment, large-scale Mixture-of-Experts (MoE) models remain impractical on resource-constrained devices, as sparse expert activation still requires all expert weights to be memory-resident. To address this, we identify three key observations for on-device MoE inference: (a) cache hit rates are fundamentally bounded even under Belady's optimal policy; (b) these bounds are insufficient for low-latency on-device inference; and (c) prior cache-aware routing based on binary cache presence can induce routing instability. Based on these insights, we propose CECAR (Cache & Expert Co-Aware Routing), a MoE inference system that jointly considers expert routing and cache management. Unlike prior cache-aware routing methods, CECAR uses an ML-based cache policy to predict the expected reuse distance of each expert and prioritizes routing and execution toward experts with smaller predicted reuse distances. On the Qwen3-30B-A3B model, CECAR achieves 12.5 tokens/s on a consumer-grade GPU with only 16 GB of VRAM, where non-resident experts are fetched from SSD, delivering a 4.5x speedup over conventional MoE inference and exceeding the decode speed of baselines that keep the entire model fully resident in DRAM. Code is available at https://github.com/hoonki2002/CECAR.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.20119",
+        "published": "2026-11-15",
         "is_arxiv": true
       },
       {
@@ -20127,6 +20145,15 @@
         "abstract": "Eye-based emotion recognition enables eyewear devices to perceive users' emotional states and support emotion-aware interaction. However, deploying such functionality on their resource-limited embedded hardware remains challenging. Time-to-first-spike (TTFS)-coded spiking neural networks (SNNs) offer a promising solution due to their extremely sparse and energy-efficient computation, where each neuron emits at most one binary spike. While prior works have primarily focused on improving TTFS SNN training algorithms, the role of network architecture has been largely overlooked. This is particularly critical, as spike timing in TTFS SNNs is tightly coupled with architectural design, and eye-based emotion recognition requires compact yet highly efficient networks. In this paper, we propose TNAS-ER, the first neural architecture search (NAS) framework tailored to TTFS SNNs for eye-based emotion recognition. TNAS-ER presents a novel ANN-assisted search strategy that leverages a ReLU-based ANN counterpart to guide architecture optimization and stabilize training of the TTFS SNN. TNAS-ER employs an evolutionary algorithm, with weighted and unweighted average recall jointly defined as fitness objectives for emotion recognition. Extensive experiments demonstrate that TNAS-ER achieves high recognition performance with significantly improved efficiency. Furthermore, we evaluate TNAS-ER on neuromorphic hardware, confirming its superior energy efficiency and strong potential for real-world applications.",
         "venue": "ACM International Conference on Multimedia (ACM MM)",
         "link": "https://doi.org/10.1145/3767308.3835971",
+        "published": "2026-11-09",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Hang Yu",
+        "title": "Dual-ion-channel synaptic transistor with weight fusion of distinct relaxation for boosted reservoir computing",
+        "abstract": "Inspired by the synergistic Na + /K + flux regulation intrinsic to glutamatergic synapses, we present a monolithic dual-ion-channel synaptic transistor in which a biodegradable α -cellulose ionic gel selectively doped with spatially separated Na + and K + ions is conformally interfaced with a defect-engineered ITZO channel, thereby reproducing complementary short- and long-term plasticity within a single device footprint. By dynamically alternating the stimulated gates while modulating pulse width and frequency, the device leverages Na + -mediated slow weight updates and long-term potentiation for low-frame-rate visual persistence, and K + -mediated rapid weight updates and short-term facilitation for high-pass temporal filtering, thus enabling functional switching with enhanced real-time processing capability. We demonstrate an ‘ion-fusion’ readout scheme that coalesces the Na + - and K + -modulated reservoir states, which can enrich the feature representation by adaptively weighting and fusing the distinct relaxation dynamics of the two ions. In fingerprint classification, the fused-state convolutional neural network attained the highest mean accuracy across the training, validation, and test partitions, reaching 99.552 ± 0.321% on the training set over five random seeds. This work demonstrates that this fusion strategy significantly enhances classification discriminability, affording a scalable hardware paradigm for real-time neuromorphic computation.",
+        "venue": "Journal of Physics D Applied Physics",
+        "link": "https://doi.org/10.1088/1361-6463/aeb9f6",
         "published": "2026-11-09",
         "is_arxiv": false
       },
@@ -51178,6 +51205,15 @@
     ],
     "Learning Rules & STDP": [
       {
+        "first_author": "Sunkalp Chandra",
+        "title": "NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks",
+        "abstract": "A key problem in neuroscience is understanding how cognitive function emerges from the dynamics of neural circuits. While classical Spiking Neural Networks (SNNs) provide a viable, biologically-based template for modeling these dynamics, their value can emerge only through comparisons to experimental data. Here, we present NeuroLoom, an open-source, customizable framework to design, validate, and analyze models of cortical microcircuits against experimental data. NeuroLoom provides a complete end-to-end workflow that incorporates a model library of standard neurons and synapses and programmatic access to the Allen Brain Observatory experimental recordings through the AllenSDK, making it simple to construct, fit, and analyze model microcircuits. We demonstrate the capabilities of the framework through a pilot experiment in which a cortical microcircuit model of adaptive exponential integrate-and-fire (AdEx) neurons is constrained and validated against in-vivo electrophysiology recordings from the mouse visual cortex. The framework additionally contains runnable examples of important cortical phenomena, including models of synaptic plasticity, cognitive performance, and neuromodulation, making NeuroLoom a step towards building stronger, verifiable models of the brain, and is an extensible, interpretable framework to facilitate advancing interdisciplinary research.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.06896v1",
+        "published": "2026-12-04T05:33:03Z",
+        "is_arxiv": true
+      },
+      {
         "first_author": "Willian Soares Girão",
         "title": "Learning in spiking neural networks with a calcium-based Hebbian rule for spike-timing-dependent plasticity *",
         "abstract": "Understanding how biological neural networks are shaped via local plasticity mechanisms can lead to self-adaptive information processing systems based on mixed-signal full-custom CMOS chips, which promise to mitigate some of the current roadblocks in edge computing systems. While biology makes use of spikes to seamlessly use both spike timing and mean firing rate to modulate synaptic strength, most models focus on one of the two. In this work, we present a Hebbian local learning rule that models synaptic modification as a function of calcium traces tracking neuronal activity. We show how the rule reproduces results from spike time and spike rate protocols from neuroscientific studies. Moreover, we use the model to train spiking neural networks on MNIST digit recognition to show and explain what sort of mechanisms are needed to learn real-world patterns. We show how our model is sensitive to correlated spiking activity and how this enables it to modulate the learning rate in synapses without altering either the mean firing rate of the neurons or the hyperparameters of the learning rule. To the best of our knowledge, this is the first work that showcases how spike timing and rate can be complementary in their role of shaping the connectivity of spiking neural networks.",
@@ -75468,6 +75504,15 @@
     ],
     "Autonomous Navigation": [
       {
+        "first_author": "Ole Christian Sylte",
+        "title": "Representational drift in hippocampal CA1 is geometrically preserved",
+        "abstract": "The phenomenon of representational drift (i.e., changing neuronal tuning despite consistent behaviour), is a fundamental paradox in neuroscience that raises the question how stable behaviour can emerge from unstable neural representations. Place cells in CA1 of the hippocampus are crucial for spatial navigation and memories 1 but show gradual changes in their preferred firing location over time when exposed to the same environment 2–9. This drift occurs even though the animal maintains the ability to navigate and to perform spatial tasks, suggesting a complex relationship between neural activity and behaviour. Here, we show that while the spatial tuning functions of individual CA1 neurons drift over time, stable space coding prevails at the level of population geometry. Representational drift is not random but can be described as a translation and rotation in population state space, which preserves the internal geometry of population activity over time. Compensating for the coordinated translation and rotation allows for drift correction and recovery of spatial tuning on future days. These results point to stable hippocampal space tuning at the level of population activity.",
+        "venue": "Nature Communications",
+        "link": "https://doi.org/10.1038/s41467-026-80046-1",
+        "published": "2026-12-06",
+        "is_arxiv": false
+      },
+      {
         "first_author": "John Minnick",
         "title": "Sensorimotor behavior from an untrained brain-and-nerve-cord connectome",
         "abstract": "Connectomes now map the neurons and synapses of an adult fly's brain and nerve cord, but how much of behaviour follows from the wiring is unknown. Here we turn one such connectome into a spiking network of 172,433 neurons with a published brain model's untuned parameters, and run it alone and inside a simulated body. Two fixed rules join them: odours and looming objects drive sensory neurons, and motor neurons move the legs. Alone, the network passes a signal to the motor neurons it is known to drive when the pathway supplies about 2% or more of their input. In the body, the fly navigates around obstacles to 95% of the odour sources. A rewiring that keeps each neuron's connection counts and signs reaches 18%, and the fly's leg commands replayed with the senses off reach almost none, so navigation needs the measured wiring and sensory feedback. Dopamine-gated weakening of the mushroom body's output synapses turns approach to an odour into avoidance, which requires the pairing and is odour-specific once one olfactory synapse class is scaled. An untrained connectome thus supports a behaviour and its learned reversal, and the pathways it cannot drive mark what the diagram leaves out.",
@@ -81881,6 +81926,15 @@
       }
     ],
     "Medical Diagnosis": [
+      {
+        "first_author": "Malte Klemmt",
+        "title": "Virtual reality in communication training: Comparison of two scenarios for delivering bad news from the perspective of medical students and educators in Germany",
+        "abstract": "Aim of the study: Delivering bad news is a challenging but essential clinical skill. This study aimed to evaluate the usability, feasibility, and satisfaction with virtual reality (VR) scenarios for communication training and compare two different approaches from the perspectives of students and educators in Germany. Methods: Using a cross-sectional design, 63 medical students and 15 educators from two German universities tested VR scenarios simulating the delivery of bad news. One university tested the NURSE framework and one university the SPIKES protocol. Participants completed guided and non-guided interactions with virtual avatars then rated usability, feasibility and satisfaction via online surveys. Open-ended questions were analyzed qualitatively. Non-parametric Mann-Whitney U tests were used to compare scenarios. Results: Students reported high mean usability (76.0/100) and feasibility (83.1/100) scores, with educators reporting slightly lower scores (usability=71.0/100, feasibility=78.0/100). Satisfaction ratings were positive for both groups. No significant differences were found between the two scenarios at the two universities. Qualitative feedback highlighted immersive, realistic avatars and scenario design as strengths, while minor technical issues and occasional artificiality of conversations were noted. Students and educators perceived VR as a useful supplement to conventional training. Conclusion: VR is a feasible, usable, and well-received tool for communication training in medical education. Both scenarios were positively evaluated. VR offers a safe, immersive environment to practice delivering bad news, supporting skill development and learner engagement, especially when combined with structured guidance and iterative refinement.",
+        "venue": "GMS journal for medical education",
+        "link": "https://doi.org/10.3205/zma001892",
+        "published": "2026-11-16",
+        "is_arxiv": false
+      },
       {
         "first_author": "Guolin Huang",
         "title": "SurvAgent: Hierarchical CoT-Enhanced Case Banking and Dichotomy-Based Multi-Agent System for Multimodal Survival Prediction",
@@ -95174,6 +95228,15 @@
     ],
     "Reinforcement Learning": [
       {
+        "first_author": "Reinier Willem Vos",
+        "title": "Spiking neural network initialization for scale-invariant stabilization at any spike rate",
+        "abstract": "Parameter initialization shapes training dynamics, convergence, and performance in neural networks. In spiking neural networks (SNNs), analytical initialization is complicated by three additional mechanisms -- binary spike outputs, temporal recurrence (leak), and reset-induced drops in membrane potential -- which together suppress activity propagation known as spike-rate collapse: (1) over time, where recurrence and reset reduce individual neurons' firing rate, and (2) across depth, where deficits in upstream activity compromise downstream layers. Prior initialization methods address only subsets of these challenges. We derive closed-form weight and bias distributions that jointly account for temporal recurrence, refractory reset, and signal propagation across depth. Our Closed-Form Stable (CFS) method is data-agnostic: it requires only the architecture and neuron hyperparameters. Our derivation centers around a bias correction that holds each neuron at any target spike rate, jointly stationary across time and depth and scale-invariant in width. In controlled 30-layer simulations, it attains the target rate at neuron-specific level, unlike the alternatives tested. Beyond simulation, we evaluate empirical settings where the ideal task-specific spike rate is assumed unknown. To provide a principled default, we adopt the maximum-entropy rate of a Bernoulli neuron ($ p = 0.5 $), which counteracts dead ($ p \\approx 0 $) and saturated ($ p \\approx 1 $) neurons. Without per-paradigm tuning, this default ranks first across time-series classification, neuromorphic classification, and continuous-control reinforcement learning.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.07709v1",
+        "published": "2026-12-04T15:55:24Z",
+        "is_arxiv": true
+      },
+      {
         "first_author": "Vasileios Kouvakis",
         "title": "Liquid Reinforcement Learning-Based Beamtracking in RIS-empowered Wireless Networks",
         "abstract": "The temporal, non-stationary nature of mobile wireless channels, constrained by energy and latency requirements RIS controllers, constitute a paradigm shift from conventional artificial neural networks towards brain-inspired models that natively process time-varying signals. In this paper, we leverage liquid neural networks (LNNs) and spiking neural networks (SNNs) to establish a reinforcement learning (RL) framework that performs predictive beam tracking of reconfigurable intelligent surfaces (RISs) in dynamic wireless environments. The proposed framework formulates RIS phase adaptation as onestep-ahead predictive control, in which the actor observes only the recent trajectory of a mobile user and is scored at the position the user reaches next. A systematic and fair evaluation methodology is established based on ray-tracing end-to-end simulation of a dynamic urban environment. The comparative analysis isolates the impact of LNN, SNN and conventional artificial neural network (ANN) actors under identical environments, critics, and training algorithms. The results reveal that the discrete spiking behavior of SNNs and the feed-forward ANN baseline fall short of the continuous-time dynamics of LNNs, which consistently achieve higher coverage robustness in combination with higher data rate compared to their SNN and ANN counterparts.",
@@ -104167,6 +104230,15 @@
       }
     ],
     "Multimodal Learning": [
+      {
+        "first_author": "Fei Bi",
+        "title": "Artificial intelligence-based cyber-resilient architecture of wearable fitness and sports performance monitoring under adversarial sensor attacks",
+        "abstract": "Artificial intelligence (AI)-enabled wearable systems provide continuous activity, physiological, and sports-performance monitoring; however, their increasing dependence on connected sensors, wireless communication, edge computing, and learned decision models introduces vulnerabilities to sensor spoofing, data tampering, poisoning, unauthorized access, communication disruption, and adversarial manipulation. This study proposes a cyber-resilient edge–cloud AI architecture for wearable fitness and sports monitoring in which security is incorporated into the sensing-to-decision pipeline rather than treated as an external network-level component. A reproducible adversarial threat-modelling procedure is further introduced in which malicious samples are generated only after participant-level partitioning, preventing leakage between clean and attacked observations. The threat model covers sensor spoofing, data tampering, replay, packet-loss/denial-of-service, training-data poisoning, unauthorized access, and gradient-based FGSM and PGD adversarial perturbations. The framework is evaluated on the PAMAP2 multimodal wearable dataset and the real-world WISDM activity dataset using subject-independent validation. Activity-recognition accuracy reaches 96.8% on PAMAP2 and 95.9% on WISDM, compared with 93.4% and 92.1%, respectively, for the reported baseline. For cyber-threat detection, the framework achieves 97.1% overall accuracy, 0.97 precision, 0.97 recall, and 0.97 F1-score, with a false-positive rate of 0.02 and approximately 24 ms detection latency. The hybrid edge–cloud configuration reduces mean processing latency from 128 ms for cloud-only processing to 87 ms, corresponding to an approximately 32% reduction, while maintaining scalability beyond edge-only execution. Under severe simulated tampering at 70% data integrity, activity accuracy remains 93.8% and threat detection 95.2%, with only a 2.5% performance reduction.",
+        "venue": "Scientific Reports",
+        "link": "https://doi.org/10.1038/s41598-026-81293-4",
+        "published": "2026-11-19",
+        "is_arxiv": false
+      },
       {
         "first_author": "Zhuyan Yin",
         "title": "Cross-modal evidence conflict fusion for smart grid intrusion detection",
@@ -121459,17 +121531,6 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Vid Semantic-Enriched Paradigm": [
-      {
-        "first_author": "Jingqian Wu",
-        "title": "Semantic-E2VID: A semantic-enriched paradigm for event-to-video reconstruction",
-        "abstract": "",
-        "venue": "Pattern Recognition",
-        "link": "https://doi.org/10.1016/j.patcog.2026.115291",
-        "published": "2026-11-07",
-        "is_arxiv": false
-      }
-    ],
     "Topic: Sensing-Aware Polarity Coding": [
       {
         "first_author": "Yaya Etiabi",
@@ -123521,6 +123582,17 @@
         "link": "https://arxiv.org/abs/2611.13043v2",
         "published": "2026-11-09T12:12:20Z",
         "is_arxiv": true
+      }
+    ],
+    "Topic: Vid Semantic-Enriched Paradigm": [
+      {
+        "first_author": "Jingqian Wu",
+        "title": "Semantic-E2VID: A semantic-enriched paradigm for event-to-video reconstruction",
+        "abstract": "",
+        "venue": "Pattern Recognition",
+        "link": "https://doi.org/10.1016/j.patcog.2026.115291",
+        "published": "2026-11-07",
+        "is_arxiv": false
       }
     ],
     "Topic: Mental Lexicon": [
