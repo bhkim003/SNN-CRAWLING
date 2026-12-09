@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-08T00:26:38.525644+00:00",
+  "generated_at_utc": "2026-12-09T00:26:04.933482+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30715,
+  "total_papers": 30725,
   "categories": {
     "LLM": [
       {
@@ -15,6 +15,24 @@
         "link": "https://doi.org/10.1145/3845814.3850063",
         "published": "2027-04-10",
         "is_arxiv": false
+      },
+      {
+        "first_author": "Xiaoli Liu",
+        "title": "SpikeWAM: Spike-Based World Action Model",
+        "abstract": "World action models (WAMs) connect future prediction with action generation, but dense computation limits their deployment on resource-constrained platforms. Spiking Neural Networks (SNNs) offer an energy-efficient alternative through sparse, spike-driven computation. To support embodied intelligence on edge devices, we propose SpikeWAM, the first SNN-based WAM, to our knowledge. Its shared Spiking Diffusion Transformer (SpikingDiT) combines bidirectional spiking attention and continuous readouts to jointly generate continuous actions and predict future visual latents. We introduce Flow-Parametric LIF (FP-LIF) neurons that adapt membrane retention and firing thresholds to flow time. Future visual supervision further improves policy learning. Experiments on robotic control benchmarks demonstrate that SpikeWAM significantly reduces energy consumption and computational cost while maintaining competitive performance. Humanoid simulations further show successful arm raising, walking, jogging, and basic dancing, demonstrating SpikeWAM's potential for coordinated whole-body control.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.09558v1",
+        "published": "2026-12-06T09:38:43Z",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Ram Subramanian Iyer",
+        "title": "LIME: LIF Compression and Micro-architecture Design for Efficient SNN-Chiplet Deployment",
+        "abstract": "As Spiking Neural Networks (SNNs) scale to handle complex tasks, their escalating parameter and compute demands necessitate chiplet-based implementations. However, chiplet-based SNN deployment incurs two distinct challenges attributed to the leaky-integrate-and-fire (LIF) activation: 1) substantial memory requirements for membrane state storage across timesteps, 2) inter-chiplet communication entailed during membrane state updates. Prior SNN optimizations largely target monolithic hardware, overlooking algorithm-chiplet co-design. Chiplet research is centered around artificial neural network (ANN) implementations and dataflow optimizations, neglecting the SNN-specific LIF storage and communication overhead. To this end, we propose LIME, a chiplet-aware LIF compression and architecture optimization framework that minimizes membrane state memory and inter-chiplet communications for LIF operations. LIME exploits spatial redundancy of neuron membrane states to achieve extreme compression with negligible accuracy loss. A complementary chiplet micro-architecture integrates a CoDec module to compress and decompress membrane states at runtime, reducing LIF memory requirements and inter-chiplet traffic. Experimental results show that our method matches or outperforms the accuracy of uncompressed models and prior state-of-the-art approaches while surpassing them in memory footprint and communication latency reduction. On the spike-driven transformer with Imagenet-100 dataset, LIME achieves 32X lower membrane state memory and a 3X higher area-efficiency (TOPS/mm^2), at 0.24\\% higher accuracy compared to the baseline without LIME optimization.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.08612v1",
+        "published": "2026-12-05T06:10:54Z",
+        "is_arxiv": true
       },
       {
         "first_author": "Glenn Grant Richards",
@@ -20041,6 +20059,24 @@
         "is_arxiv": true
       },
       {
+        "first_author": "Ioannis Kaskampas",
+        "title": "Spike-FL: Open-Source Federated Learning Framework for Spiking Neural Networks",
+        "abstract": "We introduce Spike-FL, a Federated Learning (FL) framework for Spiking Neural Networks (SNNs), the fundamental computational model underlying neuromorphic computing. Spike-FL enables multiple entities performing a neuromorphic task to collaboratively train a shared model without exchanging their local data. By leveraging data distributed across entities, FL effectively exploits a larger and more diverse dataset, potentially improving model generalization while preserving local data privacy. Spike-FL supports the major FL architectures, including centralized, hierarchical, asynchronous, heterogeneous, and vertical FL, as well as all feasible combinations thereof. It accommodates both Independent and Identically Distributed (IID) and non-IID data distributions, enabling the evaluation of FL under diverse data-partitioning scenarios. It integrates three widely used SNN frameworks, namely snnTorch, Lava/SLAYER, and Brian 2, and supports the three main SNN training approaches, namely surrogate-gradient backpropagation, Artificial Neural Network (ANN)-to-SNN conversion, and Spike-Timing-Dependent Plasticity (STDP). This broad range of configurations provides a comprehensive entry point for exploring SNN-based FL within a single framework. Users can configure and launch an FL experiment through a single command-line instruction, using a set of flags to specify the FL architecture and associated parameters. Spike-FL is released as open-source software and is available at https://github.com/iKaskampas/Spike-FL. The repository also includes several SNN models trained on neuromorphic datasets, achieving competitive accuracy and providing reference baselines for evaluating the performance of FL experiments.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.08151v1",
+        "published": "2026-12-01T15:15:51Z",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Jiaxiong Li",
+        "title": "Halide Perovskite Operation in Resistive Switching Memories, Artificial Synapses, and Neurons for Neuromorphic Computing",
+        "abstract": "Metal halide perovskites have recently emerged as promising mixed ionic-electronic conductors in resistive switching memory elements, such as artificial synapses and neurons for brain-inspired (neuromorphic) computing. However, the underlying operation mechanisms remain elusive or disputed in the research community. This review discusses recent developments relying on metal halide perovskites in resistive switching memories, artificial synapses, and neurons, addressing the underlying operation mechanisms, methodologies to monitor and model them, as well as challenges for new-generation memories, while outlining opportunities for their application in neuromorphic technologies.",
+        "venue": "Chemical Reviews",
+        "link": "https://doi.org/10.1021/acs.chemrev.6c00133",
+        "published": "2026-11-30",
+        "is_arxiv": false
+      },
+      {
         "first_author": "Dongwhi Kim",
         "title": "FLASCHE: A Feedforward Location Activated Spike-based Computational-CAM Hardening Edge-processor Using Hierarchical Feature Extraction for Rapid On-Chip Learning and Inference",
         "abstract": "In this paper, we introduce a memory centric learning algorithm suitable for edge devices. In particular, an advanced spike location dependent plasticity(SLDP) algorithm suitable for hardware implementation, FLASCHE, is developed to utilize Content-Addressable Memory(CAM) in a scalable fashion. The algorithm avoids the use of multiplication. Instead, it relies on hardware-friendly pattern matching, counting, summation, and sorting. The algorithm is developed on MNIST dataset, where inputs are 8 bit values. We employ a hybrid input processing data structure where 8 bits of input are used to form convolution filters, while the learning mechanism is based on a subarray of 1 bit spike representations for a pixel location. This hybrid structure enables a compact CAM structure and allows scaling to larger images. On an MNIST dataset, we achieved 97.97% accuracy for software simulation, which could also be achieved in hardware without loss of accuracy. As a proof of concept, we programmed a scaled down learning/inferencing model for a Digits dataset based on our architecture on an FPGA to demonstrate 99.33% accuracy with core learning and inference computation times of 6.9 ms for a 1500 training image dataset and 7.5 $μ$s/image respectively, at a 50 MHz clock rate. Our architecture demonstrates that the algorithm can be applied to fields where low-power, rapid on-device learning is required.",
@@ -20057,6 +20093,15 @@
         "link": "https://doi.org/10.5281/zenodo.24659393",
         "published": "2026-11-29",
         "is_arxiv": false
+      },
+      {
+        "first_author": "Fatemeh Shirinzadeh",
+        "title": "EDICT: Event-Driven RRAM-CIM for Reliable Binarized Temporal Spiking Network Inference",
+        "abstract": "Time-to-first-spike (TTFS) spiking neural networks offer sparse computation, but translating this sparsity into hardware efficiency requires event-driven execution. This paper presents EDICT, an event-driven RRAM compute-in-memory (CIM) architecture for binarized temporal spiking neural networks. Binary synaptic weights are stored as differential RRAM conductance pairs, while CMOS logic performs membrane updates, threshold comparison, spike scheduling, and output decoding. Crossbar rows are activated only when valid presynaptic spike events occur, reducing unnecessary crossbar evaluations and peripheral activity. For a 784-600-10 BS4NN network evaluated on MNIST, activity-scaled NeuroSim estimates indicate latency and energy reductions of 3.94 and 3.89, respectively, compared with conventional time-stepped CIM execution using the same mapped layers. The selected configuration reports 99.96% classification accuracy, an estimated compute-engine energy of 372.9 nJ per inference, and a latency of 0.453 ms. Its estimated average power is 0.823 mW, compared with the reported 57.0 mW of the FPGA BS4NN core.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.08117v1",
+        "published": "2026-11-27T08:11:31Z",
+        "is_arxiv": true
       },
       {
         "first_author": "Jiaxuan Chen",
@@ -51214,6 +51259,15 @@
         "is_arxiv": true
       },
       {
+        "first_author": "Md. Danesh",
+        "title": "How the shape of the STDP window lets one neuron learn repeating spike patterns",
+        "abstract": "A leaky integrate-and-fire neuron with spike-timing-dependent plasticity (STDP) learns to detect a spike pattern that repeats at random times in Poisson activity of equal rate, and its latency moves to the pattern onset. Earlier work found its operating point by search. Here we derive it, and we show that the shape of the STDP window decides how the detector behaves. A trained detector integrates a stretch $t^*=τ_m\\ln[ρ/(ρ-1)]$ of the pattern, where $ρ$ is the pattern's drive relative to threshold; this matches simulations to a median of 8% and reproduces the window found before by exhaustive search. The latency drifts because the window potentiates inputs over a growth zone $G$ longer than $t^*$. A window whose potentiation turns into depression for inputs that lead the spike by more than a few milliseconds, as measured in hippocampal slices, makes the slack $G-t^*$ small, and this slack decides both whether the neuron learns and how far its latency still creeps. STDP prunes a detector to the minimal set of inputs that reaches threshold, and we derive the margin it keeps. Post-before-pre depression shrinks this margin five-fold, so that one missing input spike silences the detector. A short potentiating lobe on the post-before-pre side, about a millisecond wide, keeps spare inputs and makes the detector tolerate missing spikes without harming learning. The profile we propose thus has three features, each found in some synapses: pre-before-post potentiation that turns to depression, no post-before-pre depression, and a short post-before-pre potentiating lobe. Facing many patterns, a fixed depression per output spike makes the neuron selective and sets a capacity of about $W(t^*)/|w_{\\rm out}|$ patterns, independent of how many are presented; simulations follow this scaling at half its value, up to eight patterns per neuron with no false alarms.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2612.04176",
+        "published": "2026-12-02",
+        "is_arxiv": true
+      },
+      {
         "first_author": "Willian Soares Girão",
         "title": "Learning in spiking neural networks with a calcium-based Hebbian rule for spike-timing-dependent plasticity *",
         "abstract": "Understanding how biological neural networks are shaped via local plasticity mechanisms can lead to self-adaptive information processing systems based on mixed-signal full-custom CMOS chips, which promise to mitigate some of the current roadblocks in edge computing systems. While biology makes use of spikes to seamlessly use both spike timing and mean firing rate to modulate synaptic strength, most models focus on one of the two. In this work, we present a Hebbian local learning rule that models synaptic modification as a function of calcium traces tracking neuronal activity. We show how the rule reproduces results from spike time and spike rate protocols from neuroscientific studies. Moreover, we use the model to train spiking neural networks on MNIST digit recognition to show and explain what sort of mechanisms are needed to learn real-world patterns. We show how our model is sensitive to correlated spiking activity and how this enables it to modulate the learning rate in synapses without altering either the mean firing rate of the neurons or the hyperparameters of the learning rule. To the best of our knowledge, this is the first work that showcases how spike timing and rate can be complementary in their role of shaping the connectivity of spiking neural networks.",
@@ -75506,7 +75560,7 @@
       {
         "first_author": "Ole Christian Sylte",
         "title": "Representational drift in hippocampal CA1 is geometrically preserved",
-        "abstract": "The phenomenon of representational drift (i.e., changing neuronal tuning despite consistent behaviour), is a fundamental paradox in neuroscience that raises the question how stable behaviour can emerge from unstable neural representations. Place cells in CA1 of the hippocampus are crucial for spatial navigation and memories 1 but show gradual changes in their preferred firing location over time when exposed to the same environment 2–9. This drift occurs even though the animal maintains the ability to navigate and to perform spatial tasks, suggesting a complex relationship between neural activity and behaviour. Here, we show that while the spatial tuning functions of individual CA1 neurons drift over time, stable space coding prevails at the level of population geometry. Representational drift is not random but can be described as a translation and rotation in population state space, which preserves the internal geometry of population activity over time. Compensating for the coordinated translation and rotation allows for drift correction and recovery of spatial tuning on future days. These results point to stable hippocampal space tuning at the level of population activity.",
+        "abstract": "The phenomenon of representational drift (i.e., changing neuronal tuning despite consistent behaviour), is a fundamental paradox in neuroscience that raises the question how stable behaviour can emerge from unstable neural representations. Place cells in CA1 of the hippocampus are crucial for spatial navigation and memories1 but show gradual changes in their preferred firing location over time when exposed to the same environment2-9. This drift occurs even though the animal maintains the ability to navigate and to perform spatial tasks, suggesting a complex relationship between neural activity and behaviour. Here, we show that while the spatial tuning functions of individual CA1 neurons drift over time, stable space coding prevails at the level of population geometry. Representational drift is not random but can be described as a translation and rotation in population state space, which preserves the internal geometry of population activity over time. Compensating for the coordinated translation and rotation allows for drift correction and recovery of spatial tuning on future days. These results point to stable hippocampal space tuning at the level of population activity.",
         "venue": "Nature Communications",
         "link": "https://doi.org/10.1038/s41467-026-80046-1",
         "published": "2026-12-06",
@@ -103671,6 +103725,15 @@
     ],
     "NLP": [
       {
+        "first_author": "JinHe Lai",
+        "title": "SMCF: Brain-Inspired Spiking Multi-Compartment Fusion for Multimodal Sentiment Analysis",
+        "abstract": "Multimodal Sentiment Analysis (MSA) demands sensitive discernment of subtle emotional expressions across linguistic, acoustic, and visual cues. While dense Artificial Neural Networks (ANNs) dominate MSA benchmarks, their steep computational overhead impedes deployment on energy-constrained edge devices. Spiking Neural Networks (SNNs) offer an event-driven paradigm, yet their affective computing applications remain largely confined to coarse discrete emotion classification. Porting SNNs to sentence-level continuous MSA regression exposes a severe bottleneck: Quantization-Amplified Modality Collapse. Under conventional single-path spiking fusion, dominant lexical representations rapidly saturate shared membrane potentials, quenching subtle acoustic and visual affective cues beneath discontinuous firing thresholds. To address this, we propose SMCF, a brain-inspired Spiking Multi-Compartment Fusion architecture within a hybrid spiking-dense framework. Drawing inductive bias from neocortical pyramidal neurons, SMCF physically routes linguistic, acoustic, and visual streams into segregated apical, basal, and somatic compartments for independent sub-threshold dendritic integration prior to joint somatic spike generation. We pair compartmental fusion with Temporal-Aware Alignment (TA-Align) to synchronize heterogeneous sequences onto unified spike steps and a lightweight continuous GRU state to mitigate temporal attenuation. Experiments on CMU-MOSI, CMU-MOSEI, and CH-SIMS show that SMCF achieves state-of-the-art fine-grained classification accuracy (50.45% Acc-7 on CMU-MOSI and 49.55% Acc-5 on CH-SIMS, with 5-seed averages of 49.48% and 47.48%) alongside competitive continuous regression performance, while requiring only 0.39 mJ in prediction-backend theoretical compute energy (1.15 mJ including memory access).",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.08880v1",
+        "published": "2026-12-05T13:25:23Z",
+        "is_arxiv": true
+      },
+      {
         "first_author": "Abhishek Kumar Mishra",
         "title": "Efficient Aspect Term Extraction using Spiking Neural Network",
         "abstract": "Aspect Term Extraction (ATE) identifies aspect terms in review sentences, a key subtask of sentiment analysis. While most existing approaches use energy-intensive deep neural networks (DNNs) for ATE as sequence labeling, this paper proposes a more energy-efficient alternative using Spiking Neural Networks (SNNs). Using sparse activations and event-driven inferences, SNNs capture temporal dependencies between words, making them suitable for ATE. The proposed architecture, SpikeATE, employs ternary spiking neurons and direct spike training fine-tuned with pseudo-gradients. Evaluated on four benchmark SemEval datasets, SpikeATE achieves performance comparable to state-of-the-art DNNs with significantly lower energy consumption. This highlights the use of SNNs as a practical and sustainable choice for ATE tasks.",
@@ -115232,6 +115295,28 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Nuclear Collisions": [
+      {
+        "first_author": "Jean-François Paquet",
+        "title": "Electromagnetic estimate of the temperature of quark-gluon plasma produced in central ultrarelativistic nuclear collisions",
+        "abstract": "Ultrarelativistic collisions of large nuclei produce a short-lived plasma of deconfined quarks and gluons. Of all the GeV-energy photons detected in these nuclear collisions, only a small number are emitted directly by the quark-gluon plasma. The characteristic near-exponential energy spectrum of these photons is often associated with an effective temperature whose interpretation is complicated by spacetime averaging, Doppler shifts and other factors. We show that the Doppler shift’s effect on the slope of the photon spectrum is generally modest and can either increase or decrease the slope, in contrast to the commonly assumed blue-shifting of the photon spectrum. We make the case that a minimal degree of modelling of quark-gluon plasma expansion provides a reasonable mapping between the slope of the photon energy spectrum and the maximum temperature of the plasma, as long as the slope is extracted at a reasonably high photon energy and thermal photons can be isolated from non-thermal sources. Validating our approach using state-of-the-art numerical calculations of photon production, we highlight the challenges of contamination from non-thermal sources.",
+        "venue": "Physical Review C",
+        "link": "https://doi.org/10.1103/fj5w-lxmy",
+        "published": "2026-12-07",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Higher-Order Interactions": [
+      {
+        "first_author": "Gabriel Marghoti",
+        "title": "Impact of channel dynamics on higher-order interactions of oscillators",
+        "abstract": "Modeling higher-order interactions (HOIs) in nonlinear networks with static topologies is often physically restrictive. We demonstrate that standard 3-body Kuramoto couplings are mathematically equivalent to pairwise connections modulated by latent variables of transmission channels. While standard HOI topologies emerge in the adiabatic limit of these variables, relaxing this constraint reveals that latent channel timescales dictate collective macroscopic states. Specifically, transmission inertia drives bistability for symmetric interaction tensors and anti-phase cluster synchronization for antisymmetric ones. Furthermore, dynamically induced clustering in global topologies emerges as a finite-size effect of the dynamics of the local channels. Ultimately, we show that relying exclusively on static topologies restricts interaction modeling. Integrating latent variables captures the transient inertia and fundamental asymmetry of physical networks, bridging the analytical utility of higher-order functions with the reality of the underlying transmission medium.",
+        "venue": "Physical review. E",
+        "link": "https://doi.org/10.1103/wqqn-z4p4",
+        "published": "2026-12-07",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Qcd Critical Endpoint": [
       {
         "first_author": "Zhibin Li",
@@ -116729,17 +116814,6 @@
         "abstract": "",
         "venue": "The European Physical Journal A",
         "link": "https://doi.org/10.1140/epja/s10050-026-01999-x",
-        "published": "2026-11-19",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Higher-Order Interactions": [
-      {
-        "first_author": "Gabriel Marghoti",
-        "title": "Impact of channel dynamics on higher-order interactions of oscillators",
-        "abstract": "Modeling higher-order interactions (HOIs) in nonlinear networks with static topologies is often physically restrictive. We demonstrate that standard 3-body Kuramoto couplings are mathematically equivalent to pairwise connections modulated by latent variables of transmission channels. While standard HOI topologies emerge in the adiabatic limit of these variables, relaxing this constraint reveals that latent channel timescales dictate collective macroscopic states. Specifically, transmission inertia drives bistability for symmetric interaction tensors and anti-phase cluster synchronization for antisymmetric ones. Furthermore, dynamically induced clustering in global topologies emerges as a finite-size effect of the dynamics of the local channels. Ultimately, we show that relying exclusively on static topologies restricts interaction modeling. Integrating latent variables captures the transient inertia and fundamental asymmetry of physical networks, bridging the analytical utility of higher-order functions with the reality of the underlying transmission medium.",
-        "venue": "Physical review. E",
-        "link": "https://doi.org/10.1103/wqqn-z4p4",
         "published": "2026-11-19",
         "is_arxiv": false
       }
@@ -121520,6 +121594,17 @@
         "is_arxiv": true
       }
     ],
+    "Topic: Code Heavy-Ion Collisions": [
+      {
+        "first_author": "Krishanu Sengupta",
+        "title": "M-SHIVA 1.0: A Relativistic Resistive MHD Code for Heavy-Ion Collisions, with Applications to Momentum Anisotropy and Joule Heating in QGP",
+        "abstract": "We present M-SHIVA 1.0 (Magneto-resistive Solver for Heavy Ions with finite-Volume Algorithms), a (2+1)-dimensional relativistic resistive magnetohydrodynamics code for heavy-ion collisions in Cartesian and boost-invariant Milne coordinates. The present implementation treats inviscid dynamics and employs an implicit-explicit (IMEX) Runge-Kutta scheme for the stiff conductivity-dependent terms, together with complementary primitive-variable recovery procedures and generalized Lagrange multiplier (GLM) divergence cleaning. The code reproduces standard shock-tube, cylindrical-blast-wave and relativistic-rotor benchmarks. We use the framework to investigate the momentum anisotropy and electromagnetic energy transfer in an expanding quark-gluon plasma (QGP). In a controlled elliptic-fireball setup, the electromagnetic field modifies the total momentum anisotropy mainly through its direct contribution to the transverse stress tensor, while the matter anisotropy is only weakly affected. We further separate the electromagnetic work into mechanical Lorentz-force work and irreversible Joule heating. Applications to Au+Au collisions at $\\sqrt{s_{\\rm NN}} = 62.4$ and $200$ GeV and Pb+Pb collisions at $\\sqrt{s_{\\rm NN}} = 2.76$ TeV employ optical-Glauber matter profiles, spectator-generated electromagnetic fields, and a temperature-dependent electrical conductivity motivated by lattice-QCD results. The ratio of Joule heating to expansion cooling is approximately $10^{-14}$-$10^{-11}$ for Pb+Pb collisions at $2.76$ TeV, $10^{-8}$-$10^{-5}$ for Au+Au collisions at $200$ GeV and $10^{-7}$-$10^{-4}$ at $62.4$ GeV, with no appreciable conductivity dependence of the matter or total momentum anisotropy. Resistive heating thus grows by orders of magnitude with decreasing collision energy but remains negligible compared with longitudinal expansion cooling for all systems considered.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.13899",
+        "published": "2026-11-10",
+        "is_arxiv": true
+      }
+    ],
     "Topic: Nonlinear Charge Transport": [
       {
         "first_author": "Jonas Kareem",
@@ -123460,6 +123545,17 @@
         "link": "https://openalex.org/W3081406688",
         "published": "2020-01-01",
         "is_arxiv": false
+      }
+    ],
+    "Topic: Persistent Dendritic Neurons": [
+      {
+        "first_author": "Mingquan Liu",
+        "title": "Spiking World Models with Persistent Dendritic Neurons",
+        "abstract": "Spiking neural network (SNN) world models approach the control performance of artificial neural network (ANN) world models, but they struggle to recall cues from the distant past. Our analysis traces this to two core problems of existing spiking neurons. In the evolution of the state over time, distant inputs leave traces that are too weak, and the times at which inputs occurred are hard to tell apart. In the spike readout, resetting the state at firing overwrites the stored memory. Inspired by the internal neural dynamics of biological dendrites, we propose PD-SWM, an SNN world model based on Persistent Dendritic Neurons (PDNs). Persistent Dendritic Memory (PDM) stores information in damped oscillating channels with diverse retention times and frequencies, and their phases mark when inputs occurred. A Normalized Write Gain (NWG) keeps distant traces strong enough to drive the readout. Stateless Somatic Readout (SSR) integrates the dendritic memory with the current input at every step and fires spikes without resetting the dendrites. On BSuite, Memory Maze and other partially observable benchmarks, PD-SWM surpasses other SNN world models in long-term memory and ANN world models in decisions that depend on long histories, while keeping its control performance. These results show that suitable internal dynamics of spiking neurons give SNN world models long-term memory. Project page: https://wxqnl.github.io/pdswm/",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.08109v1",
+        "published": "2026-11-23T09:39:14Z",
+        "is_arxiv": true
       }
     ],
     "Topic: World Modeling Visual": [
