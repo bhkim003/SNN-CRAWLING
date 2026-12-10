@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-09T00:26:04.933482+00:00",
+  "generated_at_utc": "2026-12-10T00:29:13.655404+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30725,
+  "total_papers": 30734,
   "categories": {
     "LLM": [
       {
@@ -11839,6 +11839,33 @@
       }
     ],
     "Event-based Vision": [
+      {
+        "first_author": "Krishna Kant Singh",
+        "title": "Benchmarking of QUBO Solvers Across Heterogeneous Computing Substrates: Event-based, Classical, and Quantum",
+        "abstract": "Quadratic Unconstrained Binary Optimization (QUBO) can be used to describe a wide range of optimization problems. Quantum annealers are suitable for solving QUBO-formulated problems, however, recent studies have demonstrated that neuromorphic hardware and SNNs have a strong potential for solving QUBO problems as well. Nevertheless, direct and systematic comparison of QUBO solvers across conventional high-performance computing (HPC), neuromorphic computing, and quantum computing paradigms remains an open challenge. In this work, we present a framework that enables to investigate the performance of QUBO solvers across such computing substrates. As an example, we consider the quality of solution for the maximum cut problem across an SNN-based solver running on a conventional HPC cluster using the NEST simulator, a similar solver running on the event-based SpiNNaker2 platform, and quantum annealing on D-Wave Advantage and Advantage2 systems. Our framework consists of six selected datasets that enable to consistently compare the different computing substrates across different graph types of varied size and density. Furthermore, it comprises a multi-site execution workflow that connects to the hardware-specific platform interfaces, using an Apptainer-based software environment for consistent experiment execution. In first results on the selected solvers and hardware platforms, we observe that for large dense graphs, SNN-based solvers may be better suited, while quantum annealers can yield better solutions on smaller sparse graphs. However, for very large dense graphs, the need to use the restricted SRAM resources of the SpiNNaker2 hardware still imposes a limit. In summary, this study provides a common benchmarking methodology for evaluating QUBO solvers across different computing systems. Thereby, it enables to identify and investigate trade-offs between different performance parameters.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.13573v1",
+        "published": "2026-12-08T17:39:31Z",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Lennart P. L. Landsmeer",
+        "title": "Automatic Training and Optimization of Biorealistic Spiking Neural Networks via Exact, Event-Based Gradients",
+        "abstract": "Biorealistic neuron models, aiming to reproduce the broad dynamical repertoire of biological neurons, have the potential to replace the currently broadly used leaky integrate-and-fire (LIF) neurons in artificial spiking neural networks (SNNs). However, state-of-the-art, exact, event-based methods that provide synaptic weight and delay learning do not support arbitrary complex models. Similarly, existing differentiable biorealistic brain simulators do not support synaptic delays. In this work, we introduce a mathematical formulation for exact gradients in SNNs, for arbitrary complex neuron models and including delays or any other neuronal parameter, which integrates within automatic-differentiation frameworks and thereby removes the need for manual derivation of neuron-model gradients. This allows us to run machine-learning (ML) experiments with more biorealistic SNNs, including the polynomial Wilson neuron, the (multicompartmental) Hodgkin-Huxley neuron and the Izhikevich neuron in various behaviour regimes. Initial results using this method on the Yin-Yang dataset and a newly developed dataset suggest that more biorealistic models can outperform LIF neurons in certain circumstances but, also, that LIF neurons perform better than many models in their default configuration. As an example, a feed-forward two-layer (2x20) Hodgkin-Huxley network reaches an accuracy of 99.1-99.6\\% on the Yin-Yang dataset. Finally, we show that, specifically, a standalone double-exponential synapse component can be defined to introduce learnable delays within an existing, unmodified, differentiable brain simulator. Hopefully, this method can thereby serve as a basis for introducing biorealistic models in ML and tunable delays in computational neuroscience.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.13289v1",
+        "published": "2026-12-08T14:37:37Z",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Xingshuo Wen",
+        "title": "From Offline Pretraining to In-Situ Adaptation: Feedback Control Optimizer for Spiking Neural Networks",
+        "abstract": "Biologically inspired spiking neural networks (SNNs), combined with neuromorphic hardware, offer a promising route toward low-power, event-based computation. Trained with local learning rules, SNNs are well suited for online and on-chip learning, as they avoid the global error backpropagation and extensive memory access required by conventional artificial neural networks (ANNs) training. A recently proposed feedback-control optimizer (FCO) showed that SNNs trained with local feedback signals can reach competitive performance on classification tasks. However, its demonstrations were restricted to single-layer networks, and extending the local feedback signal to deeper SNNs with complex neuronal dynamics remains an open problem. In this work, we propose a two-stage pipeline: a recurrent SNN with adaptive neurons is pretrained offline with backpropagation through time (BPTT), and its readout is then adapted on chip with the feedback-control optimizer (FCO). We evaluate the pipeline on event-based temporal benchmarks and assess its compatibility with neuromorphic hardware implementations under low-precision weights and device mismatch. The hybrid pipeline shows strong resilience to both: FCO adaptation recovers most of the accuracy lost to aggressive post-training quantization and keeps accuracy stable across mismatch levels at which the frozen pretrained network degrades strongly, while substantially reducing the variability of accuracy under simulated device mismatch. In a simulated post-deployment scenario, the pipeline further adapts to new data samples absent from training using only a few samples per class. By combining offline-learned temporal representations with local on-chip readout adaptation, the pipeline provides a practical route toward neuromorphic hardware implementation and edge deployment.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.13175v1",
+        "published": "2026-12-08T13:31:52Z",
+        "is_arxiv": true
+      },
       {
         "first_author": "Rayane Rocha",
         "title": "Talk to look: Modulating spiking-based visual attention through keyword spotting on FPGA",
@@ -48530,6 +48557,15 @@
     ],
     "Surrogate Gradient": [
       {
+        "first_author": "Alice S. Dauphin",
+        "title": "Echo learning enables biologically plausible temporal credit assignment",
+        "abstract": "Biologically plausible learning requires temporal credit assignment without backpropagation through time (BPTT). Hamiltonian Echo Learning (HEL) achieves this by running a neural system twice: first, an inference phase then an input-reversed echo phase, and recovers exact BPTT gradients. We identify spatio-temporal sum-separability of the Hamiltonian as the structural condition making HEL's learning rule both spatially and temporally local. We showed its efficiency in practice by training end-to-end a Hopfield-inspired oscillatory RNN with dense, nonlinear recurrent connectivity in which HEL yields a contrastive Hebbian rule with constant memory. This rule matches full BPTT and outperforms e-prop and truncated BPTT on time-series classification and regression. We then relax HEL's Hamiltonian-reversibility constraint which forces unbiological connectivity and activation patterns to derive Echo Learning (EL). EL can be applied to arbitrary smooth dynamics and recovers exact gradients whenever the network satisfies two properties, reversibility and self-adjointness. Both conditions can be enforced by a temporally local homeostatic loss, recovering near-BPTT gradient quality.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2612.01652",
+        "published": "2026-12-01",
+        "is_arxiv": true
+      },
+      {
         "first_author": "Michalis Pagkalos",
         "title": "Decoupling the clocks of learning and computing in spiking neural networks",
         "abstract": "Biological intelligence thrives on minimal power despite its noisy, imperfect components, with neurons that communicate through voltage spikes. Brain-inspired computing seeks to bring such efficiency to real devices, which requires training methods tailored to them. The standard way to train spiking neural networks, backpropagation through time, computes weight updates through every step of a simulated device, so faithful or long simulations can make training costly and unstable. Here we show that spiking networks can learn reliably and efficiently by decoupling the clock of learning from that of computing. Our method, ChronoProp, calculates weight updates from each neuron's spike counts in fixed time bins using its measured input-output function. Compared with backpropagation through time, ChronoProp reaches similar accuracy in image classification, with about 3 times less training time and 20 times less memory at the finest timestep tested, and up to 10 times fewer spikes. On spoken-word benchmarks, ChronoProp is far more accurate than backpropagation through time in recurrent networks at fine timesteps, and with simple, hardware-compatible techniques it approaches the best published models. These networks also tolerate simulated hardware defects and limitations better than those trained with backpropagation through time. Therefore, ChronoProp enables stable and efficient training in simulations close to the continuous time of analog hardware.",
@@ -51249,6 +51285,24 @@
       }
     ],
     "Learning Rules & STDP": [
+      {
+        "first_author": "Julian Rossbroich",
+        "title": "Encoding local error signals by breaking the balance of excitation and inhibition",
+        "abstract": "Learning requires changes in the connections between neurons, known as synaptic plasticity. Powerful learning algorithms in artificial intelligence, such as backpropagation, deliver a specific error signal to each neuron that tells its synapses how to change. How the brain could deliver such targeted signals remains unclear, because classic models of synaptic plasticity rely either on local activity alone or broadly broadcast neuromodulators. Here, we propose that the balance between excitation and inhibition, which normally keeps neuronal activity stable, could carry these signals. Using a computational model, we show that targeted feedback to inhibitory neurons can break this balance in specific neurons or groups of neurons. This mechanism enables learning in multi-layer networks, agrees with established models of synaptic plasticity, and captures key features of inhibitory neuron activity in the amygdala and motor cortex during learning. Our results suggest that excitation/inhibition balance could serve not only stability but also learning.",
+        "venue": "Nature Communications",
+        "link": "https://doi.org/10.1038/s41467-026-79423-7",
+        "published": "2026-12-08",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Francesco Negri",
+        "title": "The synaptic tag as an emergent biophysical state depending on the synaptic actin dynamics and the postsynaptic density",
+        "abstract": "According to the synaptic tagging-and-capture hypothesis, long-term synaptic plasticity requires synapses to establish a synaptic tag, enabling them to capture plasticity-related products synthesized elsewhere in the neuron. The biophysical processes, molecules or properties that implement the tag are, however, unclear. We hypothesize that a mismatch between dendritic spine volume and the size of the postsynaptic density (PSD) inheres the essential characteristics of a synaptic tag. To test this, we developed a computational model that integrates established calcium-dependent synaptic plasticity with the complex biochemical dynamics of the PSD and actin - a key structural protein determining dendritic spine geometry. This model can explain a broad range of experimental findings across diverse synaptic plasticity protocols at the level of individual synapses as well as heterosynaptic plasticity protocols involving two synapses. Furthermore, the model predicts that repeated induction of plasticity within one hour results in a nonlinear accumulation of synaptic changes, reminiscent of the spacing effect observed in psychological studies of learning and memory. Hence, our model offers a concise mechanistic framework for understanding critical synaptic processes and demonstrates the viability of the hypothesis that temporal disparities in structural and biochemical dynamics form a memory trace that could act as a synaptic tag.",
+        "venue": "Communications Biology",
+        "link": "https://doi.org/10.1038/s42003-026-11370-x",
+        "published": "2026-12-08",
+        "is_arxiv": false
+      },
       {
         "first_author": "Sunkalp Chandra",
         "title": "NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks",
@@ -60542,6 +60596,15 @@
     ],
     "Medical & BCI": [
       {
+        "first_author": "Unknown",
+        "title": "Journal of Nano Research",
+        "abstract": "Journal of Nano Research (JNanoR) is a multidisciplinary journal, which publishes high quality scientific and engineering papers on all aspects of research in the area of nanoscience and nanotechnologies and wide practical application of achieved results. \"Journal of Nano Research\" is one of the largest periodicals in the field of nanoscience and nanotechnologies. All papers are peer-reviewed and edited. Authors retain the right to publish an extended and significantly updated version in another periodical. All published materials are archived with PORTICO and CLOCKSS. Note from Nobel Laureate Professor Sir H. W. Kroto who will be in our hearts and memories. As Chemistry and Physics at one borderline and Chemistry and Biology at the other become indistinguishable so crossdisciplinary research is leading to the fascinating “new” overarching field of Nanoscience and Nanotechnology (N&N). Ingenious strategies for the creation of molecules and extended atomic structures with complex exactly-specified infrastructures and function are being developed – basically nanoscale devices that “do things” are now being created. New experimental approaches which focus on how atoms assemble are leading to the production of novel nanostructures and research is focusing on the control of self-assembly processes ie the bottom-up approach to the production of materials with advanced function. This new approach is leading to novel advanced materials with exciting new applications. Fascinating fundamental insights into formation mechanisms are being revealed and nanoscale devices, which parallel devices in standard engineering are now being created. This new journal, Journal of Nano Research, has been born at the ideal moment and is set to become a leading source of N&N research, essentially the “Frontier Chemistry of the 21st Century”. Breakthroughs are presently being realised which are generating a paradigm shift in synthetic chemical assembly techniques. On the horizon are applications ranging from civil engineering to advanced molecular electronics so promising to transform our everyday technology as well as basic economics. Note from the editors: Nanoscience and nanotechnology brought up an unprecedented excitement in the scientific and engineering communities, especially the last decade. The recent revolutionary advances in nanoscale phenomena open exciting, new avenues for research and discovery. The Journal of Nano Research (JNanoR) is a new venue for publishing original work in this ever evolving field. The journal is published by Trans Tech Publishers (Switzerland) and sponsored by the newly founded Society of Nanoscience and Nanotechnology (SNN), an organization that serves the “nano” community worldwide. Nobel Laureate Professor Sir Harold W. Kroto serves as Honorary President of SNN and Honorary Editor-in-Chief for the Journal. The potential contributions of advances in nanoscale phenomena to improving human health created even more excitement by envisioning new biomaterials, devices and techniques for biological detection and remediation. Thus, issues such as synthesis, fabrication and characterization of functional nanomaterials and nanostructures for biomedical applications (molecular recognition, nanotubes, nanowires, nanoparticles, self-assembly, polymer-based nanomaterials, thin films, medical imaging, diagnosis and therapy, etc.) become very important. In recognition of this potential, we dedicated the inaugural issue of the journal to “Nanomaterials for Biological and Biomedical Applications”. All papers in this inaugural issue are invited research papers. The contributions range from synthesis and characterization of nanoparticles and nanostructures to computer science issues in bio nanotechnology being a clear testament of the breadth and interdisciplinary nature of the journal. We would like to encourage you to submit some of your high quality work to this journal in the near future.",
+        "venue": "Journal of nano research",
+        "link": "https://doi.org/10.4028/www.scientific.net/jnanor",
+        "published": "2026-12-08",
+        "is_arxiv": false
+      },
+      {
         "first_author": "Lucas Fonseca Müller",
         "title": "PRISMA 2020 Screening Audit Records and 14-Field Data Extraction Matrix: Approximate Neuromorphic Accelerators for Electrocardiogram Classification",
         "abstract": "Supplementary dataset and full PRISMA 2020 screening audit records for the systematic literature review \"Hardware-Software Co-Design of Approximate Spiking Neural Networks for ECG Classification\" (Preregistration DOI: 10.17605/OSF.IO/UJXGE). Contents of this repository: tabela_extracao_14campos.csv: Standardized 14-field technical extraction matrix and eight-item methodological quality scores (QA1–QA8) for the 85 included primary studies (60 in Axis A: hardware SNNs for ECG; 25 in Axis B: approximate computing applied to SNNs). triagem_etapa1_titulo_resumo.csv: Complete Stage 1 (title and abstract) screening decisions across all 406 deduplicated records, including inter-rater agreement metrics (κ = 0.8761, PABAK = 0.9024). triagem_etapa2_texto_completo.csv: Complete Stage 2 (full-text) eligibility assessments across 113 retrieved articles, documenting all 29 justified exclusions under criteria EC2–EC4. prisma_flow_oficial.pdf: Official PRISMA 2020 flow diagram summarizing record identification, screening, eligibility, and final inclusion (588 → 406 → 120 → 113 → 84 + 1 via snowballing = 85 studies). README_ADENDO_METODOLOGICO.md: Methodological addendum documenting minor operational refinements relative to the preregistered protocol in accordance with PRISMA 2020 Item 24c.",
@@ -60747,15 +60810,6 @@
         "link": "https://arxiv.org/abs/2607.03844v1",
         "published": "2026-07-04T12:23:46Z",
         "is_arxiv": true
-      },
-      {
-        "first_author": "Unknown",
-        "title": "Journal of Nano Research",
-        "abstract": "Journal of Nano Research (JNanoR) is a multidisciplinary journal, which publishes high quality scientific and engineering papers on all aspects of research in the area of nanoscience and nanotechnologies and wide practical application of achieved results. \"Journal of Nano Research\" is one of the largest periodicals in the field of nanoscience and nanotechnologies. All papers are peer-reviewed and edited. Authors retain the right to publish an extended and significantly updated version in another periodical. All published materials are archived with PORTICO and CLOCKSS. Note from Nobel Laureate Professor Sir H. W. Kroto who will be in our hearts and memories. As Chemistry and Physics at one borderline and Chemistry and Biology at the other become indistinguishable so crossdisciplinary research is leading to the fascinating “new” overarching field of Nanoscience and Nanotechnology (N&N). Ingenious strategies for the creation of molecules and extended atomic structures with complex exactly-specified infrastructures and function are being developed – basically nanoscale devices that “do things” are now being created. New experimental approaches which focus on how atoms assemble are leading to the production of novel nanostructures and research is focusing on the control of self-assembly processes ie the bottom-up approach to the production of materials with advanced function. This new approach is leading to novel advanced materials with exciting new applications. Fascinating fundamental insights into formation mechanisms are being revealed and nanoscale devices, which parallel devices in standard engineering are now being created. This new journal, Journal of Nano Research, has been born at the ideal moment and is set to become a leading source of N&N research, essentially the “Frontier Chemistry of the 21st Century”. Breakthroughs are presently being realised which are generating a paradigm shift in synthetic chemical assembly techniques. On the horizon are applications ranging from civil engineering to advanced molecular electronics so promising to transform our everyday technology as well as basic economics. Note from the editors: Nanoscience and nanotechnology brought up an unprecedented excitement in the scientific and engineering communities, especially the last decade. The recent revolutionary advances in nanoscale phenomena open exciting, new avenues for research and discovery. The Journal of Nano Research (JNanoR) is a new venue for publishing original work in this ever evolving field. The journal is published by Trans Tech Publishers (Switzerland) and sponsored by the newly founded Society of Nanoscience and Nanotechnology (SNN), an organization that serves the “nano” community worldwide. Nobel Laureate Professor Sir Harold W. Kroto serves as Honorary President of SNN and Honorary Editor-in-Chief for the Journal. The potential contributions of advances in nanoscale phenomena to improving human health created even more excitement by envisioning new biomaterials, devices and techniques for biological detection and remediation. Thus, issues such as synthesis, fabrication and characterization of functional nanomaterials and nanostructures for biomedical applications (molecular recognition, nanotubes, nanowires, nanoparticles, self-assembly, polymer-based nanomaterials, thin films, medical imaging, diagnosis and therapy, etc.) become very important. In recognition of this potential, we dedicated the inaugural issue of the journal to “Nanomaterials for Biological and Biomedical Applications”. All papers in this inaugural issue are invited research papers. The contributions range from synthesis and characterization of nanoparticles and nanostructures to computer science issues in bio nanotechnology being a clear testament of the breadth and interdisciplinary nature of the journal. We would like to encourage you to submit some of your high quality work to this journal in the near future.",
-        "venue": "Journal of nano research",
-        "link": "https://doi.org/10.4028/www.scientific.net/jnanor",
-        "published": "2026-06-30",
-        "is_arxiv": false
       },
       {
         "first_author": "Ankit Kumar Tenwar",
@@ -96742,6 +96796,15 @@
     ],
     "Continual Learning": [
       {
+        "first_author": "Samrendra Roy",
+        "title": "OPUS: Selective reuse in continual learning of scientific field operators",
+        "abstract": "We introduce OPUS (Operator Primitives for Unified Simulation), a modular unrolled operator library trained sequentially on heterogeneous field pairs. Using source-removal interventions, in which we disable one prior source at a time and refit on identical support fields without target physics labels, we test whether few-example adaptation causally depends on a specific prior source in a sequentially grown seven-task library (V2). Before permanent enrollment of Wave-Gauss, three labeled examples achieve 16.63% mean relative L2 error across 32 paired draws versus 36.49% for scratch training. Across 64 paired draws on the same pre-enrollment checkpoint, the intact library scores 16.80%, disabling the earlier Wave-Layer source raises error by 28.47 percentage points (pp) to 45.27%, and disabling Darcy leaves error nearly unchanged at 16.74% (-0.06 pp). On Acoustic Mazes (24 draws), disabling Acoustic Inclusions raises error from 65.73% to 98.24% (+32.50 pp), whereas disabling Wave-Layer gives 64.38% (-1.36 pp). To map empirical boundaries beyond $32\\times32$ grids, we evaluate two separate higher-resolution architectures (V3 and V4) across multi-physics simulations, global reanalysis, ocean anomalies and ~180k-node unstructured airfoil meshes. At full data, continual and scratch models perform comparably (scratch is marginally lower on four of seven V2 tasks); stored-route replay is exact by construction, whereas re-identification from fresh support can drift; and on unstructured airfoils, frozen learned blocks beat scrambled blocks on velocity at 200 training cases (7.30% versus 8.05%) yet trail a scratch GINO (7.01%) and rank last of four arms at 25 cases. These findings provide controlled evidence of source-specific reuse on related few-example tasks while delineating where frozen reuse trails scratch training.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.39817",
+        "published": "2026-11-29",
+        "is_arxiv": true
+      },
+      {
         "first_author": "Venkatesh Swaminathan",
         "title": "Nociceptive Metaplasticity and Graceful Decay in Spiking Neural Networks: Towards Survival-Driven Continual Learning",
         "abstract": "Version 2 (2026-08-04). Revised to the NLL Universal Paper Format v6. The original text is retained in full; nothing has been deleted. Corrections appear as marked blocks placed at the section that carries the claim, and each one states what the paper said, what the data show, the corrected claim, why it happened, and what still stands. This version adds disclosures; no claim is retracted.The 66.6% elevated learning velocity is shown to be arithmetic — 0.016655 / 0.009999 = 1 + 4 × lability — so no run could have returned another ratio; \"identical across three seeds\" is a re-run of a deterministic system, not a replication; and the asymmetric-protection claim was never measurable, since the decay term moves both pathways by ~0.5% over 50 ticks.The dual-rule mechanism, the Phase B null (40 pain injections, zero weight change), and the pre-retrofit decay rate of 0.0001 all stand. Everything below this line is the original description from version 1. It is retained unchanged for the record. Where it conflicts with the corrections above, the corrections stand. Two framings it repeats have since been withdrawn in full — the Bhaya Quiescence Law and the Buddhi S-Curve. Both are addressed in Maya-Meta P1, now superseded, and in the self-audit of Maya-Meta P2. This paper introduces Maya, a spiking neural network architecture that addresses a core limitation in artificial intelligence — the inability to simultaneously learn new information and retain existing knowledge — by drawing on biological mechanisms of pain signalling and selective memory consolidation. The system implements two concurrent processes on a shared synaptic weight matrix: nociceptive metaplasticity, which uses pain-like signals to accelerate learning on threat-relevant pathways, and Vairagya-governed heterosynaptic decay, which selectively protects high-salience connections while allowing low-salience ones to fade gracefully. Experiments across a four-phase controlled protocol (N=3, fully deterministic across seeds) demonstrate asymmetric synaptic protection, with the fear→trust pathway emerging from zero to 0.191 under pain-induced metaplasticity while the simultaneously active trust→aliveness pathway strengthened independently to 0.497 — both operating on the same weight matrix within the same temporal window, representing a 66.6% increase in learning velocity on threat-relevant pathways. This work is part of the Maya Research Series from Nexus Learning Labs, Bengaluru, India — a thirteen-paper programme implementing the Advaita Vedantic Antahkarana as computational primitives in spiking neural networks — with the Bhaya Quiescence Law (β* ≤ 0.32%) and Buddhi S-Curve Determinism (R²=1.0000) confirmed across the series. Series: Part of the Maya Research Series — 13 papers implementing the Advaita Vedantic Antahkarana as computational primitives in spiking neural networks. Bhaya Quiescence Law (β* ≤ 0.32%) and Buddhi S-Curve Determinism (R²=1.0000) confirmed across all papers. Links: GitHub Repository (private — to request access: email research@nexuslearninglabs.in with subject Code Access Request — Maya-Nexus-Core and your research context) | Full Series Index — venky2099.github.io Nexus Learning Labs, Bengaluru · UDYAM-KR-02-0122422 · BHASKAR IN-0526-9452JSORCID: 0000-0002-3315-7907 · VAIRAGYA_DECAY_RATE = 0.002315 — an ORCID-derived provenance mark, not an experimental parameter. Each paper's disclosure block states whether it reached a result in that paper.Canary: MayaNexusVS2026NLL_Bengaluru",
@@ -115295,6 +115358,28 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Immersive Environments": [
+      {
+        "first_author": "Lucas Joos",
+        "title": "Visual Network Analysis in Immersive Environments: A Survey",
+        "abstract": "The increasing complexity and volume of network data demand effective analysis approaches, with visual exploration proving particularly beneficial. Immersive technologies, such as augmented reality, virtual reality, and large display walls, have enabled the emerging field of immersive analytics, offering new opportunities to enhance user engagement, spatial awareness, and problem-solving. A growing body of work has explored immersive environments for network visualisation, ranging from design studies to fully integrated applications across various domains. Despite these advancements, the field remains fragmented, lacking a clear description of the design space and a structured overview of the aspects that have already been empirically evaluated. To address this gap, we present a survey of visual network analysis in immersive environments, covering 138 publications retrieved through a structured pipeline. We systematically analyse the key aspects that define the design space, investigate their coverage in prior applications (n=87), and review user evaluations (n=59) that provide empirical evidence for essential design-related questions. By synthesising experimental findings and evaluating existing applications, we identify key achievements, highlight research gaps, and offer guidance for the design of future approaches. Additionally, we provide an online resource to explore our results interactively, which will be updated as new developments emerge.",
+        "venue": "ACM Computing Surveys",
+        "link": "https://doi.org/10.1145/3859868",
+        "published": "2026-12-08",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Bar Bar Bar": [
+      {
+        "first_author": "Wen-Nian Liu",
+        "title": "Compactness, mass spectra, and strong stability of singly heavy tetraquarks",
+        "abstract": "We propose a Coulomb-like parameterization in terms of bag radius of the short-range chromo-electric interaction between heavy quarks and strange quarks within the framework of the MIT bag model for hadrons including multiquark systems and re-examine mass spectra of doubly and fully heavy baryons self-consistently and variationally. Building upon this, we apply this approach to systematically investigate the mass spectra and S-wave strong decay stability of singly heavy tetraquark systems, including $$nQ\\bar{n}\\bar{n}$$ n Q n ¯ n ¯, $$nQ\\bar{s}\\bar{n}$$ n Q s ¯ n ¯, $$Qs\\bar{n}\\bar{n}$$ Q s n ¯ n ¯, $$sQ\\bar{s}\\bar{n}$$ s Q s ¯ n ¯, and $$sQ\\bar{s}\\bar{s}$$ s Q s ¯ s ¯ (with $$Q=c,b$$ Q = c, b). Based on the sign of the bag confinement energy $$E_{CON}$$ E CON, a negative value indicates the potential for the system to form compact configurations. For singly charmed tetraquark systems, the overall compactness is relatively weak; for certain high-spin states, the compactness is even poorer, and their $$E_{CON}$$ E CON may even become positive. Moreover, by analyzing the mass spectra and strong decay stability, our results suggest that the state $$T_{nc\\bar{s}\\bar{n}}(0^+,2.925)$$ T n c s",
+        "venue": "The European Physical Journal C",
+        "link": "https://doi.org/10.1140/epjc/s10052-026-16598-9",
+        "published": "2026-12-08",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Nuclear Collisions": [
       {
         "first_author": "Jean-François Paquet",
@@ -115423,6 +115508,17 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Monotone Boolean": [
+      {
+        "first_author": "Endre Boros",
+        "title": "Monotone Boolean Functions with Antichain Boundary",
+        "abstract": "We consider a new class of monotone Boolean functions, those having an antichain boundary, referred to as ABM functions. Such functions correspond to splits of maximal antichains in the sense of P.L. Erdős and N. Graham. We study this connection, including methods to obtain splits, and a characterization of the family of splits. Every monotone Boolean function can be turned into an ABM function by flipping points in its boundary. This fact raises several questions including the distance of monotone functions from ABM functions, which is also useful for the asymptotic enumeration of ABM functions. We briefly consider computational aspects of ABM functions as well.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2612.03877",
+        "published": "2026-12-02",
+        "is_arxiv": true
+      }
+    ],
     "Topic: Slay-Ing Oversplitting Errors": [
       {
         "first_author": "Sai Koukuntla",
@@ -115430,6 +115526,17 @@
         "abstract": "High-density electrophysiological probes produce simultaneous recordings of hundreds of single neurons, enabling studies of neuronal populations at high spatiotemporal resolution. Drawing scientific insights from these large-scale data first requires spike sorting to identify the timing and neuronal identity of the recorded action potentials. While scalable, automated spike sorters systematically oversplit spikes from individual ground-truth neurons into multiple detected units-errors that require time-consuming manual curation to correct. Here we introduce the Spike-sorting Lapse Amelioration System (SLAy), an algorithm that uses spike waveform similarity and cross-correlogram metrics to automatically merge oversplit units. Across a range of animal models, brain regions and probe geometries, SLAy recovers ~97% of merges identified by human curators, and human curators agree with ~90% of SLAy's merges. SLAy also identifies valid merges that human curators miss initially. When used alongside automated unit quality labeling, SLAy enables reliable, fully automated spike-sorting curation, a critical capability as electrophysiological recordings grow rapidly in scale.",
         "venue": "Nature Methods",
         "link": "https://doi.org/10.1038/s41592-026-03311-7",
+        "published": "2026-12-01",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Highly Selective Latent": [
+      {
+        "first_author": "Erik B. Terres-Escudero",
+        "title": "Forward-forward learning achieves highly selective latent representations for out-of-distribution detection in fully spiking neural networks",
+        "abstract": "",
+        "venue": "Applied Soft Computing",
+        "link": "https://doi.org/10.1016/j.asoc.2026.116991",
         "published": "2026-12-01",
         "is_arxiv": false
       }
@@ -115512,6 +115619,17 @@
         "link": "https://doi.org/10.1103/q4lg-1jnj",
         "published": "2026-12-01",
         "is_arxiv": false
+      }
+    ],
+    "Topic: Autoresearch Rest Framework": [
+      {
+        "first_author": "Sebastian Senge",
+        "title": "LAIF: Autoresearch for the Rest of Us - A framework for open computational problems, with its results of October and November 2026",
+        "abstract": "We present LAIF (Low hAngIng Fruits), autoresearch for the rest of us: a framework for autoresearch on open computational problems that individuals can run without fleet-scale infrastructure, unpublished frontier models or unlimited token budgets. LAIF does not aim at the great open problems of mathematics and science, such as the Riemann hypothesis, for which a machine-checked proof has recently been released. It aims at the ordinary results that most research consists of: the low-hanging fruits on which more spectacular work can build. Language-model agents select open questions stated in recent papers on algorithms, complexity and related fields, design algorithms and prove bounds, check the outcome with scripts, independent AI reviewers and, where possible, machine-checked proofs in Lean 4, and publish each result in a public repository with a verification status and an importance score. The framework combines agents, scientific skills, an agentic workflow engine with verifiers outside the agents' control, a compute scheduler and a rate-limited literature gateway. As an example of what such tooling can produce, we report the 264 results it published in October and November 2026 in 44 fields, among them quantum algorithms and query complexity, distributed graph algorithms, quantum machine learning, quantum circuit compilation, spiking neural networks, traffic routing, mathematical biology and self-supervised learning. Each result comes with a short summary for non-specialists, the previous state of the problem with references, the new result, its verification status and its score. The results have not been checked by experts in the respective fields or peer reviewed, and may contain errors.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2612.01141",
+        "published": "2026-12-01",
+        "is_arxiv": true
       }
     ],
     "Topic: Pion Emission Source": [
@@ -121605,17 +121723,6 @@
         "is_arxiv": true
       }
     ],
-    "Topic: Nonlinear Charge Transport": [
-      {
-        "first_author": "Jonas Kareem",
-        "title": "Space‐Charge‐Driven Nonlinear Charge Transport in Silicon Reconfigurable Nonlinear‐Processing Units",
-        "abstract": "Reconfigurable nonlinear-processing units (RNPUs) are multi-terminal electronic devices that act as computational primitives, exploiting intrinsic nonlinear charge transport combined with electrostatic tunability. Silicon-based realizations provide a scalable and technologically relevant platform toward unconventional computing hardware, yet the physical origin of their room-temperature nonlinearity has remained unresolved. Here, we demonstrate room-temperature operation in both boron- and arsenic-doped silicon RNPUs and show, using temperature- and length-dependent measurements supported by TCAD simulations, that charge transport is governed by space-charge effects. Interface trap states strongly suppress the equilibrium carrier density, while the functional nonlinearity arises from the competition between injected carriers and ionized dopants. The resulting transport evolves from Ohmic to strongly nonlinear and space-charge-limited current regimes, as evidenced by voltage and length scaling. The opposite-polarity background doping is shown to control the onset and strength of the nonlinearity, producing behavior beyond the quadratic dependence of the classical Mott-Gurney law. Agreement between experiment and simulation supports that the spatial distribution of injected carriers and fixed charge governs the electric-field profile and device response. These results establish a space-charge-based framework for RNPUs that does not require disorder or hopping transport, and provide design guidelines for scalable, CMOS-compatible nonlinear computing hardware.",
-        "venue": "Advanced Science",
-        "link": "https://doi.org/10.1002/advs.78644",
-        "published": "2026-11-09",
-        "is_arxiv": false
-      }
-    ],
     "Topic: Sensing-Aware Polarity Coding": [
       {
         "first_author": "Yaya Etiabi",
@@ -121646,17 +121753,6 @@
         "venue": "arXiv",
         "link": "https://arxiv.org/abs/2612.02535v1",
         "published": "2026-12-01T09:26:56Z",
-        "is_arxiv": true
-      }
-    ],
-    "Topic: Autoresearch Rest Framework": [
-      {
-        "first_author": "Sebastian Senge",
-        "title": "LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026",
-        "abstract": "We present LAIF (Low hAngIng Fruits), autoresearch for the rest of us: a framework for autoresearch on open computational problems that individuals can run without fleet-scale infrastructure, unpublished frontier models or unlimited token budgets. LAIF does not aim at the great open problems of mathematics and science, such as the Riemann hypothesis, for which a machine-checked proof has recently been released. It aims at the ordinary results that most research consists of: the low-hanging fruits on which more spectacular work can build. Language-model agents select open questions stated in recent papers on algorithms, complexity and related fields, design algorithms and prove bounds, check the outcome with scripts, independent AI reviewers and, where possible, machine-checked proofs in Lean 4, and publish each result in a public repository with a verification status and an importance score. The framework combines agents, scientific skills, an agentic workflow engine with verifiers outside the agents' control, a compute scheduler and a rate-limited literature gateway. As an example of what such tooling can produce, we report the 264 results it published in October and November 2026 in 44 fields, among them quantum algorithms and query complexity, distributed graph algorithms, quantum machine learning, quantum circuit compilation, spiking neural networks, traffic routing, mathematical biology and self-supervised learning. Each result comes with a short summary for non-specialists, the previous state of the problem with references, the new result, its verification status and its score.",
-        "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2612.01141v1",
-        "published": "2026-12-01T07:02:50Z",
         "is_arxiv": true
       }
     ],
@@ -123658,6 +123754,17 @@
         "is_arxiv": true
       }
     ],
+    "Topic: Nonlinear Charge Transport": [
+      {
+        "first_author": "Jonas Kareem",
+        "title": "Space‐Charge‐Driven Nonlinear Charge Transport in Silicon Reconfigurable Nonlinear‐Processing Units",
+        "abstract": "Reconfigurable nonlinear-processing units (RNPUs) are multi-terminal electronic devices that act as computational primitives, exploiting intrinsic nonlinear charge transport combined with electrostatic tunability. Silicon-based realizations provide a scalable and technologically relevant platform toward unconventional computing hardware, yet the physical origin of their room-temperature nonlinearity has remained unresolved. Here, we demonstrate room-temperature operation in both boron- and arsenic-doped silicon RNPUs and show, using temperature- and length-dependent measurements supported by TCAD simulations, that charge transport is governed by space-charge effects. Interface trap states strongly suppress the equilibrium carrier density, while the functional nonlinearity arises from the competition between injected carriers and ionized dopants. The resulting transport evolves from Ohmic to strongly nonlinear and space-charge-limited current regimes, as evidenced by voltage and length scaling. The opposite-polarity background doping is shown to control the onset and strength of the nonlinearity, producing behavior beyond the quadratic dependence of the classical Mott-Gurney law. Agreement between experiment and simulation supports that the spatial distribution of injected carriers and fixed charge governs the electric-field profile and device response. These results establish a space-charge-based framework for RNPUs that does not require disorder or hopping transport, and provide design guidelines for scalable, CMOS-compatible nonlinear computing hardware.",
+        "venue": "Advanced Science",
+        "link": "https://doi.org/10.1002/advs.78644",
+        "published": "2026-11-09",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Turbulence-Like Dynamics Spatial": [
       {
         "first_author": "Zequan Liu",
@@ -124664,17 +124771,6 @@
         "link": "https://arxiv.org/abs/2602.02679v1",
         "published": "2026-02-02T19:01:11Z",
         "is_arxiv": true
-      }
-    ],
-    "Topic: Immersive Environments": [
-      {
-        "first_author": "Lucas Joos",
-        "title": "Visual Network Analysis in Immersive Environments: A Survey",
-        "abstract": "The increasing complexity and volume of network data demand effective analysis approaches, with visual exploration proving particularly beneficial. Immersive technologies, such as augmented reality, virtual reality, and large display walls, have enabled the emerging field of immersive analytics, offering new opportunities to enhance user engagement, spatial awareness, and problem-solving. A growing body of work has explored immersive environments for network visualisation, ranging from design studies to fully integrated applications across various domains. Despite these advancements, the field remains fragmented, lacking a clear description of the design space and a structured overview of the aspects that have already been empirically evaluated. To address this gap, we present a survey of visual network analysis in immersive environments, covering 138 publications retrieved through a structured pipeline. We systematically analyse the key aspects that define the design space, investigate their coverage in prior applications (n=87), and review user evaluations (n=59) that provide empirical evidence for essential design-related questions. By synthesising experimental findings and evaluating existing applications, we identify key achievements, highlight research gaps, and offer guidance for the design of future approaches. Additionally, we provide an online resource to explore our results interactively, which will be updated as new developments emerge.",
-        "venue": "ACM Computing Surveys",
-        "link": "https://doi.org/10.1145/3859868",
-        "published": "2026-10-27",
-        "is_arxiv": false
       }
     ],
     "Topic: Temporal Dynamics": [
@@ -149256,17 +149352,6 @@
         "abstract": "",
         "venue": "SSRN Electronic Journal",
         "link": "https://doi.org/10.2139/ssrn.5094098",
-        "published": "2025-01-01",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Highly Selective Latent": [
-      {
-        "first_author": "Erik B. Terres-Escudero",
-        "title": "Forward-Forward Learning Achieves Highly Selective Latent Representations for Out-of-Distribution Detection in Fully Spiking Neural Networks",
-        "abstract": "",
-        "venue": "SSRN Electronic Journal",
-        "link": "https://doi.org/10.2139/ssrn.5152073",
         "published": "2025-01-01",
         "is_arxiv": false
       }
