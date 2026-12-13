@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-12T00:30:22.782370+00:00",
+  "generated_at_utc": "2026-12-13T00:32:50.764595+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30757,
+  "total_papers": 30758,
   "categories": {
     "LLM": [
       {
@@ -115466,6 +115466,26 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Correlation Functions": [
+      {
+        "first_author": "Yuan Qi-wei",
+        "title": "Femtoscopic correlation functions between the lightest charmed hadrons",
+        "abstract": "Femtoscopic momentum correlation functions provide a unique probe of the low-energy interactions between short-lived charmed hadrons, which are inaccessible to conventional scattering experiments. In this work, we calculate the correlation functions of the lightest charmed-hadron pairs— D[+]D[+], D[0]D[0], D[+]D[0], and c c[+]—in Pb–Pb collisions at _{NN} = 5.02 TeV. Since no established near-threshold molecular state is known to dominate these channels, their non-perturbative dynamics is comparatively simple, making them ideal reference systems for charmed-hadron interaction studies. The relative source functions are obtained from Parton–Hadron–String Dynamics (PHSD) simulations and exhibit species-dependent, non-Gaussian shapes that narrow from central to peripheral collisions. The strong interactions are described by a one-boson-exchange potential and an effective-field-theory (EFT) contact interaction for DD, and by the contact interaction for _c_c, with parameters calibrated to the available lattice QCD scattering lengths and uncertainties propagated to all observables. Coulomb interactions and quantum-statistical effects are incorporated consistently in the predicted correlation functions. We find that the D[+]D[0] channel, being free of Coulomb distortion and identical-particle interference, offers the cleanest access to the repulsive DD strong interaction, whereas the c c[+] correlation is most pronounced in peripheral collisions, where the compact source enhances the low-momentum signal. We note that the _c_c interaction strength is calibrated to lattice QCD results obtained at a nonphysical pion mass, and the possible pion-mass dependence of this input is not quantified here. Within the stated lattice constraints and the PHSD source model, these results provide a benchmark estimate and an analysis framework for forthcoming femtoscopic measurements by the ALICE experiment; the quoted uncertainty bands propagate only the lattice scattering-length input.",
+        "venue": "Physical review. D/Physical review. D.",
+        "link": "https://doi.org/10.1103/gzzj-s7lg",
+        "published": "2026-12-11",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "A. Losev",
+        "title": "Tropical Mirror Symmetry: Correlation functions",
+        "abstract": "We formulate the mirror symmetry for correlation functions of tropical observables. We prove the tropical mirror correspondence for correlation functions of evaluation observables on toric space. The key point of the proof is the localization of correlation functions for mirror states in type-B higher topological quantum mechanics on trees. The correlation functions localize to the correlation functions of holomorphic functions, defined recursively in Landau-Ginzburg-Saito theory with exponential mirror superpotential and tropical good section.",
+        "venue": "arXiv (Cornell University)",
+        "link": "https://doi.org/10.48550/arxiv.2301.01687",
+        "published": "2023-01-04",
+        "is_arxiv": true
+      }
+    ],
     "Topic: Singly Heavy": [
       {
         "first_author": "Jun-Jie Liu",
@@ -115474,6 +115494,17 @@
         "venue": "Physical review. D/Physical review. D.",
         "link": "https://doi.org/10.1103/qzdm-dj69",
         "published": "2026-12-10",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Highly Selective Latent": [
+      {
+        "first_author": "Erik B. Terres-Escudero",
+        "title": "Forward-forward learning achieves highly selective latent representations for out-of-distribution detection in fully spiking neural networks",
+        "abstract": "",
+        "venue": "Applied Soft Computing",
+        "link": "https://doi.org/10.1016/j.asoc.2026.116991",
+        "published": "2026-12-09",
         "is_arxiv": false
       }
     ],
@@ -115707,17 +115738,6 @@
         "abstract": "High-density electrophysiological probes produce simultaneous recordings of hundreds of single neurons, enabling studies of neuronal populations at high spatiotemporal resolution. Drawing scientific insights from these large-scale data first requires spike sorting to identify the timing and neuronal identity of the recorded action potentials. While scalable, automated spike sorters systematically oversplit spikes from individual ground-truth neurons into multiple detected units-errors that require time-consuming manual curation to correct. Here we introduce the Spike-sorting Lapse Amelioration System (SLAy), an algorithm that uses spike waveform similarity and cross-correlogram metrics to automatically merge oversplit units. Across a range of animal models, brain regions and probe geometries, SLAy recovers ~97% of merges identified by human curators, and human curators agree with ~90% of SLAy's merges. SLAy also identifies valid merges that human curators miss initially. When used alongside automated unit quality labeling, SLAy enables reliable, fully automated spike-sorting curation, a critical capability as electrophysiological recordings grow rapidly in scale.",
         "venue": "Nature Methods",
         "link": "https://doi.org/10.1038/s41592-026-03311-7",
-        "published": "2026-12-01",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Highly Selective Latent": [
-      {
-        "first_author": "Erik B. Terres-Escudero",
-        "title": "Forward-forward learning achieves highly selective latent representations for out-of-distribution detection in fully spiking neural networks",
-        "abstract": "",
-        "venue": "Applied Soft Computing",
-        "link": "https://doi.org/10.1016/j.asoc.2026.116991",
         "published": "2026-12-01",
         "is_arxiv": false
       }
@@ -121170,68 +121190,6 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Mathrm Ensuremath Delta": [
-      {
-        "first_author": "J. Jia",
-        "title": "Long-Range and Short-Range Longitudinal Flow Decorrelations in the Quark-Gluon Plasma",
-        "abstract": "The longitudinal structure of the quark-gluon plasma (QGP) remains poorly constrained. Using a transport-model calculation of two-particle elliptic-flow correlations ${V}_{2\\mathrm{\\ensuremath{\\Delta}}}(\\mathrm{\\ensuremath{\\Delta}}\\ensuremath{\\eta})$ in relative pseudorapidity $\\mathrm{\\ensuremath{\\Delta}}\\ensuremath{\\eta}$, we find two distinct initial-state components of flow decorrelation: a long-range component driven by the global geometry of participating nucleons and a short-range component reflecting local energy-deposition fluctuations. This short-range component extends to $|\\mathrm{\\ensuremath{\\Delta}}\\ensuremath{\\eta}|\\ensuremath{\\sim}4$ and can be misidentified as final-state nonflow. For isobarlike nuclei with different shapes, the calculation predicts an experimentally testable fingerprint of this component: it dilutes the deformation contribution at small $|\\mathrm{\\ensuremath{\\Delta}}\\ensuremath{\\eta}|$, so that the ${V}_{2\\mathrm{\\ensuremath{\\Delta}}}(\\mathrm{\\ensuremath{\\Delta}}\\ensuremath{\\eta})$ ratio between deformed and near-spherical systems, such as $\\mathrm{U}+\\mathrm{U}$-to-$\\mathrm{Au}+\\mathrm{Au}$, rises with $|\\mathrm{\\ensuremath{\\Delta}}\\ensuremath{\\eta}|$. Separating long- and short-range flow decorrelations from nonflow gives access to the longitudinal initial structure and dynamics of the QGP.",
-        "venue": "Physical Review Letters",
-        "link": "https://doi.org/10.1103/l5j1-7b4d",
-        "published": "2026-11-12",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Baryon Enhancement": [
-      {
-        "first_author": "Antonio Ortiz",
-        "title": "Baryon enhancement in jets",
-        "abstract": "The enhancement of the baryon production relative to mesons in small-collision systems is considered a breakthrough result of the Large Hadron Collider since a similar effect in heavy-ion collisions is understood by invoking the formation of the strongly interacting quark-gluon plasma. In this paper, a baryon enhancement is reported for p T ch, jet > 15 GeV / c jets produced in pp collisions at s = 13 TeV simulated with ythia8. The effect can be explained as a transition between quark-initiated jets (low jet multiplicities) to gluon-initiated jets (high jet multiplicities). The present result contributes to a deeper understanding of the multiplicity dependence of baryon enhancement across different collision systems.",
-        "venue": "Physical review. D/Physical review. D.",
-        "link": "https://doi.org/10.1103/l2xp-jqxt",
-        "published": "2026-11-12",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Exotic Hadronic States": [
-      {
-        "first_author": "Jiaxing Zhao",
-        "title": "Accessing exotic hadronic states via charmed-meson femtoscopy in relativistic heavy-ion collisions",
-        "abstract": "The two-particle correlation function measured in femtoscopic analyses provides access to the interaction potentials between emitted particles. This offers a unique opportunity to investigate interactions among charmed mesons and to explore the nature of possible exotic hadronic states. In this paper, we study femtoscopic correlations of various charmed-meson pairs in relativistic heavy-ion collisions. The dynamical evolution of the system and charm hadron production are described within the parton-hadron-string dynamics transport approach, while the correlation functions are computed using the correlation analysis tool using the Schr\\\"odinger equation. We demonstrate that heavy-ion collisions provide a significantly more favorable environment than $pp$ collisions for accessing charmed-meson femtoscopic correlations. This arises from enhanced charm-quark production, reduced relative momenta due to in-medium energy loss, and a strong suppression of initial-state correlations. Our results indicate that femtoscopic measurements in heavy-ion collisions offer a sensitive probe of charmed-meson interactions and possible hadronic molecular states.",
-        "venue": "Physical Review C",
-        "link": "https://doi.org/10.1103/8tx7-w52f",
-        "published": "2026-11-12",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Pb-Pb Collisions": [
-      {
-        "first_author": "ALICE Collaboration",
-        "title": "Observation of the $Λ(1520)$ suppression in Pb-Pb collisions at $\\sqrt{s_{\\rm NN}} = 5.02$ TeV",
-        "abstract": "A suppression of the baryonic $Λ(1520)$ resonance yield relative to the $Λ$ ground state by $0.589 \\pm 0.015^{\\rm stat} \\pm 0.086^{\\rm syst}$ is observed in central relative to peripheral Pb-Pb collisions, with a significance of $6.8σ$. The $Λ(1520)$ production at midrapidity is measured in six centrality classes in Pb-Pb collisions for the first time at $\\sqrt{s_{\\rm NN}} = 5.02$ TeV with ALICE. The $Λ(1520)$ is a sensitive probe of late-stage hadronic interactions since its lifetime is comparable to that of the hadronic phase in heavy-ion collisions at the LHC. Statistical hadronization model calculations, predicting yields at chemical freeze-out, overestimate the measured ratio. The transverse-momentum spectra and the centrality dependence of the suppression are reproduced by the MUSIC hydrodynamic model only when coupled to the SMASH hadronic transport afterburner, which implements rescattering and regeneration in the late hadronic stage. The measurement, which represents the first observation of resonance suppression within a single collision system, provides a stringent test of the late-stage dynamics and evidence that hadronic interactions substantially modify reconstructible resonance yield.",
-        "venue": "arXiv",
-        "link": "https://doi.org/10.48550/arxiv.2611.17010",
-        "published": "2026-11-12",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "Giorgio Alberto Lucia",
-        "title": "Search for 4Li‾ from p‾+3He‾ femtoscopy in Pb-Pb collisions at sNN=5.36 TeV with ALICE",
-        "abstract": "In these proceedings, the search for 4 Li ‾ in Pb-Pb collisions with ALICE is presented. The particle is reconstructed via its two-body decay channel 4 Li ‾ → p ‾ + 3 He ‾ , using femtoscopic correlations. A dedicated analysis procedure has been developed to subtract the correlated and uncorrelated p ‾ + 3 He ‾ combinatorial background. The production yield of 4 Li ‾ is compared with that of 4 He ‾ . Owing to the presence of several 4 Li resonances and their spin degeneracy, the production of 4 Li ‾ is expected to be enhanced with respect to the compact 4 He ‾ , making this new measurement a sensitive probe for testing nucleosynthesis models in high-energy hadronic collisions.",
-        "venue": "Journal of subatomic particles and cosmology.",
-        "link": "https://doi.org/10.1016/j.jspc.2026.100592",
-        "published": "2026-10-28",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Haifa I. Alrebdi",
-        "title": "Exploring Thermalization and Multi-Freeze-Out Effects in Pb-Pb collisions Based on Tsallis pT Distributions",
-        "abstract": "This study investigates transverse-momentum (pT) distributions of pi-, pi+, K-, K+, p, pbar, K0s, and Lambda in several centrality classes of Pb-Pb collisions at sqrt(sNN) = 2.76 TeV. The measured spectra are analyzed with the Tsallis non-extensive distribution, from which the effective temperature T, non-extensive parameter q, and the mean transverse momentum mean_pT are extracted for each particle species and centrality interval. To disentangle thermal and collective effects, the mean kinetic freeze-out temperature T0 is obtained from the intercept of the T-versus-mass relation, while the average transverse flow velocity betaT is extracted from the slope of mean_pT versus the mean moving mass for pions, kaons, and protons. The results show that T increases and q decreases with increasing centrality, indicating a hotter and more equilibrated system in central collisions. A clear mass dependence of T supports a multi-freeze-out scenario, with heavier particles decoupling earlier. Both T0 and betaT rise from peripheral to mid-central collisions before saturating toward central events, which may suggest the onset of collective behavior or changes in freeze-out dynamics. These observations provide new insights into the thermal and dynamical properties of the medium created in heavy-ion collisions at the LHC.",
-        "venue": "Chinese Physics C 50(4) 1-16 (2026)",
-        "link": "https://arxiv.org/abs/2602.02679v1",
-        "published": "2026-02-02T19:01:11Z",
-        "is_arxiv": true
-      }
-    ],
     "Topic: Sensing-Aware Polarity Coding": [
       {
         "first_author": "Yaya Etiabi",
@@ -123249,6 +123207,68 @@
         "venue": "arXiv (Cornell University)",
         "link": "https://doi.org/10.48550/arxiv.2301.02960",
         "published": "2023-01-08",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Mathrm Ensuremath Delta": [
+      {
+        "first_author": "J. Jia",
+        "title": "Long-Range and Short-Range Longitudinal Flow Decorrelations in the Quark-Gluon Plasma",
+        "abstract": "The longitudinal structure of the quark-gluon plasma (QGP) remains poorly constrained. Using a transport-model calculation of two-particle elliptic-flow correlations ${V}_{2\\mathrm{\\ensuremath{\\Delta}}}(\\mathrm{\\ensuremath{\\Delta}}\\ensuremath{\\eta})$ in relative pseudorapidity $\\mathrm{\\ensuremath{\\Delta}}\\ensuremath{\\eta}$, we find two distinct initial-state components of flow decorrelation: a long-range component driven by the global geometry of participating nucleons and a short-range component reflecting local energy-deposition fluctuations. This short-range component extends to $|\\mathrm{\\ensuremath{\\Delta}}\\ensuremath{\\eta}|\\ensuremath{\\sim}4$ and can be misidentified as final-state nonflow. For isobarlike nuclei with different shapes, the calculation predicts an experimentally testable fingerprint of this component: it dilutes the deformation contribution at small $|\\mathrm{\\ensuremath{\\Delta}}\\ensuremath{\\eta}|$, so that the ${V}_{2\\mathrm{\\ensuremath{\\Delta}}}(\\mathrm{\\ensuremath{\\Delta}}\\ensuremath{\\eta})$ ratio between deformed and near-spherical systems, such as $\\mathrm{U}+\\mathrm{U}$-to-$\\mathrm{Au}+\\mathrm{Au}$, rises with $|\\mathrm{\\ensuremath{\\Delta}}\\ensuremath{\\eta}|$. Separating long- and short-range flow decorrelations from nonflow gives access to the longitudinal initial structure and dynamics of the QGP.",
+        "venue": "Physical Review Letters",
+        "link": "https://doi.org/10.1103/l5j1-7b4d",
+        "published": "2026-11-12",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Baryon Enhancement": [
+      {
+        "first_author": "Antonio Ortiz",
+        "title": "Baryon enhancement in jets",
+        "abstract": "The enhancement of the baryon production relative to mesons in small-collision systems is considered a breakthrough result of the Large Hadron Collider since a similar effect in heavy-ion collisions is understood by invoking the formation of the strongly interacting quark-gluon plasma. In this paper, a baryon enhancement is reported for p T ch, jet > 15 GeV / c jets produced in pp collisions at s = 13 TeV simulated with ythia8. The effect can be explained as a transition between quark-initiated jets (low jet multiplicities) to gluon-initiated jets (high jet multiplicities). The present result contributes to a deeper understanding of the multiplicity dependence of baryon enhancement across different collision systems.",
+        "venue": "Physical review. D/Physical review. D.",
+        "link": "https://doi.org/10.1103/l2xp-jqxt",
+        "published": "2026-11-12",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Exotic Hadronic States": [
+      {
+        "first_author": "Jiaxing Zhao",
+        "title": "Accessing exotic hadronic states via charmed-meson femtoscopy in relativistic heavy-ion collisions",
+        "abstract": "The two-particle correlation function measured in femtoscopic analyses provides access to the interaction potentials between emitted particles. This offers a unique opportunity to investigate interactions among charmed mesons and to explore the nature of possible exotic hadronic states. In this paper, we study femtoscopic correlations of various charmed-meson pairs in relativistic heavy-ion collisions. The dynamical evolution of the system and charm hadron production are described within the parton-hadron-string dynamics transport approach, while the correlation functions are computed using the correlation analysis tool using the Schr\\\"odinger equation. We demonstrate that heavy-ion collisions provide a significantly more favorable environment than $pp$ collisions for accessing charmed-meson femtoscopic correlations. This arises from enhanced charm-quark production, reduced relative momenta due to in-medium energy loss, and a strong suppression of initial-state correlations. Our results indicate that femtoscopic measurements in heavy-ion collisions offer a sensitive probe of charmed-meson interactions and possible hadronic molecular states.",
+        "venue": "Physical Review C",
+        "link": "https://doi.org/10.1103/8tx7-w52f",
+        "published": "2026-11-12",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Pb-Pb Collisions": [
+      {
+        "first_author": "ALICE Collaboration",
+        "title": "Observation of the $Λ(1520)$ suppression in Pb-Pb collisions at $\\sqrt{s_{\\rm NN}} = 5.02$ TeV",
+        "abstract": "A suppression of the baryonic $Λ(1520)$ resonance yield relative to the $Λ$ ground state by $0.589 \\pm 0.015^{\\rm stat} \\pm 0.086^{\\rm syst}$ is observed in central relative to peripheral Pb-Pb collisions, with a significance of $6.8σ$. The $Λ(1520)$ production at midrapidity is measured in six centrality classes in Pb-Pb collisions for the first time at $\\sqrt{s_{\\rm NN}} = 5.02$ TeV with ALICE. The $Λ(1520)$ is a sensitive probe of late-stage hadronic interactions since its lifetime is comparable to that of the hadronic phase in heavy-ion collisions at the LHC. Statistical hadronization model calculations, predicting yields at chemical freeze-out, overestimate the measured ratio. The transverse-momentum spectra and the centrality dependence of the suppression are reproduced by the MUSIC hydrodynamic model only when coupled to the SMASH hadronic transport afterburner, which implements rescattering and regeneration in the late hadronic stage. The measurement, which represents the first observation of resonance suppression within a single collision system, provides a stringent test of the late-stage dynamics and evidence that hadronic interactions substantially modify reconstructible resonance yield.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.17010",
+        "published": "2026-11-12",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Giorgio Alberto Lucia",
+        "title": "Search for 4Li‾ from p‾+3He‾ femtoscopy in Pb-Pb collisions at sNN=5.36 TeV with ALICE",
+        "abstract": "In these proceedings, the search for 4 Li ‾ in Pb-Pb collisions with ALICE is presented. The particle is reconstructed via its two-body decay channel 4 Li ‾ → p ‾ + 3 He ‾ , using femtoscopic correlations. A dedicated analysis procedure has been developed to subtract the correlated and uncorrelated p ‾ + 3 He ‾ combinatorial background. The production yield of 4 Li ‾ is compared with that of 4 He ‾ . Owing to the presence of several 4 Li resonances and their spin degeneracy, the production of 4 Li ‾ is expected to be enhanced with respect to the compact 4 He ‾ , making this new measurement a sensitive probe for testing nucleosynthesis models in high-energy hadronic collisions.",
+        "venue": "Journal of subatomic particles and cosmology.",
+        "link": "https://doi.org/10.1016/j.jspc.2026.100592",
+        "published": "2026-10-28",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Haifa I. Alrebdi",
+        "title": "Exploring Thermalization and Multi-Freeze-Out Effects in Pb-Pb collisions Based on Tsallis pT Distributions",
+        "abstract": "This study investigates transverse-momentum (pT) distributions of pi-, pi+, K-, K+, p, pbar, K0s, and Lambda in several centrality classes of Pb-Pb collisions at sqrt(sNN) = 2.76 TeV. The measured spectra are analyzed with the Tsallis non-extensive distribution, from which the effective temperature T, non-extensive parameter q, and the mean transverse momentum mean_pT are extracted for each particle species and centrality interval. To disentangle thermal and collective effects, the mean kinetic freeze-out temperature T0 is obtained from the intercept of the T-versus-mass relation, while the average transverse flow velocity betaT is extracted from the slope of mean_pT versus the mean moving mass for pions, kaons, and protons. The results show that T increases and q decreases with increasing centrality, indicating a hotter and more equilibrated system in central collisions. A clear mass dependence of T supports a multi-freeze-out scenario, with heavier particles decoupling earlier. Both T0 and betaT rise from peripheral to mid-central collisions before saturating toward central events, which may suggest the onset of collective behavior or changes in freeze-out dynamics. These observations provide new insights into the thermal and dynamical properties of the medium created in heavy-ion collisions at the LHC.",
+        "venue": "Chinese Physics C 50(4) 1-16 (2026)",
+        "link": "https://arxiv.org/abs/2602.02679v1",
+        "published": "2026-02-02T19:01:11Z",
         "is_arxiv": true
       }
     ],
@@ -218344,17 +218364,6 @@
         "link": "https://doi.org/10.1101/2023.01.04.522730",
         "published": "2023-01-04",
         "is_arxiv": false
-      }
-    ],
-    "Topic: Correlation Functions": [
-      {
-        "first_author": "A. Losev",
-        "title": "Tropical Mirror Symmetry: Correlation functions",
-        "abstract": "We formulate the mirror symmetry for correlation functions of tropical observables. We prove the tropical mirror correspondence for correlation functions of evaluation observables on toric space. The key point of the proof is the localization of correlation functions for mirror states in type-B higher topological quantum mechanics on trees. The correlation functions localize to the correlation functions of holomorphic functions, defined recursively in Landau-Ginzburg-Saito theory with exponential mirror superpotential and tropical good section.",
-        "venue": "arXiv (Cornell University)",
-        "link": "https://doi.org/10.48550/arxiv.2301.01687",
-        "published": "2023-01-04",
-        "is_arxiv": true
       }
     ],
     "Topic: Neuromorphic Circuits": [
