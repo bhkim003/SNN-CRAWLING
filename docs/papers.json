@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-14T00:32:40.745612+00:00",
+  "generated_at_utc": "2026-12-15T00:30:58.034601+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30760,
+  "total_papers": 30763,
   "categories": {
     "LLM": [
       {
@@ -11857,6 +11857,15 @@
       }
     ],
     "Event-based Vision": [
+      {
+        "first_author": "Yongqi Ding",
+        "title": "Convergence-Aware Temporal Exit for Efficient Spiking Neural Network Inference",
+        "abstract": "Spiking Neural Networks (SNNs) have long been plagued by inefficiency in multi-timestep iterative inference. Existing early exit methods rely solely on spatial metrics and ignore spike temporal dynamics, resulting in suboptimal efficiency-performance trade-offs due to redundant confidence accumulation and prediction drift. In this paper, we establish the asymptotic stability of SNN's predicted outputs, and show that temporal prediction consistency can serve as a quantitative stable convergence metric. Based on this insight, we construct a spatio-temporal joint metric that integrates multi-step temporal prediction consistency with instantaneous spatial confidence, enabling immediate exit upon stable convergence to eliminate temporal redundancy. Furthermore, we relax the rigid constraint of multi-timestep consistency to a convergence-aware dynamic threshold across timesteps, thereby proposing the Convergence-Aware Temporal Exit (CATE) framework as a generalized confidence-based early exit paradigm, with the standard fixed confidence threshold serving as a special case. Extensive experiments across various foundational SNNs in 1D, 2D, and 3D benchmarks validated the effectiveness and generality of the proposed CATE framework. Notably, on CIFAR10-DVS, CATE reduces average inference timesteps and energy consumption by 67.6% and 66.07% respectively, achieving 86.8% accuracy with only 3.24 timesteps and even outperforming full-timestep inference by mitigating prediction drift.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.18185v1",
+        "published": "2026-12-11T09:01:34Z",
+        "is_arxiv": true
+      },
       {
         "first_author": "Xinyi Wang",
         "title": "TRIM: Targeted Refinement of In-Service Mappings for Neuromorphic Processors",
@@ -115506,6 +115515,17 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Category Theory": [
+      {
+        "first_author": "Fujie Naoto",
+        "title": "Operaexgenesis Category Theory and MS0–MS10 Multiscale Operational-Shape Practical Category Theory The Formation, Transformation, and Expiration of Operational Possibilities: Chaotic Operaexgenesis, Heterogeneous Transcendental Intervals, Reason, Embodiment, Capital, Institutions, and Xenoscience",
+        "abstract": "This book develops Operaexgenesis Category Theory (OECT) and Chaotic Operaexgenesis Category Theory (COECT) as an integrated research methodology for the formation, composition, transplantation, transformation, expiration, and reconstitution of operational possibilities across heterogeneous scales and material substrates. Through the MS0–MS10 Multiscale Operational-Shape Index, the investigation extends from heterogeneous phenomenological transcendental intervals and hypothetical primordial protrusion formation within sub-quectometer domains to neural engineering, heterogeneous bodily augmentation, artificial intelligence, rationality, ethics, capitalist self-proliferation, institutional authority, Martian society, and Xenoscience. Rather than treating human cognition, biological embodiment, inherited conceptual systems, or existing institutions as permanent conditions of inquiry, the framework investigates the operational conditions through which they emerge, acquire causal efficacy, undergo functional dissolution, and become replaceable. The functional decomposition of fifty human concepts further examines the conditions under which their constituent operations may be extracted and reconstructed across heterogeneous substrates. Employing typed categorical constructions, finite computational experiments, counterfactual comparisons, and intervention-oriented protocols, the book distinguishes formal expressibility, observational accessibility, causal efficacy, institutional authorization, and ethical legitimacy. It critically reconstructs Landian self-proliferation and Cthulhuoid ethics while extending operational-shape realism toward the recursive transformation of rationality and scientific methodology itself. The computational results establish bounded formal and methodological possibilities rather than empirical confirmation of sub-quectometer structures, phenomenal consciousness, or universal cross-substrate equivalence. The central contribution is a self-revisable architecture of inquiry in which newly constituted operations can generate further conditions of exploration, while previously indispensable bodies, concepts, institutions, and methodologies may lose their operational necessity. Operaexgenesis therefore concerns not merely the expansion of what can be known or performed, but the transformation of the conditions under which knowing, performing, observing, and creating become possible within Reality as a Whole.",
+        "venue": "PhilPapers (PhilPapers Foundation)",
+        "link": "https://doi.org/10.5281/zenodo.25032088",
+        "published": "2026-12-10",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Highly Selective Latent": [
       {
         "first_author": "Erik B. Terres-Escudero",
@@ -115726,6 +115746,26 @@
         "venue": "RSC Advances",
         "link": "https://doi.org/10.1039/d6ra09059a",
         "published": "2026-12-02",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Qcd Equation State": [
+      {
+        "first_author": "David Anthony Clarke",
+        "title": "QCD equation of state and search for a critical endpoint at T=108 MeV",
+        "abstract": "We calculate net baryon number susceptibilities through fourth order in $(2+1)$-flavor lattice QCD at $T\\simeq108$ MeV using HISQ ensembles with physical quark masses and a fixed lattice spacing $a \\approx 0.18$ fm. The simulations cover 24 values of the imaginary baryon chemical potential in the range $0\\leq\\operatorname{Im}(μ_B/T)\\leqπ$. We analyze the data using ansätze motivated by the hadron resonance gas and multi-point Padé approximants. Within the two-term hadronic parametrization, the fitted coefficient of the second fugacity term is consistent with zero. The Padé pole structures resemble those obtained from analytic hadron resonance gas mock data and do not provide an unambiguous signal of a critical endpoint within the sensitivity of the present analysis. Analytic continuation of the fitted hadronic ansätze yields estimates for the pressure difference, net baryon number density, and baryon number susceptibility at real chemical potentials up to $μ_B\\simeq800$ MeV, with uncertainties increasing substantially at large chemical potential.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2612.03935",
+        "published": "2026-12-02",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Manjunath Omana Kuttan",
+        "title": "QCD Equation of State of Dense Nuclear Matter from a Bayesian Analysis of Heavy-Ion Collision Data",
+        "abstract": "Bayesian methods are used to constrain the density dependence of the QCD equation of state (EOS) for dense nuclear matter using the data of mean transverse kinetic energy and elliptic flow of protons from heavy ion collisions (HICs), in the beam energy range sNN=2–10 GeV. The analysis yields tight constraints on the density dependent EOS up to 4 times the nuclear saturation density. The extracted EOS yields good agreement with other observables measured in HIC experiments and constraints from astrophysical observations both of which were not used in the inference. The sensitivity of inference to the choice of observables is also discussed.Received 14 December 2022Revised 24 April 2023Accepted 18 October 2023DOI:https://doi.org/10.1103/PhysRevLett.131.202303Published by the American Physical Society under the terms of the Creative Commons Attribution 4.0 International license. Further distribution of this work must maintain attribution to the author(s) and the published article's title, journal citation, and DOI. Funded by SCOAP3.Published by the American Physical SocietyPhysics Subject Headings (PhySH)Research AreasEquations of state of nuclear matterRelativistic heavy-ion collisionsTransport in heavy-ion collisionsTechniquesBayesian methodsMachine learningNuclear Physics",
+        "venue": "Physical Review Letters",
+        "link": "https://doi.org/10.1103/physrevlett.131.202303",
+        "published": "2023-11-16",
         "is_arxiv": false
       }
     ],
@@ -117263,17 +117303,6 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Brain Module Module": [
-      {
-        "first_author": "Mia-Katrin Kvalsund",
-        "title": "The generalist brain module: Module repetition in neural networks in light of the minicolumn hypothesis",
-        "abstract": "Modularity in neural networks is a term with multiple interpretations. On the one hand, modularity clearly defines a structural property characterized by sparseness and clustering of neurons. On the other hand, the term modularity in the literature often does not specify function specificity and instead works with field-specific assumptions. Therefore, this narrative review details the underrepresented dichotomy between single-function and multi-function modules as it emerged through cognitive science and bled its way into modern machine learning. Specifically, this review focuses on the generalist module. We define the generalist module as being a structural module that has been trained to perform in multiple roles, thus generalizing to many inputs. Then, we tie this module historically, structurally, and functionally to the minicolumn, a structure in the brain that repeats to form the neocortex. By gathering works consistent with this phenomenon and describing its properties, we detail a module that is capable of many collective intelligence benefits: generalization, scalability, and adaptability-a module that can challenge longstanding problems in AI today such as energy efficiency. However, while promising empirical results suggest such systems can generalize to out-of-distribution problems, theoretical results are still lacking. With this review, we hope to connect unfamiliar communities and bodies of literature to facilitate future work toward adaptable, green, and general AI.",
-        "venue": "Neural Networks",
-        "link": "https://doi.org/10.1016/j.neunet.2026.109928",
-        "published": "2026-11-17",
-        "is_arxiv": false
-      }
-    ],
     "Topic: Collisions Sqrt Gev": [
       {
         "first_author": "Xiang-Yu Wu",
@@ -117310,6 +117339,17 @@
         "link": "https://doi.org/10.48550/arxiv.2303.07191",
         "published": "2023-03-13",
         "is_arxiv": true
+      }
+    ],
+    "Topic: Brain Module Module": [
+      {
+        "first_author": "Mia-Katrin Kvalsund",
+        "title": "The generalist brain module: Module repetition in neural networks in light of the minicolumn hypothesis",
+        "abstract": "Modularity in neural networks is a term with multiple interpretations. On the one hand, modularity clearly defines a structural property characterized by sparseness and clustering of neurons. On the other hand, the term modularity in the literature often does not specify function specificity and instead works with field-specific assumptions. Therefore, this narrative review details the underrepresented dichotomy between single-function and multi-function modules as it emerged through cognitive science and bled its way into modern machine learning. Specifically, this review focuses on the generalist module. We define the generalist module as being a structural module that has been trained to perform in multiple roles, thus generalizing to many inputs. Then, we tie this module historically, structurally, and functionally to the minicolumn, a structure in the brain that repeats to form the neocortex. By gathering works consistent with this phenomenon and describing its properties, we detail a module that is capable of many collective intelligence benefits: generalization, scalability, and adaptability-a module that can challenge longstanding problems in AI today such as energy efficiency. However, while promising empirical results suggest such systems can generalize to out-of-distribution problems, theoretical results are still lacking. With this review, we hope to connect unfamiliar communities and bodies of literature to facilitate future work toward adaptable, green, and general AI.",
+        "venue": "Neural Networks",
+        "link": "https://doi.org/10.1016/j.neunet.2026.109928",
+        "published": "2026-11-17",
+        "is_arxiv": false
       }
     ],
     "Topic: Qcd Matter": [
@@ -190221,17 +190261,6 @@
         "link": "https://doi.org/10.48550/arxiv.2311.10598",
         "published": "2023-11-17",
         "is_arxiv": true
-      }
-    ],
-    "Topic: Qcd Equation State": [
-      {
-        "first_author": "Manjunath Omana Kuttan",
-        "title": "QCD Equation of State of Dense Nuclear Matter from a Bayesian Analysis of Heavy-Ion Collision Data",
-        "abstract": "Bayesian methods are used to constrain the density dependence of the QCD equation of state (EOS) for dense nuclear matter using the data of mean transverse kinetic energy and elliptic flow of protons from heavy ion collisions (HICs), in the beam energy range sNN=2–10 GeV. The analysis yields tight constraints on the density dependent EOS up to 4 times the nuclear saturation density. The extracted EOS yields good agreement with other observables measured in HIC experiments and constraints from astrophysical observations both of which were not used in the inference. The sensitivity of inference to the choice of observables is also discussed.Received 14 December 2022Revised 24 April 2023Accepted 18 October 2023DOI:https://doi.org/10.1103/PhysRevLett.131.202303Published by the American Physical Society under the terms of the Creative Commons Attribution 4.0 International license. Further distribution of this work must maintain attribution to the author(s) and the published article's title, journal citation, and DOI. Funded by SCOAP3.Published by the American Physical SocietyPhysics Subject Headings (PhySH)Research AreasEquations of state of nuclear matterRelativistic heavy-ion collisionsTransport in heavy-ion collisionsTechniquesBayesian methodsMachine learningNuclear Physics",
-        "venue": "Physical Review Letters",
-        "link": "https://doi.org/10.1103/physrevlett.131.202303",
-        "published": "2023-11-16",
-        "is_arxiv": false
       }
     ],
     "Topic: Cellular Immunity Primary": [
