@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-15T00:30:58.034601+00:00",
+  "generated_at_utc": "2026-12-16T00:26:57.774442+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30763,
+  "total_papers": 30770,
   "categories": {
     "LLM": [
       {
@@ -15,6 +15,24 @@
         "link": "https://doi.org/10.1145/3845814.3850063",
         "published": "2027-04-10",
         "is_arxiv": false
+      },
+      {
+        "first_author": "Eunyeong Ko",
+        "title": "Low-Rank Recurrent Spiking Encoder for Implantable Speech Brain-Computer Interfaces",
+        "abstract": "Fully implantable speech brain-computer interfaces require a neural encoder that runs within a tight power budget, while the most accurate intracortical speech decoders rely on dense recurrent networks. This study proposes a spiking neural network encoder for implantable speech decoding that combines a low-rank input layer with recurrent spiking connections. In a spiking encoder with the standard patched input, almost all of the energy comes from the dense input projection rather than from the spiking computation. The low-rank input layer reduces the encoder energy eightfold, and the recurrent spiking connections supply the temporal context that a feedforward layer lacks and stabilize training across seeds. On the Brain-to-Text '25 baseline pipeline with language model rescoring, the proposed encoder reaches a word error rate of 10.11% at 23 times less energy than the baseline recurrent encoder. With 3-bit weights, the precision of low-power synaptic storage, it degrades about three times less than a recurrent encoder of comparable energy, in both phoneme and word error rate, and becomes the more accurate of the two. The difference arises mainly in the layers after the shared down-projection, where the spiking encoder propagates binary spikes rather than a continuous hidden state. Spiking encoders therefore become attractive once the weight precision of an implant is taken into account, rather than the operation count alone.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.21597v1",
+        "published": "2026-12-14T06:40:34Z",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Wenjie Wei",
+        "title": "Spike-driven Drifting Model for Image Generation",
+        "abstract": "Spiking neural networks (SNNs) offer a promising paradigm for energy-efficient image generation through binary spikes and event-driven computation. Recent studies have advanced SNNs' generative capabilities through diffusion modeling. However, these models rely on iterative denoising, with each iteration requiring a full network evaluation over multiple internal spiking time steps. This repeated computation incurs substantial inference costs. In this paper, we propose Spike-Drift, the first spike-driven drifting model for direct image generation. Specifically, we first construct a baseline that combines a diffusion transformer-based spiking image generator with a feature-space drifting objective. This baseline maps random noise directly to images in a single forward pass. However, we identify it suffers from an update prediction mismatch: parameter updates predicted to bring generated features closer to the drifting target may instead move them farther away, hindering effective training. To address this mismatch, we propose spike change calibration (SCC), which computes a correction matrix online using changes in input currents and output spikes across parameter updates. SCC calibrates predicted spike changes against actual changes and applies the same correction to modulate gradients during subsequent backpropagation. Experiments across multiple datasets demonstrate the effectiveness of Spike-Drift with SCC. On CelebA, our generator achieves an FID of 14.81 with 5.93M parameters, reducing FID by 23.5% and network evaluations from 1,000 to one compared with an advanced spiking diffusion method. These results position Spike-Drift as a promising step toward energy-efficient generative modeling on resource-constrained devices.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.19206v1",
+        "published": "2026-12-11T05:34:39Z",
+        "is_arxiv": true
       },
       {
         "first_author": "Sihang Guo",
@@ -20095,6 +20113,15 @@
         "is_arxiv": false
       },
       {
+        "first_author": "Nithil Harris Manimaran",
+        "title": "Single-Device Physical Reservoir Computing for Physiological Sensing and Neuromorphic Hardware Monitoring",
+        "abstract": "Continuous monitoring with edge AI hardware requires temporal signal processing with limited device count, and readout complexity. Physical reservoir computing (PRC) uses intrinsic material dynamics to process temporal signals, but how much computational capability a single device can provide before additional reservoir becomes necessary remains unclear. Here, we combine experiments and physics-based modeling to investigate the capability and limits of single-device reservoirs based on dual-gate WSe2 and MoS2 electric double layer transistors. An auxiliary gate adjusts the operating point within the voltage range for volatile operation, while ionic accumulation and relaxation provide nonlinear conductance modulation and fading memory. For ECG arrhythmia classification, matching the input timing to the reservoir relaxation increases experimental accuracy from approximately 76% to 97%, using one physical device, one sampled state per input and readout weight applied at every time step. Accelerating the reservoir dynamics enables processing at the selected acquisition rate with approximately 95% accuracy in an emulated edge-sensing scenario. We further introduce single-device physical reservoir computing for detecting neuron faults in a separate spiking neural network, achieving experimental accuracies near 99% for normal-versus-faulty SNN spike sequences applied to the device. Simultaneously distinguishing all faulty activity is more challenging for the present single-device implementation, while modeling shows that additional reservoir responses can improve class separation. These results demonstrate that a single device with a simple readout can provide high classification accuracy for selected physiological sensing and neuromorphic fault-monitoring tasks, supporting compact implementations with limited reservoir and readout resources.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.19392v1",
+        "published": "2026-12-11T21:13:52Z",
+        "is_arxiv": true
+      },
+      {
         "first_author": "Riccardo Revalor",
         "title": "SHARP: Sparse Hardware for Accurate Recurrent Processing",
         "abstract": "Spiking neural networks (SNNs) promise energy-efficient inference, since silent neurons trigger no synaptic computation. On Graph- ics Processing Units (GPUs), however, every neuron in an SNN is updated at every step. Most SNNs use point neurons, which sum all inputs into one membrane potential. Dendritic neurons split their inputs among branches with their own time constants. They improve accuracy on temporal tasks but add state to every neu- ron, and, to our knowledge, no FPGA accelerator supports them in recurrent SNNs. We present Sharp, an event-driven FPGA ac- celerator for recurrent SNNs with dendritic neurons. In Sharp, a spike costs one multiply-accumulate per neuron for any number of branches. Its formally verified primitives make it bit-exact with an FP32 reference. On an AMD Alveo U55C, it has up to 19x higher throughput and 45x less energy than a compiled GPU at batch 1, and up to 1.9x and 4.3x at batch 64. Dendrites add 15.1 accuracy points on average, which wider point models do not reach.",
@@ -20133,9 +20160,9 @@
       {
         "first_author": "Michail Rontionov",
         "title": "NIR2FPGA: Compiling Dataflow Accelerators from the Neuromorphic Intermediate Representation",
-        "abstract": "Neuromorphic computing algorithms and hardware exploit temporal sparsity of neural computation to reduce energy and latency relative to conventional neural networks. The co-design gap between neuromorphic hardware and software platforms remains a significant barrier to progress in the field. The Neuromorphic Intermediate Representation (NIR) addresses this by formalising computations as platform-independent graphs of dynamical systems, representing neuromorphic computations as a composition of ``primitives'' which build up complex models or spiking neural networks (SNNs). NIR has been used as a comparability layer across platforms, but its effectiveness in communicating semantics is untested. In this paper, we test this assumption by constructing a compiler that lowers a NIR graph into a digital circuit, executable by an FPGA. We (1) establish a theoretical framework to carry NIR primitives across various computational environments, (2) implement a toolchain, \\NAME, to compile an input NIR graph into a streaming dataflow accelerator optimised for throughput, and (3) evaluate our claimed advantages using the output accelerator targeting a PYNQ-Z2 FPGA. To evaluate the effectiveness of primitive-level verification, we show the discretisation and quantisation effects of our accelerator, which outlines how an accelerator can be verified bottom up. We demonstrate general applicability by successfully compiling a spiking wavelet encoder for the MIT-BIH dataset and a dense network solving MNIST. The wavelet encoder is able to effectively encode a signal from the MIT-BIH dataset at 2,848 samples per second, and the MNIST network compares favourably in performance and utilisation metrics, processing 2.8x more images than Spiker+. This work demonstrates a novel FPGA dataflow compilation using NIR as the input representation, and lays for future NIR iterations.",
+        "abstract": "Neuromorphic computing algorithms and hardware exploit temporal sparsity of neural computation to reduce energy and latency relative to conventional neural networks. The co-design gap between neuromorphic hardware and software platforms remains a significant barrier to progress in the field. The Neuromorphic Intermediate Representation (NIR) addresses this by formalising computations as platform-independent graphs of dynamical systems, representing neuromorphic computations as a composition of ``primitives'' which build up complex models or spiking neural networks (SNNs). NIR has been used as a comparability layer across platforms, but its effectiveness in communicating semantics is untested. In this paper, we test this assumption by constructing a compiler that lowers a NIR graph into a digital circuit, executable by an FPGA. We (1) establish a theoretical framework to carry NIR primitives across various computational environments, (2) implement a toolchain, NIR2FPGA, to compile an input NIR graph into a streaming dataflow accelerator optimised for throughput, and (3) evaluate our claimed advantages using the output accelerator targeting a PYNQ-Z2 FPGA. To evaluate the effectiveness of primitive-level verification, we show the discretisation and quantisation effects of our accelerator, which outlines how an accelerator can be verified bottom up. We demonstrate general applicability by successfully compiling a spiking wavelet encoder for the MIT-BIH dataset and a dense network solving MNIST. The wavelet encoder is able to effectively encode a signal from the MIT-BIH dataset at 2,848 samples per second, and the MNIST network compares favourably in performance and utilisation metrics, processing 2.8x more images than Spiker+. This work demonstrates a novel FPGA dataflow compilation using NIR as the input representation, and lays for future NIR iterations.",
         "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2612.04296v1",
+        "link": "https://arxiv.org/abs/2612.04296v2",
         "published": "2026-12-02T18:32:16Z",
         "is_arxiv": true
       },
@@ -77724,7 +77751,7 @@
         "title": "RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition",
         "abstract": "Spiking neural networks and state-space models offer complementary approaches to efficient sequence processing, combining sparse event-driven computation with scalable long-range modelling without quadratic dependence on sequence length. Existing spiking state-space models focus largely on generic sequence modelling, with limited exploration in radar sensing and signal processing. We propose radar-oriented spiking state-space models (RFspkSSM), built around a second-order oscillatory spiking state-space model (OscSpikeSSM) that combines trainable neuronal parameterisations with stability-constrained oscillatory dynamics. For radar sensing, the core extends to structured point clouds, multi-view heatmaps, and radar-IMU representations spanning applications such as activity and gesture recognition, 3D human and hand pose estimation, and raw FMCW signal processing. Across ten benchmark datasets, RFspkSSM efficiently outperform baselines. More specifically, RFspkSSM attains 96.8% accuracy in radar gesture recognition, reduces pose centre-distance error to 9.2 cm (3.41 x lower), uses up to 125 x fewer parameters for mmWave recognition, and achieves up to 3.6 x lower theoretical compute energy in radar signal processing. Our results show that RFspkSSM generalises across heterogeneous sequence and radar representations, combining strong task performance with efficient modelling that learns spectral processing from sequence data.",
         "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2612.15153v1",
+        "link": "https://arxiv.org/abs/2612.15153v2",
         "published": "2026-12-09T15:29:19Z",
         "is_arxiv": true
       },
@@ -107889,6 +107916,15 @@
     ],
     "Edge AI & Embedded": [
       {
+        "first_author": "Sebastian Fieldhouse",
+        "title": "Spikemaxxing: more expression per spike at less hardware cost using learned reordering matrices",
+        "abstract": "Motivated by the issue of power consumption of AI algorithms in digital hardware, we propose a novel low power neural network layer, which we call LacyNet, an anagram of ``latency\", that processes one-hot input and output vectors using time based encoding. LacyNet is built from lower-triangular rectangular injection matrices, and we design it to have a parallelized form that enables parallel training on GPUs as well as a causal recurrent format that can be used to run inference online in a similar manner to spiking neural networks (SNNs). We then show that because our LacyNet can learn to flexibly control output spiking time, it outperforms a single leaky-integrate and fire (LIF) layer in a host of empirical computational expressivity tasks. Additionally, we show that LacyNet's accuracy can scale with depth, and we achieve 67.31\\% accuracy on the Spiking Heidelberg Digits dataset encoded using time-to-first spike, 11\\% more than an LIF baseline. Finally, we implement LacyNet and an LIF baseline in both synchronous and asynchronous digital circuits to provide strong evidence that it has a power consumption advantage due to decreased transistor switching.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.21544v1",
+        "published": "2026-12-14T06:03:18Z",
+        "is_arxiv": true
+      },
+      {
         "first_author": "Pooja Plavilayil Anil",
         "title": "Energy-efficient End-to-End Communication System with Spiking Neural Networks",
         "abstract": "2030 is expected to witness the first commercial 6G systems. However, traditional modular communication architectures cannot meet the latency, optimisation, and integration requirements demanded by various sub-millisecond, data-intensive emerging 6G applications. End-to-end (E2E) communication addresses these limitations by replacing traditional processing blocks with neural networks. Nevertheless, conventional artificial neural networks (ANNs) in E2E systems use dense computation. This results in substantial energy consumption and computational resource requirements, which may not be feasible in resource constrained devices. This paper addresses the aforementioned challenge by developing a spiking neural network (SNN) encoder that targets lower encoder inference energy while maintaining communication reliability. In particular, the SNN encoder combines sparse spike activity, sinusoidal temporal modulation, and weighted temporal aggregation to map one-hot encoded messages to distinguishable transmit signals. The model is evaluated across antenna configurations and SNN timesteps to investigate the bit error rate (BER)-energy trade-off. The simulation results show that the SNN encoder achieves comparable BER under suitable timestep selections, while reducing the average estimated encoder energy by 68.93%, 52.20%, and 35.69% for SNN timesteps 2, 3, and 4, respectively, across five antenna configurations. These findings highlight the potential of the proposed SNN encoder for energy-efficient E2E communication systems.",
@@ -115115,6 +115151,15 @@
         "is_arxiv": false
       },
       {
+        "first_author": "Колесов Сергей Александрович",
+        "title": "Разработка интерфейса мозг-компьютер на основе нейрогарнитуры Neuroplay-8C",
+        "abstract": "Работа посвящена разработке интерфейса «мозг-компьютер» (ИМК) по парадигме образов моторной активности. Для регистрации электроэнцефалограммы (ЭЭГ) использовалась нейрогарнитура Neuroplay-8C. В ходе работы разработана система разметки данных ЭЭГ, предложены этапы предобработки и декодирования ЭЭГ учитывая особенность выбранной парадигмы. Тестирование разработанного ИМК в смоделированных условиях показало, точность определения команды – 69,5 % с реализуемой частотой до 10 команд в минуту.",
+        "venue": "Системный анализ в проектировании и управлении",
+        "link": "https://doi.org/10.18720/spbpu/2/id26-480",
+        "published": "2026-12-14",
+        "is_arxiv": false
+      },
+      {
         "first_author": "Wenjie Wei",
         "title": "Event-driven learning for spiking neural networks",
         "abstract": "",
@@ -115484,12 +115529,23 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Inter-Patient Heterogeneity": [
+      {
+        "first_author": "Christopher R. Husted",
+        "title": "Multi-omic longitudinal analysis of canine osteosarcoma identifies inter-patient heterogeneity and immune enrichment in metastatic lesions",
+        "abstract": "Osteosarcoma (OS) exhibits substantial genomic complexity and inter-patient heterogeneity, necessitating longitudinal, patient-matched analyses to understand acquired features of tumor evolution. However, most published OS data is limited to primary tumor samples, constraining insight into patient-specific resistance mechanisms. To address this, we characterized the genomic landscape of paired primary and metastatic tumor samples from dogs with spontaneous OS. Whole-genome and single-cell RNA sequencing reveal mutation and gene expression profiles that are predominantly organized by patient identity. Mutational burden and pathway alterations, including those involving PI3K, NOTCH, TP53, MAPK, RTK-RAS, DNA-damage repair, and epigenetic regulation, were identified in both primary and metastatic samples. Mutations present in tumor tissue are readily detectable in paired cfDNA samples, demonstrating the assay’s usefulness for minimally invasive detection of tumor alterations. Analysis of bulk RNA-seq data to estimate cell-type composition shows greater representation of immune cells in metastases, underscoring the importance of the metastatic immune microenvironment. These findings show that patient-specific genomic and transcriptional programs are preserved across disease stage, with modest increases in mutation burden and immune representation in metastatic samples.",
+        "venue": "Communications Biology",
+        "link": "https://doi.org/10.1038/s42003-026-11505-0",
+        "published": "2026-12-14",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Correlation Functions": [
       {
         "first_author": "Yuan Qi-wei",
         "title": "Femtoscopic correlation functions between the lightest charmed hadrons",
         "abstract": "Femtoscopic momentum correlation functions provide a unique probe of the low-energy interactions between short-lived charmed hadrons, which are inaccessible to conventional scattering experiments. In this work, we calculate the correlation functions of the lightest charmed-hadron pairs— D[+]D[+], D[0]D[0], D[+]D[0], and c c[+]—in Pb–Pb collisions at _{NN} = 5.02 TeV. Since no established near-threshold molecular state is known to dominate these channels, their non-perturbative dynamics is comparatively simple, making them ideal reference systems for charmed-hadron interaction studies. The relative source functions are obtained from Parton–Hadron–String Dynamics (PHSD) simulations and exhibit species-dependent, non-Gaussian shapes that narrow from central to peripheral collisions. The strong interactions are described by a one-boson-exchange potential and an effective-field-theory (EFT) contact interaction for DD, and by the contact interaction for _c_c, with parameters calibrated to the available lattice QCD scattering lengths and uncertainties propagated to all observables. Coulomb interactions and quantum-statistical effects are incorporated consistently in the predicted correlation functions. We find that the D[+]D[0] channel, being free of Coulomb distortion and identical-particle interference, offers the cleanest access to the repulsive DD strong interaction, whereas the c c[+] correlation is most pronounced in peripheral collisions, where the compact source enhances the low-momentum signal. We note that the _c_c interaction strength is calibrated to lattice QCD results obtained at a nonphysical pion mass, and the possible pion-mass dependence of this input is not quantified here. Within the stated lattice constraints and the PHSD source model, these results provide a benchmark estimate and an analysis framework for forthcoming femtoscopic measurements by the ALICE experiment; the quoted uncertainty bands propagate only the lattice scattering-length input.",
-        "venue": "Physical review. D/Physical review. D.",
+        "venue": "Physical Review D",
         "link": "https://doi.org/10.1103/gzzj-s7lg",
         "published": "2026-12-11",
         "is_arxiv": false
@@ -115509,7 +115565,7 @@
         "first_author": "Jun-Jie Liu",
         "title": "Singly heavy tetraquarks",
         "abstract": "In this work, we carry out a systematic study of the spectra of the 1 S -wave states for the whole singly heavy tetraquark systems within a semirelativistic hybrid quark potential model, in which both the one-gluon exchange (OGE) and one-boson exchange (OBE) interactions are included. Furthermore, the fall-apart decays of S -wave channels are evaluated with the quark exchange model by combining the obtained spectra. It is found that besides the OGE potentials, the OBE potentials play crucial roles for describing the spectrum. All of our obtained states lie far above the lowest dissociation meson-meson threshold. They are compact states with relatively narrow fall-apart widths ∼ 1 – 120 MeV. The D s 0 (2317), D s 1 (2460), T b s ¯ (5568), and T c s ¯ (2327) resonances reported from experiments cannot be explained as compact tetraquarks. While the T c ¯ s ¯ 0 (2870) and T c s ¯ 0 (2900) favor the tetraquark states with I J P = 0 0 + and 10 +, i.e., T (c ¯ s ¯ [u d]) 0 + 0 (2919) and T (c n { s ¯ n ¯ }) 0 + 1 (2922), respectively. More singly heavy tetraquark states have good potentials to be observed in some of their dominant decay channels in experiments.",
-        "venue": "Physical review. D/Physical review. D.",
+        "venue": "Physical Review D",
         "link": "https://doi.org/10.1103/qzdm-dj69",
         "published": "2026-12-10",
         "is_arxiv": false
@@ -115628,7 +115684,7 @@
         "first_author": "Zhibin Li",
         "title": "Flavor-dependent QCD critical endpoint and dual-channel fluctuations from multicharge holography",
         "abstract": "We construct a thermodynamically self-consistent holographic QCD framework incorporating multiple conserved charges. By introducing three independent bulk U ( 1 ) gauge fields, our Einstein-Maxwells-dilaton (EMsD) model naturally accommodates the coupled chemical potential landscape ( μ B , μ Q , μ S ) inherent to realistic heavy-ion collisions. Crucially, thermodynamic consistency is enforced at the level of holographic renormalization, ensuring exact Maxwell cross-derivative relations without ad hoc patching. Calibrated exclusively at zero density, the model exhibits genuine predictive power for finite-density thermodynamics. We reveal that finite charge and strangeness densities induce pronounced nonmonotonic shifts in the critical endpoint (CEP) location. Furthermore, by mapping the freeze-out trajectories, we demonstrate that the allowed parameter bands robustly encompass empirical hadron resonance gas (HRG) fits. Within this physical regime, higher-order cumulant ratios for both net-baryon and net-charge channels exhibit coherent critical peaks at S N N ≈ 5 – 7 GeV , and the theoretical calculations show improved agreement with experimental results under the heavy-ion collision conditions ( ρ S = 0 , ρ Q / ρ B = 0.4 ) compared to the case μ S = μ Q = 0 . This hierarchical dual-channel signature provides a decisive, background-free strategy for the ongoing experimental search for the QCD critical point.",
-        "venue": "Physical review. D/Physical review. D.",
+        "venue": "Physical Review D",
         "link": "https://doi.org/10.1103/svtn-mc8x",
         "published": "2026-12-04",
         "is_arxiv": false
@@ -115661,7 +115717,7 @@
         "first_author": "Yago Bea",
         "title": "Relativistic Navier-Stokes description of the quark-gluon plasma radial flow",
         "abstract": "Using relativistic Navier–Stokes in the well-posed Bemfica–Disconzi–Noronha–Kovtun (BDNK) formulation, with a QCD equation of state and transport coefficients, we perform simulations that describe the radial flow in central Pb–Pb collisions measured at the LHC, providing a proof of principle for its viability in heavy-ion phenomenology. We identify causal frames that retain the Landau-frame interpretation, and verify frame robustness. M\"uller–Israel–Stewart simulations with identical input show large second-order effects, exceeding the frame dependence of relativistic Navier–Stokes, as well as causality violations.",
-        "venue": "Physical review. D/Physical review. D.",
+        "venue": "Physical Review D",
         "link": "https://doi.org/10.1103/czf3-qtl7",
         "published": "2026-12-03",
         "is_arxiv": false
@@ -115692,7 +115748,7 @@
         "first_author": "Ruixiang Chen",
         "title": "Medium effect on spin alignment of strange and charm vector mesons",
         "abstract": "Understanding the spin alignment of vector mesons in relativistic heavy-ion collisions requires a nonperturbative description of their spin-dependent in-medium properties. We investigate this problem within a unified four-flavor soft-wall holographic framework that combines an anisotropic Einstein–Maxwell–dilaton background at finite temperature, baryon chemical potential, and angular velocity. Spin alignment is determined from the medium-induced splitting of the spin-resolved vector-current spectral functions through an instantaneous freeze-out prescription. We systematically study the strange and charm vector mesons K * , ϕ , D * , D s * , and J / ψ and the dependence of their spin alignment on transverse momentum, rapidity, temperature, baryon chemical potential, and angular velocity. We find that the heavy charm vector mesons D * , D s * , and J / ψ mesons exhibit ρ 00 > 1 / 3 at low transverse momentum, whereas the light strange vector mesons K * and ϕ exhibit the opposite low-momentum behavior and angular distributions with ρ 00 < 1 / 3 . We trace this flavor-dependent separation to the different locations of the vacuum mass shell relative to the thermally shifted longitudinal and transverse spectral peaks. The results qualitatively reproduce several trends observed at low and intermediate transverse momentum. Spin alignment is insensitive to baryon chemical potential and only weakly affected by angular velocity. These results establish an equilibrium holographic baseline for vector-meson spin alignment across flavor sectors and help delineate the regimes in which additional mechanisms, such as nonequilibrium evolution, fluctuations, and hard production, become important.",
-        "venue": "Physical review. D/Physical review. D.",
+        "venue": "Physical Review D",
         "link": "https://doi.org/10.1103/lhxb-1bpw",
         "published": "2026-12-03",
         "is_arxiv": false
@@ -115712,7 +115768,7 @@
         "first_author": "Mattia Recchi",
         "title": "Imprints of the nuclear liquid-gas phase transition on net-baryon number fluctuations",
         "abstract": "We investigate net-baryon number fluctuations in the high-density, low-temperature region of the QCD phase diagram using the parity-doublet model (PDM) under the mean-field approximation. We compute the fluctuation ratios up to sixth order around the nuclear liquid-gas (LG) phase transition, where the high-order ratios are particularly sensitive. To connect the results with heavy-ion experiments, we test several different scenarios of chemical freeze-out. We find that near the LG transition the extracted fluctuations depend strongly on the choice of freeze-out curve. We self-consistently determine four freeze-out points from preliminary results of the STAR Collaboration. Comparing the experimental data with the PDM results along these four points, we find that the model describes the low energy (sqrt(sNN) less than or equal to 4 GeV) data well. This suggests that nucleon interactions and the LG phase transition may contribute significantly to the fluctuations in low energy heavy-ion collisions.",
-        "venue": "Physical review. D/Physical review. D.",
+        "venue": "Physical Review D",
         "link": "https://doi.org/10.1103/h234-7fz6",
         "published": "2026-12-03",
         "is_arxiv": false
@@ -115796,7 +115852,7 @@
         "first_author": "Si-Wei Dai",
         "title": "Unbiased data-driven determination of the nuclear dipole amplitude in the color glass condensate",
         "abstract": "Gluon saturation limits the growth of parton densities at small Bjorken- x and is expected to be most pronounced in heavy nuclei. Yet quantitative extractions of the nuclear gluon dipole amplitude have long relied on parametrized initial conditions, introducing uncontrolled model dependence that obscures genuine nuclear effects. We introduce a physics-informed neural-network framework that embeds the collinearly improved Balitsky-Kovchegov evolution equation directly into the training objective, allowing the impact-parameter-averaged dipole amplitude to be determined from data without assuming a functional form for its initial condition. Applying this framework to forward-hadron nuclear-modification-factor and coherent J / ψ photoproduction data, we extract the Pb 208 dipole amplitude at x 0 = 0.01 with QCD evolution and momentum-space positivity enforced throughout training. The evolved amplitude reproduces the measured cross sections across the available kinematic range and yields a saturation-scale ratio Q s 0, Pb 2 / Q s 0, p 2 = 3.1 7 − 0.10 + 0.17, consistent with simple geometric scaling. The extracted Pb initial condition is well described by a McLerran-Venugopalan-type form, in contrast to the proton, reflecting the higher color-charge density of a large nucleus. Using the same amplitude, we predict the rapidity dependence of the transverse-momentum ratio in p p, p Pb, and Pb p collisions, finding agreement with recent LHCb measurements at low multiplicity without any system-dependent parameters. This work provides the first unbiased, data-driven determination of nuclear structure in the saturation regime and establishes a general strategy for embedding nonlinear evolution equations into machine-learning extractions of dynamically constrained observables.",
-        "venue": "Physical review. D/Physical review. D.",
+        "venue": "Physical Review D",
         "link": "https://doi.org/10.1103/yncx-zx1c",
         "published": "2026-12-01",
         "is_arxiv": false
@@ -115871,12 +115927,23 @@
         "is_arxiv": true
       }
     ],
+    "Topic: Charged-Particle Multiplicity": [
+      {
+        "first_author": "B. E. Aboona",
+        "title": "Charged-Particle Multiplicity Dependence of Net-Proton Cumulants in Zr+Zr and Ru+Ru Collisions at sNN = 200 GeV",
+        "abstract": "We present measurements of cumulants of the event-by-event net-proton distribution at mid-rapidity, and their ratios, up to the sixth order as a function of charged-particle multiplicity in 40 96 Zr+ 40 96 Zr and 44 96 Ru+ 44 96 Ru (isobar) collisions at a nucleon–nucleon center-of-mass energy ( s NN ) of 200 GeV. The data were collected by the STAR experiment, with a total of two billion events recorded for each collision system. The measurements are compared with those obtained from p + p and Au+Au collisions at the same center-of-mass energy. The higher-order cumulant ratios C 4 / C 2 and C 6 / C 2 show a decreasing trend with increasing charged-particle multiplicity in each of the collision systems, while C 5 / C 1 shows only a weak multiplicity dependence within uncertainties. The isobar results follow the dependence observed in the Au+Au data. The overall trend of the higher-order cumulant ratios is a progressive approach with increasing multiplicity, within uncertainties, toward predictions by Lattice Gauge Theory for thermalized QCD matter undergoing a crossover transition.",
+        "venue": "Physics Letters B",
+        "link": "https://doi.org/10.1016/j.physletb.2026.141175",
+        "published": "2026-12-01",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Spin Hydrodynamic Attractor": [
       {
         "first_author": "Qi Zhou",
         "title": "Projective origin of the spin hydrodynamic attractor and its resurgent repeller",
         "abstract": "We investigate the projective and resurgent structure of a spin hydrodynamic attractor in Bjorken expansion. We show that the nonlinear spin solution family is determined by the projective classes of the two dimensional linear solution space, with the attractor and repellor corresponding to two distinguished projective directions and the linear modes ratio generating the full one-parameter transseries tower. Using the projective transseries structure, we show analytically that the data of repellor are encoded in the Borel-Stokes structure of the attractor expansion. These results provide an explicit analytic realization of resurgence relations that are often extracted through high order expansions and numerical Borel analysis, and yield a unified description of the attractor, the repellor, and their Borel-Stokes connection in minimal causal spin hydrodynamics.",
-        "venue": "Physical review. D/Physical review. D.",
+        "venue": "Physical Review D",
         "link": "https://doi.org/10.1103/q4lg-1jnj",
         "published": "2026-12-01",
         "is_arxiv": false
@@ -116990,7 +117057,7 @@
         "first_author": "Fernando César Sobrinho",
         "title": "Probing the X (3700) through two-photon D D ¯ production in ultraperipheral collisions and at the EIC",
         "abstract": "We investigate near-threshold production of the scalar D D ¯ molecular candidate X (3700) through two-photon fusion in ultraperipheral collisions and at the EIC. The charged and neutral production amplitudes are dressed with a three-channel Bethe-Salpeter interaction in the { D + D −, D 0 D ¯ 0, D s + D s − } basis. Including the virtual D s D ¯ s channel shifts the bound-state pole from 3.7162 to 3.7205 GeV while preserving the characteristic continuum pattern: final-state interactions enhance the charged channel and suppress the neutral one. Over 3.70 ≤ W ≤ 3.85 GeV, the central calculation gives a charged-channel enhancement of order 13 and a neutral-channel ratio of about 0.34 in both collision systems. Variations of the main model inputs produce sizeable, nonstatistical sensitivity ranges without changing this qualitative behavior. The most direct normalization-independent observable is the integrated charged-to-neutral ratio, which changes from about 0.043 at bare level to 1.70 after final-state interactions.",
-        "venue": "Physical review. D/Physical review. D.",
+        "venue": "Physical Review D",
         "link": "https://doi.org/10.1103/w6qz-cckc",
         "published": "2026-11-24",
         "is_arxiv": false
@@ -117023,7 +117090,7 @@
         "first_author": "Yu‐Jie Huang",
         "title": "D 0 − D s + elliptic-flow splitting under event-shape engineering: A probe of sequential charm hadronization",
         "abstract": "Recent work has proposed sequential hadronization of open-charm hadrons in the quark-gluon plasma, wherein more tightly bound species such as D s + form earlier near 1.2 T c and D 0 forms later at T c. That work showed that this mechanism naturally reverses the sign of the D 0 − D s + elliptic-flow splitting Δ v 2 ≡ v 2 (D 0) − v 2 (D s +) relative to the conventional simultaneous baseline. In this work, we demonstrate that event-shape engineering (ESE) provides a sharper discrimination between the two pictures than inclusive measurements alone. By selecting large- q 2 and small- q 2 events in 0–10% and 30–50% centrality classes in Pb–Pb collisions at s NN = 5.02 TeV, we show that the geometry-driven enhancement of charm-meson v 2 can be separated from the hadronization-time response: the positive Δ v 2 (D 0 − D s +) at intermediate p T in the sequential scenario grows systematically with q 2, while the corresponding response slope χ reveals a species-dependent hierarchy χ (D 0) > χ (D s +) that is robust against the overall flow normalization and absent in the simultaneous baseline. In the simultaneous case, the splitting is near zero or negative and does not follow the same geometry scaling. Notably, the semicentral 30–50% class emerges as the optimal window, because the nonmonotonic interplay between quark-gluon plasma lifetime and initial eccentricity maximizes the late-stage flow conversion. The q 2 ratios of the D s + / D 0 yield ratio remain close to unity, supporting that the splitting is a dynamical flow effect rather than a chemical yield modification. These results suggest Δ v 2 (D 0 − D s +) and the response slope",
-        "venue": "Physical review. D/Physical review. D.",
+        "venue": "Physical Review D",
         "link": "https://doi.org/10.1103/bjgq-58yt",
         "published": "2026-11-23",
         "is_arxiv": false
@@ -117056,7 +117123,7 @@
         "first_author": "Luciano M. Abreu",
         "title": "Probing the G (3900) state in heavy-ion collisions",
         "abstract": "We investigate the interactions of the recently confirmed exotic hadron G (3900) —with quantum numbers J P C = 1 − − —with the hadronic medium composed of light mesons produced in heavy-ion collisions. Using an effective Lagrangian approach, we compute both vacuum and thermally averaged cross sections for processes such as G (3900) + π → D (*) + D ¯ (*) and their inverse reactions. Following recent proposals, the G (3900) is interpreted as a P -wave D D ¯ * / D * D ¯ molecular state. The resulting thermally averaged cross sections are employed in a rate equation to determine the time evolution of the G (3900) multiplicity, with initial conditions provided by statistical and coalescence hadronization models. We find that the large decay width of the G (3900) leads to a strong suppression of its abundance during the hadronic phase. Although decay is the dominant depletion mechanism, the full kinetic evolution shows that regeneration through inverse reactions becomes relevant at intermediate and late times, making the final yield different from that obtained from a decay-only treatment. The final G (3900) multiplicity is considerably smaller than that of the Z c (3900), under the assumptions adopted here.",
-        "venue": "Physical review. D/Physical review. D.",
+        "venue": "Physical Review D",
         "link": "https://doi.org/10.1103/nxdr-1l99",
         "published": "2026-11-20",
         "is_arxiv": false
@@ -117277,7 +117344,7 @@
         "first_author": "Zi-ning Wang",
         "title": "Fierz-complete four-quark interactions and the QCD phase diagram",
         "abstract": "The dynamics of Fierz-complete four-quark interactions and its influence on the QCD phase diagram have been investigated within the functional renormalization group approach to QCD at finite temperature and densities. It is found that in the vacuum the pion and sigma channels play the overwhelmingly dominant role, and all the other channels are negligible. However, when it is near the critical end point (CEP), the magnitude of four-quark couplings in other channels increases sizably, and they become more and more important. In comparison to the single scalar-pseudoscalar channel of four-quark interactions, the dynamics of Fierz-complete four-quark interactions increases a bit the curvature of the phase boundary and moves the CEP to the location of larger baryon chemical potential and smaller temperature.",
-        "venue": "Physical review. D/Physical review. D.",
+        "venue": "Physical Review D",
         "link": "https://doi.org/10.1103/ymgd-32dj",
         "published": "2026-11-17",
         "is_arxiv": false
@@ -117357,7 +117424,7 @@
         "first_author": "João Barata",
         "title": "Early-time dynamics of heavy-ion collisions through energy correlators: Celestial blocks and the spacetime structure of out-of-equilibrium QCD matter",
         "abstract": "Ultrarelativistic heavy-ion collisions provide a unique window into far-from-equilibrium states of QCD matter. The initial stages of these events are characterized by highly anisotropic, nonthermal dynamics that precede hydrodynamization, yet they remain largely inaccessible through conventional soft observables. In this work, we show that the substructure of midrapidity jets provides direct sensitivity to the spacetime structure of this early, anisotropic phase. Using classical Yang-Mills simulations and effective kinetic theory to model the early time evolution of the jet quenching parameter, we compute the contribution of a single g → c c ¯ splitting to the azimuthally differential energy-energy correlator within the Baier-Dokshitzer-Mueller-Peigné-Schiff-Zakharov (BDMPS-Z) framework, as a controlled proof of principle. By decomposing the result into celestial blocks, we isolate the coefficients that encode the anisotropic geometry and dynamics of the underlying medium. We identify an observable that couples directly to spatial anisotropies in the out-of-equilibrium QCD matter and also discuss the impact of medium response on its behavior. We further extend our study to midrapidity jets generated with the Monte-Carlo, adjusted to incorporate an anisotropic medium background, and find that the observable remains sensitive to directional medium effects at the level of reconstructed jets, providing a complementary test of the effect identified analytically and motivating experimental searches for azimuthal jet substructure as a probe of the early time anisotropic matter. Finally, we discuss how higher-point energy correlators and generalized energy-flow operators can enhance the sensitivity to the microscopic structure of far-from-equilibrium QCD matter.",
-        "venue": "Physical review. D/Physical review. D.",
+        "venue": "Physical Review D",
         "link": "https://doi.org/10.1103/3hn6-crj6",
         "published": "2026-11-16",
         "is_arxiv": false
