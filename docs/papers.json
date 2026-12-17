@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-16T00:26:57.774442+00:00",
+  "generated_at_utc": "2026-12-17T00:24:04.387492+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30770,
+  "total_papers": 30778,
   "categories": {
     "LLM": [
       {
@@ -159,6 +159,15 @@
         "link": "https://doi.org/10.1007/978-981-92-8146-6_20",
         "published": "2026-11-24",
         "is_arxiv": false
+      },
+      {
+        "first_author": "Feng Cheng",
+        "title": "Gossamer: A Utility-Driven Architecture for Constant-Budget KV Cache Compression in Reasoning LLMs",
+        "abstract": "Transformer-based large language models (LLMs) are increasingly applied to complex reasoning tasks, yet their inference efficiency is fundamentally constrained by the rapid growth of the KV cache. As reasoning contexts extend to hundreds of thousands of tokens, the key-value (KV) cache becomes the dominant contributor to both memory footprint and bandwidth demand, tightly coupling computation with memory utilization and thereby limiting scalability. Existing compression methods, such as quantization and eviction, alleviate capacity pressure but remain purely algorithmic, often introducing additional passes and compute overhead that reduce system efficiency. This paper presents Gossamer, a KV cache compression architecture for reasoning LLMs that bridges the algorithm--system--hardware gap. Gossamer introduces a unified utility-based action framework that dynamically selects compression operations, quantization, merging, or eviction, under a constant KV cache budget. Through cross-domain co-design, we fuse cosine-similarity estimation directly into the attention computation, exploiting idle compute cycles to perform similarity evaluation without latency or bandwidth cost. We call this mechanism Free-Lunch Utilization. This enables real-time, fine-grained KV management with near-constant memory usage and negligible overhead. Under tight memory constraints, Gossamer sustains reasoning quality comparable to uncompressed inference while improving end-to-end throughput by up to 16.7$\\times$ over uncompressed baselines, 5.5$\\times$ and 4.9$\\times$ over the quantization-based Oaken and Ecco, and 1.8$\\times$ over the eviction-based R-KV.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.29497",
+        "published": "2026-11-22",
+        "is_arxiv": true
       },
       {
         "first_author": "Bassam El Said",
@@ -20111,6 +20120,15 @@
         "link": "https://doi.org/10.61877/ijmrp.v3i7.293",
         "published": "2027-07-25",
         "is_arxiv": false
+      },
+      {
+        "first_author": "Haihang Xia",
+        "title": "ITL-RSTDP: A Hardware-Efficient Reward-Modulated STDP Learning Engine with Intrinsic-Timing and Logarithmic Approximation",
+        "abstract": "Spiking neural networks (SNNs) have attracted increasing attention in applications such as communication systems and robotics due to their event-driven operation and low power consumption. Spike-timing-dependent plasticity (STDP) is widely adopted in SNNs for its event-driven and online learning capabilities. Reward-modulated STDP (R-STDP) extends conventional STDP by incorporating reward signals to enable task-oriented learning. However, large-scale SNNs require numerous R-STDP modules, imposing substantial hardware overhead. To address this challenge, this paper proposes intrinsic-timing and logarithmic-approximation R-STDP (ITL-RSTDP), which exploits intrinsic spike timing and approximate arithmetic to reduce computational complexity and hardware costs. Furthermore, a learning engine integrating leaky integrate-and-fire (LIF) neurons and ITL-RSTDP is developed and implemented on an FPGA. Compared with state-of-the-art designs, the proposed ITL-RSTDP FPGA implementation reduces LUT utilization by 9.48%, improves throughput by 44.88%, and decreases energy consumption per operation by 81.82%.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.24685v1",
+        "published": "2026-12-15T15:33:41Z",
+        "is_arxiv": true
       },
       {
         "first_author": "Nithil Harris Manimaran",
@@ -51376,6 +51394,15 @@
     ],
     "Learning Rules & STDP": [
       {
+        "first_author": "Ribka Tiruneh",
+        "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
+        "abstract": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks. The hippocampal CA3 region is believed to support associative memory through recurrent excitation, inhibitory regulation, and synaptic plasticity. Although full-scale CA3 models have demonstrated robust cell-assembly formation and retrieval, whether these functions persist in highly reduced networks with severe size and connectivity constraints remains unclear. We investigate associative memory and pattern completion in CA3-inspired spiking neural networks with three cell types, reduced by scale factors of 1:100, 1:1,000 and 1:10,000 and compare them with a full-scale model of 84,053 neurons. We propose a joint optimization of resting activity, firing rates and memory, and use it to tune the network parameters. We evaluate retrieval with a correlation-based reconstruction score. We also report other memory measures precision, recall, and the specificity of recall to the cued assembly. When half of an assembly was cued, the reduced networks completed patterns on held-out random seeds at least as accurately as the full-scale network and almost no cell outside the cued assembly fired. Even when only 30% of the assembly was cued, recall stayed accurate, failing only in cases of severe pattern degradation or insufficient training. One recall in the reduced networks required 51 to 904 times fewer synaptic operations than in the full-scale network, in which most synaptic operations were due to background activity and interneuron types not included in the reduced networks. These results indicate that core CA3-like associative-memory properties can persist under strong structural and activity constraints and motivate compact, biologically grounded approaches to neuromorphic memory.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.25084v1",
+        "published": "2026-12-15T18:42:20Z",
+        "is_arxiv": true
+      },
+      {
         "first_author": "Rahul Pemmaraju",
         "title": "Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection",
         "abstract": "While deep learning algorithms have achieved impressive performance for automatic arrhythmia detection, they typically require significant computational resources, making them infeasible for continuous on-device monitoring. In this work we introduce a neuromorphic architecture, a hierarchically-gated recurrent spiking neural network (HG-RSNN), whose learnable gates allow information to flow selectively between layers, enabling the extraction of multi-timescale features. Visualization of gate activity across time highlights important regions of ECG waveforms, providing a method for interpreting model activity. On a binary arrhythmia detection task using the MIT-BIH Arrhythmia Database, our model achieves an average area under the receiver-operator curve of 0.914, an improvement of +0.036 over a standard recurrent SNN, while requiring approximately $6\\times$ less energy. HG-RSNN performs comparably to non-spiking baselines while using $2$-$4\\times$ fewer parameters and $40$-$240\\times$ less estimated energy. We further show that HG-RSNN can be trained using a variant of eligibility propagation, a biologically plausible and memory-efficient approximation of backpropagation through time, with marginal loss in performance while requiring $13.5\\times$ less memory, indicating its potential for on-device learning.",
@@ -59396,6 +59423,15 @@
       }
     ],
     "Reservoir Computing": [
+      {
+        "first_author": "Wanhong HUANG",
+        "title": "Water Has No Constant Shape (水无常形): Where Fluid Computation Goes",
+        "abstract": "Modern computing rests upon a metaphysics of solidity: discrete registers, rigid walls, clocked isolation, and deterministic command over every interior degree of freedom. That architecture achieved extraordinary mastery over symbolic calculation, yet it encounters stiffening thermodynamic barriers, escalating epistemic opacity in neural networks, and conceptual breakdown whenever computation confronts open, living, non-equilibrium systems such as cities, ecosystems, and human institutions. This philosophical and scientific position paper examines where fluid computation goes once it stops imitating silicon logic gates and embraces its own physical ontology. Grounded in classical Chinese water philosophy, Western process and individuation thought, the philosophy of physical computation, and Generative-Relational Theory, the treatise develops a prose-centered framework built around the maxim that water has no constant shape (水无常形), remains formless between Heaven and Earth (无形于天地之间), takes the environment's shape as its own shape and propensity (形 and 势), and realizes the paired relational verse: water takes shape through its banks (因岸而成形), and a reflection has no roots, arising through the things it reflects (倒影无根,因物而生). The paper advances three core philosophical and scientific arguments inside a unified conceptual field-theoretic framework disciplined by strict engineering plausibility. First, the resistance of interior fluid dynamics to direct pointwise command expresses maximum relational receptivity. Global pressure constraints, viscous cascades, and non-equilibrium dissipation redirect programmability from the fluid interior to two coupled field-theoretic routes and their synthesis: introducing dynamical geography ($\\mathcal{G}(x, t)$), which reshapes the spatial banks, containers, and boundary topologies through which the fluid flows, and expanding interactive field coupling ($\\mathcal{C}$), which generalizes classical reservoir computing's single attached external field into heterogeneous multi-field physics inspired by the planetary ocean's simultaneous coupling to lunar orbital gravity, planetary rotation, thermal gradients, and chemical reaction-diffusion dynamics, unified through recursive co-design ($\\mathcal{G} \\times \\mathcal{C}$). Second, pairing this coupled matter-geography-interaction field theory with a dimensionless engineering plausibility filter separates scale-appropriate laboratory substrates from planetary metaphors, exposing concrete constraints of wall actuation latency, chemical fueling, cross-field crosstalk, and thermodynamic wall-plug efficiency while compelling revision of four inherited dogmas of physical computation. Third, in urban science and complex societies where full simulation remains impossible in principle, fluid computation operates with epistemic humility as a diagnostic lens for non-equilibrium circulation, structural bottlenecks, and generative value flows, uniting Ron Eglash's vernacular fractals, James C. Scott's critique of legibility, Elinor Ostrom's polycentric commons, and Dujiangyan's yielding hydraulic statecraft. Surveying six horizons of existing and conceptual future fluid hardware spanning metamorphic geographical banks, two-dimensional aqueous nanofluidic ionic memristors, active-matter and chemical-dynamical fluids, viscous electron and topological-vortex substrates, polariton quantum fluids of light, and consciously co-designed civic environmental systems, the paper delineates five failure modes fluid computation must avoid, situates the field within the transition from a Second Age of symbolic mastery to a Third Age of relational grounding, establishes an ethics of softness (天下之至柔) grounded in non-coercive stewardship, and concludes with a falsifiable Ten-Thesis Scientific Manifesto and three-horizon engineering-grounded research agenda for 2026–2040.",
+        "venue": "PhilPapers (PhilPapers Foundation)",
+        "link": "https://doi.org/10.17613/y78c0-jky53",
+        "published": "2026-12-06",
+        "is_arxiv": false
+      },
       {
         "first_author": "Nida Shahab",
         "title": "Brain-inspired spiking neural network frameworks for multimodal spatiotemporal brain data integration: a case study on EEG-fMRI data",
@@ -79062,6 +79098,15 @@
       }
     ],
     "Speech & Audio": [
+      {
+        "first_author": "Aleksandra Wisniewska",
+        "title": "Temporal Processing with Delays in Spiking Neural Networks for Intracortical Phoneme Decoding",
+        "abstract": "Spiking neural networks (SNNs) have recently shown promising results for efficient intracortical phoneme decoding, with connection delays improving performance under constrained model capacity. However, the mechanisms through which these delays contribute to phoneme decoding remain unclear. In this work, we investigate how connection delays affect temporal information processing and phoneme decoding across three independent participants. We examine how much historical neural information is retained in hidden representations and how phoneme decodability evolves relative to estimated emissions under the connectionist temporal classification (CTC) objective. Our results show that delays substantially reduce phoneme error rates across all three participants, with relative reductions ranging from 9.9 % to 27.4 %. Furthermore, delayed SNNs retain more recoverable information about past neural activity and exhibit higher phoneme decodability before the corresponding CTC emission. These findings suggest that synaptic delays help preserve temporally distributed neural information relevant to phoneme discrimination, providing insight into their contribution to intracortical speech decoding.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.23091v1",
+        "published": "2026-12-14T07:15:48Z",
+        "is_arxiv": true
+      },
       {
         "first_author": "Janna Steinebach",
         "title": "Evaluating speech-like distortion product otoacoustic emissions: a comparison of time- and frequency-domain metrics across three datasets",
@@ -115679,6 +115724,28 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Why Opms Matter": [
+      {
+        "first_author": "Oliver Case",
+        "title": "Movement, action, and the case for naturalistic neuroimaging: Why OPMs matter",
+        "abstract": "Contemporary neuroimaging has been optimised for experimental control rather than for the conditions under which neural systems evolved to operate. Accumulating theoretical and empirical work suggests that cognition, perception, and regulation emerge from ongoing sensorimotor coupling between brain, body, and environment. As a result, movement-restricted paradigms may systematically limit the questions we can ask and the phenomena we can observe. Recent advances in movement-tolerant neuroimaging now make it possible to study these processes directly, motivating a shift toward more naturalistic experimental designs. We focus on optically pumped magnetometers (OPMs) as they are uniquely placed to record neural and bodily signals within a single measurement framework. We synthesise evidence from computational neuroscience, interoception research, and embodied cognition to demonstrate why naturalistic neuroimaging is not merely complementary to static methods but necessary for understanding brain function as it evolved to operate. We detail how this relaxation of compliance constraints might accelerate clinical advances. This review makes the case that conceptualising the brain as a body-regulator engaged in active inference offers a broader perspective on the importance of movement-tolerant neuroimaging.",
+        "venue": "Imaging Neuroscience",
+        "link": "https://doi.org/10.1162/imag.a.1476",
+        "published": "2026-12-07",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Impossibility Barriers": [
+      {
+        "first_author": "Johel Padilla",
+        "title": "Bitwise Higher-Order Contingency Hardware Overcomes the Parity and Balanced-Fault Impossibility Barriers in Label-Free Neuromorphic Self-Repair (TauCore Open Silicon & C11 Suite v1.0.0)",
+        "abstract": "Open-source and patent-free (Apache License 2.0) semiconductor Built-In Self-Repair (BISR) hardware IP core (IEEE 1364/1800 Verilog RTL synthesized to CMOS standard cells via Yosys 0.71), native C11/ARM64 bitwise POPCNT^3 contingency engine, Python CLI/SDK, interactive 3-vertical browser simulator, SHA-256 pre-registered confirmatory benchmark, and 10 machine-checked Lean 4.14.0 theorems (0 sorry). Proves and resolves two classical impossibility barriers where firing-rate monitors, somatic Page CUSUM, homeostatic synaptic scaling, Kendall tau_b, and lag-one transmission efficacy fail: (1) combinatorial parity/XOR subcircuits (where all pairwise correlations and lag-one slopes vanish identically) and (2) balanced excitatory-inhibitory faults (where net rate shift cancels at kappa = 1 while unshielded online adaptation scars surviving weights). Synthesized in 5-cycle 64-bit form to 5,989 CMOS cells (8,405.5 NAND2 gate equivalents; 437.09 um^2 and 8.95 pJ/scan in 7 nm FinFET; 0 bit mismatches across 6.77M gate evaluations), TauCore-BISR completes 6/6 repairs in 50/50 confirmatory seeds vs. 0/50 for all classical controllers at 1,276x lower CMOS lifecycle energy, while the same 40-byte/channel kernel resolves 36x-amplified biofouled sensor root-cause localization (100% vs. 6%; USGS estuarine AUROC 0.621 vs. 0.286) and zero-marginal synthetic-lethal screening at 13.25 million triads/s.",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "link": "https://doi.org/10.5281/zenodo.24911041",
+        "published": "2026-12-06",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Qcd Critical Endpoint": [
       {
         "first_author": "Zhibin Li",
@@ -115905,17 +115972,6 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Invariant Mass": [
-      {
-        "first_author": "Piotr Lebiedowicz",
-        "title": "Exclusive DD¯ pair production with low invariant mass in ultraperipheral Pb-Pb collisions at the LHC",
-        "abstract": "We present predictions for the ultraperipheral heavy-ion reaction P b P b → P b P b D D ¯ , where D refers to either D 0 or D + , limiting to low invariant mass of D D ¯ and at energies available at the LHC. The calculation of the γ γ → D D ¯ subprocess is done including the continuum mechanisms and the χ c 0 (3860) and χ c 2 (3930) resonant contributions. These states are considered as candidates for the first excited P -wave charmonia χ c 0 (2 P ) and χ c 2 (2 P ). We compare our results for the γ γ → D D ¯ process with the D D ¯ invariant mass and angular distributions measured by the Belle and BaBar experiments in e + e − collisions. Then, we present first calculations for ultraperipheral Pb-Pb collisions (UPCs) within the equivalent photon approximation in the impact-parameter space. Both, the total cross section and several differential distributions for experimental cuts corresponding to the ALICE, ATLAS, CMS, and LHCb experiments are presented. For instance, the nuclear cross sections for the D 0 D ¯ 0 and D + D − channels at s N N = 5.02 TeV are found to be approximately 100–132 μ b and 29 μ b, respectively, taking into account the cuts on pseudorapidities and transverse momenta of the final state charmed mesons (| η D | < 2.5, p t,D > 0.2 GeV) and for M D D ¯ < 4.3 GeV. Results for s N N = 5.36 TeV are also presented. Cross section for the P b P b → P b P b ( γ γ → χ c 0 , 2 ( 2 P ) → D D ¯ ) processes is sufficiently large for experimental studies. The back-to-back correlation between charm mesons can be used to separate the exclusive process under consideration from other background processes, and could provide valuable insight into the properties of the excited quarkonia.",
-        "venue": "Physics Letters B",
-        "link": "https://doi.org/10.1016/j.physletb.2026.141264",
-        "published": "2026-12-01",
-        "is_arxiv": false
-      }
-    ],
     "Topic: Autoresearch Rest Framework": [
       {
         "first_author": "Sebastian Senge",
@@ -115925,6 +115981,17 @@
         "link": "https://doi.org/10.48550/arxiv.2612.01141",
         "published": "2026-12-01",
         "is_arxiv": true
+      }
+    ],
+    "Topic: Invariant Mass": [
+      {
+        "first_author": "Piotr Lebiedowicz",
+        "title": "Exclusive DD¯ pair production with low invariant mass in ultraperipheral Pb-Pb collisions at the LHC",
+        "abstract": "We present predictions for the ultraperipheral heavy-ion reaction P b P b → P b P b D D ¯ , where D refers to either D 0 or D + , limiting to low invariant mass of D D ¯ and at energies available at the LHC. The calculation of the γ γ → D D ¯ subprocess is done including the continuum mechanisms and the χ c 0 (3860) and χ c 2 (3930) resonant contributions. These states are considered as candidates for the first excited P -wave charmonia χ c 0 (2 P ) and χ c 2 (2 P ). We compare our results for the γ γ → D D ¯ process with the D D ¯ invariant mass and angular distributions measured by the Belle and BaBar experiments in e + e − collisions. Then, we present first calculations for ultraperipheral Pb-Pb collisions (UPCs) within the equivalent photon approximation in the impact-parameter space. Both, the total cross section and several differential distributions for experimental cuts corresponding to the ALICE, ATLAS, CMS, and LHCb experiments are presented. For instance, the nuclear cross sections for the D 0 D ¯ 0 and D + D − channels at s N N = 5.02 TeV are found to be approximately 100–132 μ b and 29 μ b, respectively, taking into account the cuts on pseudorapidities and transverse momenta of the final state charmed mesons (| η D | < 2.5, p t,D > 0.2 GeV) and for M D D ¯ < 4.3 GeV. Results for s N N = 5.36 TeV are also presented. Cross section for the P b P b → P b P b ( γ γ → χ c 0 , 2 ( 2 P ) → D D ¯ ) processes is sufficiently large for experimental studies. The back-to-back correlation between charm mesons can be used to separate the exclusive process under consideration from other background processes, and could provide valuable insight into the properties of the excited quarkonia.",
+        "venue": "Physics Letters B",
+        "link": "https://doi.org/10.1016/j.physletb.2026.141264",
+        "published": "2026-12-01",
+        "is_arxiv": false
       }
     ],
     "Topic: Charged-Particle Multiplicity": [
@@ -115958,6 +116025,17 @@
         "link": "https://doi.org/10.1103/zzcf-hysy",
         "published": "2026-11-30",
         "is_arxiv": false
+      }
+    ],
+    "Topic: Sensing-Assisted Vehicular Communications": [
+      {
+        "first_author": "Jiaming Hu",
+        "title": "Constellation Design and System Analysis for Sensing-assisted Vehicular Communications",
+        "abstract": "This paper investigates constellation design for sensing-assisted vehicular communications with predictive beamforming. We study how constellation-dependent sensing accuracy propagates through vehicle-state prediction and ultimately affects beam alignment and communication reliability in dynamic vehicular ISAC systems. To this end, we develop a unified analytical framework that characterizes the complete error propagation chain from delay-Doppler-angle estimation, to Kalman-based beam prediction, and finally to data symbol detection. Closed-form expressions are derived for parameter-estimation root-mean-square error (RMSE), one-step transmit beam prediction error, two-step receive beam prediction error, beamforming gain degradation, and symbol error rate (SER) in massive multiple-input multiple-output orthogonal frequency division multiplexing systems. The analysis reveals that the fourth moment and inverse second moment of the constellation govern sensing accuracy under matched filtering and reciprocal filtering, respectively, and further determine beam prediction performance and communication reliability. Based on these results, we show that the optimal constellation depends on the prediction-noise regime: sensing-oriented constellations are preferred when prediction uncertainty is high due to their superior sensing accuracy, whereas communication-oriented constellations become preferable when prediction uncertainty is low. To further improve robustness, a deep-learning-assisted Kalman filtering framework and a training-based pre-compensation strategy are proposed to reduce prediction errors and mitigate beam-misalignment-induced distortions. Simulation results validate the analytical derivations and demonstrate the effectiveness of the proposed designs in dynamic vehicular ISAC environments.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.40561",
+        "published": "2026-11-30",
+        "is_arxiv": true
       }
     ],
     "Topic: David Roden Naoto": [
@@ -117416,37 +117494,6 @@
         "venue": "Neural Networks",
         "link": "https://doi.org/10.1016/j.neunet.2026.109928",
         "published": "2026-11-17",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Qcd Matter": [
-      {
-        "first_author": "João Barata",
-        "title": "Early-time dynamics of heavy-ion collisions through energy correlators: Celestial blocks and the spacetime structure of out-of-equilibrium QCD matter",
-        "abstract": "Ultrarelativistic heavy-ion collisions provide a unique window into far-from-equilibrium states of QCD matter. The initial stages of these events are characterized by highly anisotropic, nonthermal dynamics that precede hydrodynamization, yet they remain largely inaccessible through conventional soft observables. In this work, we show that the substructure of midrapidity jets provides direct sensitivity to the spacetime structure of this early, anisotropic phase. Using classical Yang-Mills simulations and effective kinetic theory to model the early time evolution of the jet quenching parameter, we compute the contribution of a single g → c c ¯ splitting to the azimuthally differential energy-energy correlator within the Baier-Dokshitzer-Mueller-Peigné-Schiff-Zakharov (BDMPS-Z) framework, as a controlled proof of principle. By decomposing the result into celestial blocks, we isolate the coefficients that encode the anisotropic geometry and dynamics of the underlying medium. We identify an observable that couples directly to spatial anisotropies in the out-of-equilibrium QCD matter and also discuss the impact of medium response on its behavior. We further extend our study to midrapidity jets generated with the Monte-Carlo, adjusted to incorporate an anisotropic medium background, and find that the observable remains sensitive to directional medium effects at the level of reconstructed jets, providing a complementary test of the effect identified analytically and motivating experimental searches for azimuthal jet substructure as a probe of the early time anisotropic matter. Finally, we discuss how higher-point energy correlators and generalized energy-flow operators can enhance the sensitivity to the microscopic structure of far-from-equilibrium QCD matter.",
-        "venue": "Physical Review D",
-        "link": "https://doi.org/10.1103/3hn6-crj6",
-        "published": "2026-11-16",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Reinhard Stock",
-        "title": "Relativistic Nucleus-Nucleus Collisions and the QCD Matter Phase Diagram",
-        "abstract": "Abstract This review will be concerned with our knowledge of extended matter under the governance of strong interaction, in short: QCD matter. Strictly speaking, the hadrons are representing the first layer of extended QCD architecture. In fact we encounter the characteristic phenomena of confinement as distances grow to the scale of 1 fm (i.e. hadron size): loss of the chiral symmetry property of the elementary QCD Lagrangian via non-perturbative generation of “massive” quark and gluon condensates, that replace the bare QCD vacuum. However, given such first experiences of transition from short range perturbative QCD phenomena (jet physics etc.), toward extended, non perturbative QCD hadron structure, we shall proceed here to systems with dimensions far exceeding the force range: matter in the interior of heavy nuclei, or in neutron stars, and primordial matter in the cosmological era from electro-weak decoupling (10 −12 s) to hadron formation (0.5 ⋅ 10 −5 s). This primordial matter, prior to hadronization, should be deconfined in its QCD sector, forming a plasma (i.e. color conducting) state of quarks and gluons: the Quark Gluon Plasma (QGP).",
-        "venue": "",
-        "link": "https://doi.org/10.1007/978-3-030-38207-0_7",
-        "published": "2020-01-01",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Spatiotemporal Clustering": [
-      {
-        "first_author": "Hunter C. Quintal",
-        "title": "Covariance-informed spatiotemporal clustering improves the detection of hazardous weather events",
-        "abstract": "Spatiotemporal clustering can be used to detect weather events in multi-dimensional datasets. This method requires that the resolution of a dataset equivalently resolves variability across space and time, thereby normalizing the dataset for unbiased clustering across three dimensions. While spatiotemporal clustering is widely used, few studies quantitatively assess whether a dataset's resolution satisfies the normalization assumption required for unbiased clustering. To address this methodological gap, we present a framework to quantify the relationship between space and time using space time separable covariance modelling. We demonstrate that by defining a temporal resolution of interest (e.g., hours, days), the equivalent spatial resolution can be empirically derived using a space time metric. We present a case study using the unsupervised machine learning method Density-Based Spatial Clustering of Applications with Noise (DBSCAN) to detect extreme heat and precipitation events across the Southeastern United States between 1940 and 2023 from ECMWF Reanalysis version 5 (ERA5) data. We analyse the behaviour of space time metrics for precipitation and heat index before selecting representative values. Our results indicate that both ERA5-derived heat index and precipitation are not sufficiently resolved at their native resolutions (i.e., 0.25 spatial degrees). We demonstrate that subsequently resampling the data by the space time metric often leads to small but significant increases in the F1 score for both extreme heat and precipitation events when compared against weather warnings reported to the Iowa Environmental Mesonet from 2002 to 2023. However, even after resampling, the model exhibits poor performance, suggesting that extreme weather events with relatively small footprints cannot be resolved in reanalysis data. Despite these findings, temporal geostatistics enable measurement of the daily variability in event structure across space and time, providing novel insights into the large-scale meteorological processes (e.g., weather regimes, climate patterns) influencing observed variability.",
-        "venue": "Hydrology and earth system sciences",
-        "link": "https://doi.org/10.5194/hess-30-7083-2026",
-        "published": "2026-11-16",
         "is_arxiv": false
       }
     ],
@@ -119412,6 +119459,37 @@
         "link": "https://arxiv.org/abs/2611.22639v3",
         "published": "2026-11-17T11:55:19Z",
         "is_arxiv": true
+      }
+    ],
+    "Topic: Qcd Matter": [
+      {
+        "first_author": "João Barata",
+        "title": "Early-time dynamics of heavy-ion collisions through energy correlators: Celestial blocks and the spacetime structure of out-of-equilibrium QCD matter",
+        "abstract": "Ultrarelativistic heavy-ion collisions provide a unique window into far-from-equilibrium states of QCD matter. The initial stages of these events are characterized by highly anisotropic, nonthermal dynamics that precede hydrodynamization, yet they remain largely inaccessible through conventional soft observables. In this work, we show that the substructure of midrapidity jets provides direct sensitivity to the spacetime structure of this early, anisotropic phase. Using classical Yang-Mills simulations and effective kinetic theory to model the early time evolution of the jet quenching parameter, we compute the contribution of a single g → c c ¯ splitting to the azimuthally differential energy-energy correlator within the Baier-Dokshitzer-Mueller-Peigné-Schiff-Zakharov (BDMPS-Z) framework, as a controlled proof of principle. By decomposing the result into celestial blocks, we isolate the coefficients that encode the anisotropic geometry and dynamics of the underlying medium. We identify an observable that couples directly to spatial anisotropies in the out-of-equilibrium QCD matter and also discuss the impact of medium response on its behavior. We further extend our study to midrapidity jets generated with the Monte-Carlo, adjusted to incorporate an anisotropic medium background, and find that the observable remains sensitive to directional medium effects at the level of reconstructed jets, providing a complementary test of the effect identified analytically and motivating experimental searches for azimuthal jet substructure as a probe of the early time anisotropic matter. Finally, we discuss how higher-point energy correlators and generalized energy-flow operators can enhance the sensitivity to the microscopic structure of far-from-equilibrium QCD matter.",
+        "venue": "Physical Review D",
+        "link": "https://doi.org/10.1103/3hn6-crj6",
+        "published": "2026-11-16",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Reinhard Stock",
+        "title": "Relativistic Nucleus-Nucleus Collisions and the QCD Matter Phase Diagram",
+        "abstract": "Abstract This review will be concerned with our knowledge of extended matter under the governance of strong interaction, in short: QCD matter. Strictly speaking, the hadrons are representing the first layer of extended QCD architecture. In fact we encounter the characteristic phenomena of confinement as distances grow to the scale of 1 fm (i.e. hadron size): loss of the chiral symmetry property of the elementary QCD Lagrangian via non-perturbative generation of “massive” quark and gluon condensates, that replace the bare QCD vacuum. However, given such first experiences of transition from short range perturbative QCD phenomena (jet physics etc.), toward extended, non perturbative QCD hadron structure, we shall proceed here to systems with dimensions far exceeding the force range: matter in the interior of heavy nuclei, or in neutron stars, and primordial matter in the cosmological era from electro-weak decoupling (10 −12 s) to hadron formation (0.5 ⋅ 10 −5 s). This primordial matter, prior to hadronization, should be deconfined in its QCD sector, forming a plasma (i.e. color conducting) state of quarks and gluons: the Quark Gluon Plasma (QGP).",
+        "venue": "",
+        "link": "https://doi.org/10.1007/978-3-030-38207-0_7",
+        "published": "2020-01-01",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Spatiotemporal Clustering": [
+      {
+        "first_author": "Hunter C. Quintal",
+        "title": "Covariance-informed spatiotemporal clustering improves the detection of hazardous weather events",
+        "abstract": "Spatiotemporal clustering can be used to detect weather events in multi-dimensional datasets. This method requires that the resolution of a dataset equivalently resolves variability across space and time, thereby normalizing the dataset for unbiased clustering across three dimensions. While spatiotemporal clustering is widely used, few studies quantitatively assess whether a dataset's resolution satisfies the normalization assumption required for unbiased clustering. To address this methodological gap, we present a framework to quantify the relationship between space and time using space time separable covariance modelling. We demonstrate that by defining a temporal resolution of interest (e.g., hours, days), the equivalent spatial resolution can be empirically derived using a space time metric. We present a case study using the unsupervised machine learning method Density-Based Spatial Clustering of Applications with Noise (DBSCAN) to detect extreme heat and precipitation events across the Southeastern United States between 1940 and 2023 from ECMWF Reanalysis version 5 (ERA5) data. We analyse the behaviour of space time metrics for precipitation and heat index before selecting representative values. Our results indicate that both ERA5-derived heat index and precipitation are not sufficiently resolved at their native resolutions (i.e., 0.25 spatial degrees). We demonstrate that subsequently resampling the data by the space time metric often leads to small but significant increases in the F1 score for both extreme heat and precipitation events when compared against weather warnings reported to the Iowa Environmental Mesonet from 2002 to 2023. However, even after resampling, the model exhibits poor performance, suggesting that extreme weather events with relatively small footprints cannot be resolved in reanalysis data. Despite these findings, temporal geostatistics enable measurement of the daily variability in event structure across space and time, providing novel insights into the large-scale meteorological processes (e.g., weather regimes, climate patterns) influencing observed variability.",
+        "venue": "Hydrology and earth system sciences",
+        "link": "https://doi.org/10.5194/hess-30-7083-2026",
+        "published": "2026-11-16",
+        "is_arxiv": false
       }
     ],
     "Topic: Directed Flow": [
