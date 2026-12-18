@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-17T00:24:04.387492+00:00",
+  "generated_at_utc": "2026-12-18T00:24:11.939946+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30778,
+  "total_papers": 30785,
   "categories": {
     "LLM": [
       {
@@ -14,6 +14,15 @@
         "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
         "link": "https://doi.org/10.1145/3845814.3850063",
         "published": "2027-04-10",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Rui-Jie Zhu",
+        "title": "Scalable MatMul-free language modeling on neuromorphic hardware",
+        "abstract": "",
+        "venue": "Nature Computational Science",
+        "link": "https://doi.org/10.1038/s43588-026-01089-4",
+        "published": "2026-12-16",
         "is_arxiv": false
       },
       {
@@ -82198,6 +82207,15 @@
     "Medical Diagnosis": [
       {
         "first_author": "Venkatesh Swaminathan",
+        "title": "Maya-Vaidya P15 (Mātṛkā): Strike before they turn: in spiking networks that share one energy supply, defenders that rest neurons in their last days protect better than perfect aim after the fall",
+        "abstract": "Maya-Vaidya P15: Mātṛkā (मातृका; Sanskrit for “the Mothers”, the goddesses who fight Raktabīja beside Kālī in the Devī Māhātmya; used here as a label only) asks what makes a defender good in a network that is failing. In Maya-Vaidya P14, spiking neurons that ran out of energy stayed on as “undead”, still firing into their neighbours and still drawing a shared supply, and outbreaks followed. This work asks a narrow question in a model: when defenders must find harmful neurons from their firing alone and pay for every look and action from the shared supply, does it matter more when they act or how well they aim? The substrate is P14’s world, unchanged: four “islands” of 300 leaky integrate-and-fire neurons sharing one supply along a chain. New: a squad of 15 defenders per island inspects up to 150 neurons a night and either brakes a neuron (silences it for 3 nights) or removes it. 40 fresh seeds per arm, 96 arms, 3,840 worlds, pure NumPy/SciPy on a CPU. (1) Acting before the turn beats perfect aim after it. With 5% spare supply, a squad that brakes any neuron firing above twice its island’s healthy rate left the worst island 2.9% fallen (1 outbreak in 40 worlds). A reference squad with perfect aim, acting on every undead neuron from the night it turns, left 45.1% (19 outbreaks) when it braked and 40.0% (17) when it removed; no defence left 82.4% (33). Early braking against late perfect aim: −42.2 points (95% CI −56.1 to −28.5; two-sided Wilcoxon signed-rank, paired by seed, Holm p = 5.8 × 10⁻⁷). (2) Fast firing is the warning. Of the living neurons the firing rule picked, 87.7% fell within 3 nights, against 13.3% of their island-mates (3,303 picks; higher in 40 of 40 seeds). (3) Waiting costs. Perfect-aim removal lost more with every night of delay after the turn: at 5%, 40.0% with no lag and 70.7% with 8 nights (Holm p = 5.0 × 10⁻⁶). (4) Eager removal destroys the network it guards. Removing every neuron above 1.5 times the healthy rate broke out in 40 of 40 worlds at every supply; braking at the same eagerness, in 0. (5) Aim matters too: random removal at the same count lost 37.8% against 2.4% at 10% (Holm p = 2.6 × 10⁻⁷). Reported against itself. The squads, predictions and kill conditions were fixed in writing before any run (LOCK_01, 12 December 2026). The triviality kill condition (K2) fired on the discovery seeds: a fixed firing-rate rule already matched the perfect-aim squad. As the lock required, the study was re-centred on timing and cost, and five new predictions were frozen (LOCK_02, 15 December 2026) before the confirmation seeds were touched. All five held. Of the six original predictions, five failed and one held at one supply only: no sweet spot in eagerness for the learning squad (P1); as supply falls, the range of settings that beat no defence widens for the learning squad’s removal instead of narrowing (P2); removal beats braking in two slow-squad comparisons (P3, by its kill condition); learning from the consequences of actions adds nothing to a fixed rule, and a squad trained on shuffled consequences learns almost the same weights (P4, cosine 0.94–0.999); a signal of energy stress adds nothing (P5); targeted removal beats blind clearance at 5% but not at 10% (P6). No biological novelty is claimed. Microglia brake overactive neurons and remove stressed ones, removal can cause harm, and immunology separates resistance from tolerance; these are parallels, not claims. What this adds is a pre-registered test, in spiking networks that share energy, of timing against aim and braking against removal, with protection, friendly fire and cost measured together. Confounds stated plainly: one small world (four islands of 300 neurons, 60 nights); fast firing before the fall is the model’s own rule; every action takes effect the next night, the perfect-aim squad’s too; costs and squad size were not varied in confirmation; the study was re-centred after a kill condition fired; and cited findings were read through tool summaries or abstracts, not word by word. Scope-lock per Maya-Meta P2 (DOI 10.5281/zenodo.20621503): a reproducible signature within THIS architecture under THIS protocol — Property, not Law. Try it. Open the interactive dashboard in your web browser, with its plain-language FAQ; nothing to download. It shows every arm of the confirmation run and every locked test from the results files, and computes nothing new. Reproducibility: the code, every seed of every arm, the per-arm results, both locks, the equations, the adversary pass and a reproduction test suite are kept together in the IPNL repository for this paper. The repository is private; access is available on request. MEDICAL ADVISORY: a model result only — NOT a medical device, NOT clinical decision support, NOT medical advice, and not a claim about any patient or any chip. No drug or treatment is evaluated. For medical emergencies in India: 112. Series: Part of the Maya-Vaidya Series — neuromorphic AI for clinical neuroscience. India-first. P15 builds on the world of P14 (Raktabīja, concept DOI 10.5281/zenodo.25011404), which builds on P13 (Raktapa, concept DOI 10.5281/zenodo.24784064) and P12 (Nidāna, concept DOI 10.5281/zenodo.24712416). Links: GitHub Repository | Full Series Index — immanispraeses.com | Code and data: private repository, available on request — research@immanispraeses.com Venkatesh Swaminathan · Candidate for M.Sc. (Data Science and AI), BITS Pilani · founder@immanispraeses.comImmanis Praeses Niralamba Learning Labs, Bengaluru, India · Immanis Praeses Niralamba Learning Labs Private Limited · CIN U72100KA2026PTC227157 · Udyam UDYAM-KR-02-0138043 · DPIIT-recognised startup, certificate DIPP291539 · ORCID: 0000-0002-3315-7907 · Canary: MayaNexusVS2026NLL_BengaluruContinuing the work published as Nexus Learning Labs, 2025–2026.",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "link": "https://doi.org/10.5281/zenodo.25129793",
+        "published": "2026-12-15",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Venkatesh Swaminathan",
         "title": "Maya-Vaidya P14 (Raktabīja): Failed neurons that stay on: firing and drawing supply together turn background loss into outbreaks in spiking networks that share energy, and spare supply stops only the drawing",
         "abstract": "Maya-Vaidya P14: Raktabīja (रक्तबीज; Sanskrit for “blood-seed”; in the Devī Māhātmya every drop of Raktabīja’s blood that reaches the ground rises as another of him; used here as a label only) asks what happens when failed neurons do not leave. Spiking models of neurodegeneration remove a neuron when it fails: it stops firing and stops drawing energy. Real failing cells do not always go quietly. This work asks a narrow question in a model: in spiking networks that share one energy supply, do neurons that fail but stay on make failure spread, and is it their firing or their drawing of supply that carries it? The substrate is the world of Maya-Vaidya P13, unchanged: four “islands” of 300 leaky integrate-and-fire neurons, each neuron with its own energy budget, joined in a chain by channels that move supply towards the island that pulls harder, with no greedy island. One rule changes: a neuron that runs out of energy becomes undead instead of dead, and two switches keep its firing into its neighbours (the bite) and its drawing of supply (the hunger), alone or together. 20 fresh seeds per arm, pure NumPy/SciPy on a two-core CPU. (1) The checks came first. With undeath off, the code reproduces P13’s archived night-by-night series in 180/180 world–seed pairs, and the bite readout classified held-out planted worlds correctly in 20/20 and 20/20 seeds. (2) A healthy chain breaks out. The first kill condition failed: with no vampire and nothing cut, letting the few neurons that fail anyway stay on left the chain healthy in only 6/20 discovery seeds at 10% spare supply. The study stopped, was reframed around that finding, and was confirmed on 20 seeds never run before: the worst island loses 53.0% of its neurons under full undeath against 2.8% when the fallen die (Holm p = 0.0013), and 10 of 20 seeds break out. (3) It takes both habits. The bite alone gives 14.8% and the hunger alone 7.4%; full undeath is above the bite alone by +38.2 points (95% CI +21.5 to +55.4; two-sided Wilcoxon signed-rank, paired by seed, Holm p = 0.017), and the interaction is +33.5 points. (4) Spare supply stops only the drawing. With 50% spare supply the hunger does no harm, but the bite still leaves 13.6% of the worst island fallen against 2.8%. (5) Clearance works in proportion, and timing matters. Catching each falling neuron with probability p lowers the loss smoothly, with no threshold (largest step 9.9 of 50.2 points); clearing every undead neuron from night 20 matches the death world, and from night 40 it is too late (17.2%, Holm p = 0.0016). (6) The outbreak is larger with spikes. A rate model built from the same neuron, fixed before it ran, shows the bite but much less of the outbreak (3 outbreaks in 20 against 10); seed by seed, full minus bite alone is +38.2 points in the spiking network and +10.1 in the twin (p = 0.0088). Reported against itself. The design, the readouts and the kill conditions were fixed in writing before any run (LOCK_01, 9 December 2026), and three amendments (LOCK_02 to LOCK_04, 10 December 2026) were each fixed before the runs they govern. The verdicts are published with those that did not go the author’s way. K0 — FAILED, and the study was reframed around it. PS3 — FAILED: an island is not clearly worse off inside the chain than alone; lone islands break out too. PS4 — FAILED: 50% spare supply does not undo the harm. PS6 — FAILED: no threshold in clearance. K-rate — FAILED (13 of 14 verdicts agree), so the claim stays a claim about spiking networks. About a third of the full effect depends on one accounting rule inherited from P13: counted in their island’s demand at what they can be granted rather than at their full firing cost, the undead give 35.3% instead of 53.0%, still above the bite alone (+20.5 points, p = 0.012). Both versions are reported. No biological novelty is claimed. That a failed unit which keeps acting does more harm than one that stops is known for what systems output (Byzantine faults; saturated against dead neurons in spiking hardware). What this adds is the test of whether such failures spread in spiking networks that share an energy supply, and which habit carries it. The real patterns named in the paper (spreading toxicity carried by firing in neuronal cultures, senescent “zombie” cells and their clearance, spreading depolarisation) are parallels, not claims. Confounds stated plainly: one small world (four islands of 300 neurons, one network recipe, 60 nights); the drift, the hunger pull and the undead state are assumptions; the rate twin lacks within-night fluctuations; the question changed after the first check failed, though the new predictions were fixed before any confirmation run; and cited findings were read through tool summaries, not word by word. Scope-lock per Maya-Meta P2 (DOI 10.5281/zenodo.20621503): a reproducible signature within THIS architecture under THIS protocol — Property, not Law. Try it. Open the interactive dashboard in your web browser, with its plain-language FAQ; nothing to download. It replays the confirmation runs neuron by neuron and computes nothing new; its data are the results file behind every figure, embedded unchanged. Reproducibility: the code, every seed of every arm, the per-seed results, the four locks, the equations, the adversary pass and a reproduction test suite are kept together in the IPNL repository for this paper. The repository is private; access is available on request. MEDICAL ADVISORY: a model result only — NOT a medical device, NOT clinical decision support, NOT medical advice, and not a claim about any patient or any chip. No drug or treatment is evaluated. For medical emergencies in India: 112. Series: Part of the Maya-Vaidya Series — neuromorphic AI for clinical neuroscience. India-first. P14 builds on the world of P13 (Raktapa, concept DOI 10.5281/zenodo.24784064) and the neuron and energy model of P12 (Nidāna, concept DOI 10.5281/zenodo.24712416). Links: GitHub Repository | Full Series Index — immanispraeses.com | Code and data: private repository, available on request — research@immanispraeses.com Venkatesh Swaminathan · Candidate for M.Sc. (Data Science and AI), BITS Pilani · founder@immanispraeses.comImmanis Praeses Niralamba Learning Labs, Bengaluru, India · Immanis Praeses Niralamba Learning Labs Private Limited · CIN U72100KA2026PTC227157 · Udyam UDYAM-KR-02-0138043 · DPIIT-recognised startup, certificate DIPP291539 · ORCID: 0000-0002-3315-7907 · Canary: MayaNexusVS2026NLL_BengaluruContinuing the work published as Nexus Learning Labs, 2025–2026.",
         "venue": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -90136,6 +90154,15 @@
       }
     ],
     "Image Classification": [
+      {
+        "first_author": "Andreas Massey",
+        "title": "Biological Realism in Spiking Neural Networks: Receptive Fields, Reward-Modulated Plasticity, and Prediction Reliability",
+        "abstract": "Spiking neural networks (SNNs) are often motivated by their biological realism, yet whether a given realistic feature improves predictive performance is usually assumed rather than tested. We test two such features, network connectivity and the learning rule, on four image datasets (MNIST, KMNIST, FMNIST, and notMNIST). For connectivity, we compare elongated, oriented receptive fields (RFs), modeled on neurons in the primary visual cortex, with random connections. In an unsupervised network that learns without labels, RFs outperform random connections on every dataset, but none of the learning rules we tested improves on the same RF network with learning switched off (frozen weights). In a supervised network, where a reward signal guides learning in class-specific groups of neurons, plasticity improves on frozen weights on every dataset, although RFs now outperform random connections only on the two handwritten datasets. A classifier used in practice must also recognize when its predictions should not be trusted, and an SNN already computes the signals needed for this, the spike counts of its neurons and the confidence of its output, yet these signals are rarely used to decide whether to answer. We therefore test whether the supervised network can use them: abstaining on the tenth of the images it is least confident about raises its MNIST accuracy from 94.6% to 98.1%, and scores computed from its hidden activity reject images from datasets it was never trained on better than its output confidence on average, although a detector on the raw pixels outperforms both.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.25274v1",
+        "published": "2026-12-15T12:50:13Z",
+        "is_arxiv": true
+      },
       {
         "first_author": "Wajahat Riaz",
         "title": "Stratum: A Hardware-Software Co-Design Framework for SNN Inference on RISC-V",
@@ -115574,6 +115601,28 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Adventitious Root Formation": [
+      {
+        "first_author": "Shipeng Yang",
+        "title": "Single-cell atlas of vascular-associated programs in tomato adventitious root formation",
+        "abstract": "Adventitious root formation underpins the vegetative propagation of many crops, yet the cell types and gene programs of young adventitious roots remain poorly resolved in crop species. Here we present a single-cell transcriptomic atlas of post-emergence adventitious roots of tomato (Solanum lycopersicum) comprising 7,248 cells in 12 populations, with cell identities supported by machine-learning marker scoring and RNA in situ hybridization. Vascular-associated populations formed the largest fraction of the atlas. Because protoplast isolation can itself alter gene expression, we also profiled nuclei from the same tissue without enzymatic digestion, in two biological replicates, and annotated them independently: the phloem and stele gene-expression programs of the protoplast atlas were recovered in nuclei, whereas a protoplasting-response program was confined to protoplasts. Co-expression network analysis identified the late embryogenesis abundant gene LEA3 as the hub of a stele-enriched module. LEA3 was localized to the root stele and to stem vascular parenchyma by in situ hybridization, was detected in nuclei as well as in protoplasts, was expressed from 2 to 96 h after excision, and was induced most strongly by combined auxin and abscisic acid treatment. Regulatory network inference ranked the DOF transcription factor DOF11 as the top regulator of the root stele cluster, and DOF11 activated the LEA3 promoter 7-fold in a transient expression assay. These findings identify a LEA3-marked vascular program in post-emergence tomato adventitious roots and provide a cell-resolved resource for studying adventitious rooting in a crop.",
+        "venue": "PLANT PHYSIOLOGY",
+        "link": "https://doi.org/10.1093/plphys/kiag936",
+        "published": "2026-12-16",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Collisions Gev": [
+      {
+        "first_author": "Ziyue Zhang",
+        "title": "Cold nuclear matter effects on inclusive J / ψ production in p +Au collisions at s N N = 200 GeV with the STAR experiment",
+        "abstract": "In this paper, a study of cold nuclear matter (CNM) effects is reported based on the new STAR measurement of inclusive J / ψ production in p + p and p + A u collisions at s N N = 200 GeV, and a combined J / ψ → e + e − cross section in p + p collisions at s = 200 GeV is provided. Given the long-established presumption that the energy density and the temperature produced in proton-nucleon collisions are insufficient to form QGP droplets, CNM effects in p + A u collisions are quantified by the nuclear modification factor ( R p A u ), defined as the ratio of the yield of the inclusive J / ψ in p + A u collisions to that in p + p collisions, scaled by the average number of binary nucleon-nucleon collisions. The R p A u is derived as a function of transverse momentum ( p T ) in the range 4–12 GeV/ c and is averaged within the rapidity ( y ) and azimuthal angle ( φ ) coverage of | y | < 1 , 0 ≤ φ < 2 π . The result is consistent with unity, suggesting negligible modification of the yield by CNM effects in this kinematic region. Various model calculations are in agreement with the R p A u measurement, yet the same calculations are less satisfactory in describing the individual invariant yields from p + p and p + A u collisions. In the covered kinematic region, this analysis has improved the precision of cross-section and invariant-yield measurements in p + p and p + A u collisions, respectively, and consequently the R p A u .",
+        "venue": "Physical Review C",
+        "link": "https://doi.org/10.1103/m3vs-mslk",
+        "published": "2026-12-16",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Inter-Patient Heterogeneity": [
       {
         "first_author": "Christopher R. Husted",
@@ -115582,6 +115631,17 @@
         "venue": "Communications Biology",
         "link": "https://doi.org/10.1038/s42003-026-11505-0",
         "published": "2026-12-14",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Invariant Mass": [
+      {
+        "first_author": "Piotr Lebiedowicz",
+        "title": "Exclusive DD¯ pair production with low invariant mass in ultraperipheral Pb-Pb collisions at the LHC",
+        "abstract": "We present predictions for the ultraperipheral heavy-ion reaction P b P b → P b P b D D ¯ , where D refers to either D 0 or D + , limiting to low invariant mass of D D ¯ and at energies available at the LHC. The calculation of the γ γ → D D ¯ subprocess is done including the continuum mechanisms and the χ c 0 (3860) and χ c 2 (3930) resonant contributions. These states are considered as candidates for the first excited P -wave charmonia χ c 0 (2 P ) and χ c 2 (2 P ). We compare our results for the γ γ → D D ¯ process with the D D ¯ invariant mass and angular distributions measured by the Belle and BaBar experiments in e + e − collisions. Then, we present first calculations for ultraperipheral Pb-Pb collisions (UPCs) within the equivalent photon approximation in the impact-parameter space. Both, the total cross section and several differential distributions for experimental cuts corresponding to the ALICE, ATLAS, CMS, and LHCb experiments are presented. For instance, the nuclear cross sections for the D 0 D ¯ 0 and D + D − channels at s N N = 5.02 TeV are found to be approximately 100–132 μ b and 29 μ b, respectively, taking into account the cuts on pseudorapidities and transverse momenta of the final state charmed mesons (| η D | < 2.5, p t,D > 0.2 GeV) and for M D D ¯ < 4.3 GeV. Results for s N N = 5.36 TeV are also presented. Cross section for the P b P b → P b P b ( γ γ → χ c 0 , 2 ( 2 P ) → D D ¯ ) processes is sufficiently large for experimental studies. The back-to-back correlation between charm mesons can be used to separate the exclusive process under consideration from other background processes, and could provide valuable insight into the properties of the excited quarkonia.",
+        "venue": "Physics Letters B",
+        "link": "https://doi.org/10.1016/j.physletb.2026.141264",
+        "published": "2026-12-12",
         "is_arxiv": false
       }
     ],
@@ -115903,6 +115963,17 @@
         "is_arxiv": true
       }
     ],
+    "Topic: Cell Types Instinctive": [
+      {
+        "first_author": "Eric Vaughn",
+        "title": "Three-dimensional interrogation of cell types and instinctive behavior in the periaqueductal gray",
+        "abstract": "",
+        "venue": "Neuron",
+        "link": "https://doi.org/10.1016/j.neuron.2026.11.018",
+        "published": "2026-12-01",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Slay-Ing Oversplitting Errors": [
       {
         "first_author": "Sai Koukuntla",
@@ -115981,17 +116052,6 @@
         "link": "https://doi.org/10.48550/arxiv.2612.01141",
         "published": "2026-12-01",
         "is_arxiv": true
-      }
-    ],
-    "Topic: Invariant Mass": [
-      {
-        "first_author": "Piotr Lebiedowicz",
-        "title": "Exclusive DD¯ pair production with low invariant mass in ultraperipheral Pb-Pb collisions at the LHC",
-        "abstract": "We present predictions for the ultraperipheral heavy-ion reaction P b P b → P b P b D D ¯ , where D refers to either D 0 or D + , limiting to low invariant mass of D D ¯ and at energies available at the LHC. The calculation of the γ γ → D D ¯ subprocess is done including the continuum mechanisms and the χ c 0 (3860) and χ c 2 (3930) resonant contributions. These states are considered as candidates for the first excited P -wave charmonia χ c 0 (2 P ) and χ c 2 (2 P ). We compare our results for the γ γ → D D ¯ process with the D D ¯ invariant mass and angular distributions measured by the Belle and BaBar experiments in e + e − collisions. Then, we present first calculations for ultraperipheral Pb-Pb collisions (UPCs) within the equivalent photon approximation in the impact-parameter space. Both, the total cross section and several differential distributions for experimental cuts corresponding to the ALICE, ATLAS, CMS, and LHCb experiments are presented. For instance, the nuclear cross sections for the D 0 D ¯ 0 and D + D − channels at s N N = 5.02 TeV are found to be approximately 100–132 μ b and 29 μ b, respectively, taking into account the cuts on pseudorapidities and transverse momenta of the final state charmed mesons (| η D | < 2.5, p t,D > 0.2 GeV) and for M D D ¯ < 4.3 GeV. Results for s N N = 5.36 TeV are also presented. Cross section for the P b P b → P b P b ( γ γ → χ c 0 , 2 ( 2 P ) → D D ¯ ) processes is sufficiently large for experimental studies. The back-to-back correlation between charm mesons can be used to separate the exclusive process under consideration from other background processes, and could provide valuable insight into the properties of the excited quarkonia.",
-        "venue": "Physics Letters B",
-        "link": "https://doi.org/10.1016/j.physletb.2026.141264",
-        "published": "2026-12-01",
-        "is_arxiv": false
       }
     ],
     "Topic: Charged-Particle Multiplicity": [
@@ -117051,19 +117111,8 @@
         "first_author": "Lea Gassab",
         "title": "Quantum in biology, quantum for biology, and biology for quantum: mapping the evidence and the road ahead",
         "abstract": "Quantum science and biology now intersect in three complementary directions: quantum in biology, quantum for biology, and biology for quantum. This review provides a structured narrative evidence map of that interface rather than an exhaustive catalogue or formal systematic review. For each topic, we ask what the mechanistic or technological claim is, which quantum resource is invoked, what the strongest experiments and models establish, which classical alternatives or engineering confounds remain competitive, and which tests or benchmarks would most strongly change confidence. A compact mathematical framework relates Hamiltonian couplings, environmental decoherence, barrier penetration, spin-dependent reaction yields, and matched perturbations to biological observables. The most mature quantum-in-biology cases remain mechanistically constrained tunneling in some enzymatic hydrogen-transfer reactions and radical-pair spin chemistry as a viable framework for magnetoreception, whereas several higher-visibility topics remain suggestive but unresolved under physiological conditions. In quantum for biology, the central issue is whether quantum-enabled tools improve biological inference relative to strong classical baselines under realistic calibration, dose, throughput, and uncertainty constraints. In biology for quantum, the strongest claims arise when biomolecular structure or self-assembly measurably improves fabrication, integration, or robustness in quantum devices. Summary tables in the Appendix provide a compact cross-map view of the current evidence, major confounds, and the experiments or benchmarks most likely to discriminate between competing explanations.",
-        "venue": "Advances in Physics X",
+        "venue": "Advances in Physics: X",
         "link": "https://doi.org/10.1080/23746149.2026.2753868",
-        "published": "2026-11-25",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Ixpe Extp": [
-      {
-        "first_author": "Fayez Abu-Ajamieh",
-        "title": "Detectability of Magnetar-Induced Vacuum Birefringence with IXPE and eXTP",
-        "abstract": "We analyze finite-field vacuum birefringence from magnetars and its implications for X-ray polarization measurements with IXPE and eXTP. We adopt a realistic spatially-varying magnetic field profile for magnetars and use the one-loop refractive indices, without expanding in B/B c, to calculate the differential time delay and accumulated phase between the two photon polarization eigenmodes. Including the extended magnetosphere enhances the time delay by a factor of 1.2–1.7 relative to a constant-field estimate and can yield delays approaching the microsecond scale for the strongest catalogued magnetar fields. We also study the evolution of the polarization state in a varying projected magnetic field using the Stokes-vector precession equation, derive the corresponding adiabaticity condition and polarization-limiting radius, and recover the fixed-eigenaxis expressions used in our catalog analysis as a controlled limit. We calculate the Stokes parameters for catalogued magnetar fields and investigate the effects of instrumental response and energy averaging. The fixed-eigenaxis phase oscillations average away over realistic X-ray energy bands, so the resulting polarization-measurement sensitivity does not by itself establish the detectability of vacuum birefringence. A quantitative prediction for an individual magnetar, however, additionally requires a source-specific treatment of the emission mechanism, viewing geometry, plasma environment, and magnetospheric scattering, which we do not tackle in this study.",
-        "venue": "International Journal of Modern Physics A",
-        "link": "https://doi.org/10.1142/s0217751x27500114",
         "published": "2026-11-25",
         "is_arxiv": false
       }
@@ -117075,6 +117124,17 @@
         "abstract": "We formulate a generalized continuum theory of phonon angular momentum in crystals by introducing a local SO(3) material frame in addition to the macroscopic displacement field. The local frame represents rotational optical degrees of freedom of the unit cell and brings acoustic displacement modes and optical rotational modes into a common long-wavelength continuum description. In the linearized limit, the co-rotated deformation gradient and the rotational gradient associated with the local material frame recover the Eringen microdeformation and wryness tensors; isotropic micropolar elasticity then appears as a special case. Rotational symmetry and Noether’s theorem determine the continuum phonon angular-momentum density, including both the displacement-polarization contribution and the intrinsic microrotation contribution. The theory further identifies the locking limit in which microrotation reduces to lattice vorticity and the improper-symmetry-breaking terms responsible for chiral phonon splitting.",
         "venue": "Physical review. B./Physical review. B",
         "link": "https://doi.org/10.1103/8x1s-w1zt",
+        "published": "2026-11-25",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Ixpe Extp": [
+      {
+        "first_author": "Fayez Abu-Ajamieh",
+        "title": "Detectability of Magnetar-Induced Vacuum Birefringence with IXPE and eXTP",
+        "abstract": "We analyze finite-field vacuum birefringence from magnetars and its implications for X-ray polarization measurements with IXPE and eXTP. We adopt a realistic spatially-varying magnetic field profile for magnetars and use the one-loop refractive indices, without expanding in B/B c, to calculate the differential time delay and accumulated phase between the two photon polarization eigenmodes. Including the extended magnetosphere enhances the time delay by a factor of 1.2–1.7 relative to a constant-field estimate and can yield delays approaching the microsecond scale for the strongest catalogued magnetar fields. We also study the evolution of the polarization state in a varying projected magnetic field using the Stokes-vector precession equation, derive the corresponding adiabaticity condition and polarization-limiting radius, and recover the fixed-eigenaxis expressions used in our catalog analysis as a controlled limit. We calculate the Stokes parameters for catalogued magnetar fields and investigate the effects of instrumental response and energy averaging. The fixed-eigenaxis phase oscillations average away over realistic X-ray energy bands, so the resulting polarization-measurement sensitivity does not by itself establish the detectability of vacuum birefringence. A quantitative prediction for an individual magnetar, however, additionally requires a source-specific treatment of the emission mechanism, viewing geometry, plasma environment, and magnetospheric scattering, which we do not tackle in this study.",
+        "venue": "International Journal of Modern Physics A",
+        "link": "https://doi.org/10.1142/s0217751x27500114",
         "published": "2026-11-25",
         "is_arxiv": false
       }
@@ -117171,6 +117231,26 @@
         "venue": "Physical Review D",
         "link": "https://doi.org/10.1103/bjgq-58yt",
         "published": "2026-11-23",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Phase Diagram": [
+      {
+        "first_author": "Vinícius S. Franção",
+        "title": "Exploring the phase diagram of dense and hot matter with HBT interferometry",
+        "abstract": "We investigate the HBT radii of pions produced in Au+Au collisions at selected energies from the STAR-BES program, using an event-by-event hybrid model that combines AMPT initial conditions, 3+1D viscous hydrodynamic evolution with a QCD equation of state at finite baryon chemical potential, and hadronic transport with SMASH. The goal is to explore the source's space-time structure and its possible connection to the structure of the QCD phase diagram. The hybrid chain was first validated by comparing identified-particle spectra and anisotropic flow, yielding a globally consistent description of the experimental data, with more evident discrepancies at the lowest energies.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.28513",
+        "published": "2026-11-21",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "이재성",
+        "title": "A Coupled Phase Diagram Experiment and the Thermodynamic Modeling of the ZnO-SnO2-SiO2 System",
+        "abstract": "The development of an accurate thermodynamic database to calculate the thermodynamic properties and phase equilibria in complex systems plays an important role in the development of many ceramic and metallurgical processes.Thermodynamic database is developed by the comprehensive critical evaluation and optimization of all the thermodynamic property and phase diagram data.As part of a large thermodynamic database development for glassmaking and metallurgical applications, the entire ZnO-SnO2-SiO2 system was critically evaluated and optimized.Due to the lack of phase diagram experiment data in the ZnO-SnO2, SnO2-SiO2, and the ternary ZnO-SnO2-SiO2 system, the phase equilibria in the binary and ternary systems were determined using the classical quenching experiments and differential thermal analysis (DTA) followed by X-ray diffraction (XRD) analysis and electron probe microanalysis (EPMA).Sealed platinum capsules were employed for preventing the evaporation of ZnO and SnO2 in the experiments.In the course of the optimization, the melting temperature of SnO2 was re-evaluated.The phase diagrams of ZnO-SnO2, SnO2-SiO2, and ZnO-SnO2-SiO2 systems were constructed for the first time.By using the construct thermodynamic database containing the Gibbs energy functions of all phases in the ternary system, ii phase equilibria and the thermodynamic properties within the ternary system could be accurately calculated.All the thermodynamic calculations and optimization in the present study were carried out using the FactSage TM thermochemical software.",
+        "venue": "Seoul National University Open Repository (Seoul National University)",
+        "link": "https://openalex.org/W3113967163",
+        "published": "2020-01-01",
         "is_arxiv": false
       }
     ],
@@ -117414,86 +117494,6 @@
         "venue": "Nature",
         "link": "https://doi.org/10.1038/s41586-026-11299-5",
         "published": "2026-11-18",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Qcd Phase Diagram": [
-      {
-        "first_author": "Zi-ning Wang",
-        "title": "Fierz-complete four-quark interactions and the QCD phase diagram",
-        "abstract": "The dynamics of Fierz-complete four-quark interactions and its influence on the QCD phase diagram have been investigated within the functional renormalization group approach to QCD at finite temperature and densities. It is found that in the vacuum the pion and sigma channels play the overwhelmingly dominant role, and all the other channels are negligible. However, when it is near the critical end point (CEP), the magnitude of four-quark couplings in other channels increases sizably, and they become more and more important. In comparison to the single scalar-pseudoscalar channel of four-quark interactions, the dynamics of Fierz-complete four-quark interactions increases a bit the curvature of the phase boundary and moves the CEP to the location of larger baryon chemical potential and smaller temperature.",
-        "venue": "Physical Review D",
-        "link": "https://doi.org/10.1103/ymgd-32dj",
-        "published": "2026-11-17",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Mate Csanad",
-        "title": "Exploring the QCD phase diagram via the collision energy dependence of multi-particle femtoscopy with PHENIX",
-        "abstract": "Exploration of the rich structure of the QCD phase diagram is an important topic in the RHIC heavy ion program. One of the ultimate goals of this program is to search for the critical endpoint. Investigation of the space-time structure of hadron emissions at various phase transition points using Bose-Einstein correlations of identical bosons may provide insight on the location of the critical endpoint. PHENIX has performed comprehensive measurements of the Bose-Einstein correlation in Au+Au collisions at sqrt(sNN) = 15, 19, 27, 39, 62.4, and 200 GeV, where we incorporated Levy-type source functions to describe the measured correlation functions. We put particular focus on one of the parameters of the Levy-type source functions, the index of stability alpha, which is related to one of the critical exponents (the so-called correlation exponent eta). We have measured its collision energy and centrality dependence. We have also extended our analysis from two-particle to three-particle correlations to characterize the nature of the hadron emission source. The three particle correlations confirmed the findings of the two-particle correlations, and also provide insight on the pion production mechanism beyond the core-halo model.",
-        "venue": "J. Phys.: Conf. Ser. 1602 (2020) 012009",
-        "link": "https://arxiv.org/abs/2007.04751v2",
-        "published": "2020-07-09T12:47:46Z",
-        "is_arxiv": true
-      }
-    ],
-    "Topic: How Intangibles Drive": [
-      {
-        "first_author": "Gert Bijnens",
-        "title": "Unveiling the J-curve: How intangibles drive productivity mismeasurement",
-        "abstract": "This paper identifies a firm-level Productivity J-curve induced by intangible investment. Using novel microdata on business-to-business transactions for Belgian firms, we construct a comprehensive measure of intangibles covering software, R&D, design, training, and organizational capital. Because these investments are expensed instead of capitalized, conventional TFP measures misclassify them as intermediate inputs, overstating inputs relative to output. Exploiting their lumpy timing in a difference-in-differences event study, we show that TFP is underestimated by about 1.7%–3.0% over seven years. Intangible investment spikes are followed by higher profits and lower marginal costs, indicating that the J-curve reflects mismeasured, rather than absent, returns to intangible investment. Linking intangible capital to systematic mismeasurement provides new evidence on the productivity slowdown and highlights intangibles as a source of downward measurement bias.",
-        "venue": "Research Policy",
-        "link": "https://doi.org/10.1016/j.respol.2026.105663",
-        "published": "2026-11-17",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Collisions Sqrt Gev": [
-      {
-        "first_author": "Xiang-Yu Wu",
-        "title": "The production of lepton pairs in heavy-ion collisions at SPS and RHIC energies",
-        "abstract": "We perform a quantitative study of dilepton production and elliptic flow in In+In collisions at $\\sqrt{s_{\\rm NN}}=17.3$ GeV and isobar collisions at $\\sqrt{s_{\\rm NN}}=200$ GeV, concentrating on the low and intermediate invariant mass regions. The medium evolution is simulated event-by-event with the multistage iEBE-MUSIC framework, and the electromagnetic emission combines for the first time quark-gluon plasma (QGP) emission calculated at next-to-leading order (NLO) in the strong coupling with in-medium radiation calculated with hadronic many-body theory. Freeze-out and surviving primordial $ρ$ decays are also included. The calculations are compared with the high-precision dimuon spectra measured by the NA60 Collaboration, and with STAR preliminary measurements of dielectron spectra and elliptic flow. We obtain effective temperatures extracted from the transverse-mass spectra, and we calculate the elliptic flow of the different dilepton sources. Our results suggest that dilepton measurements in the low-mass and high $p_T$ region can provide insight into higher-order corrections to the QGP emission rate.",
-        "venue": "arXiv",
-        "link": "https://doi.org/10.48550/arxiv.2611.23506",
-        "published": "2026-11-17",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "Kaiser Shafi",
-        "title": "Flow harmonic correlations via multi-particle symmetric and asymmetric cumulants in Au+Au collisions at \\(\\sqrt{s_{NN}}\\) = 200 GeV",
-        "abstract": "We study multi-particle azimuthal correlations in Au+Au collisions at $\\sqrt{s_{NN}}$ = 200 GeV. We use initial conditions obtained from a Monte-Carlo Glauber model and evolve them within a viscous relativistic hydrodynamics framework that eventually gives way to a transport model in the late hadronic stage of the evolution. We compute the multi-particle symmetric and asymmetric cumulants and present the results for their sensitivity to the shear and bulk viscosities during the hydrodynamic evolution. We also check their sensitivity to resonance decay and hadronic interactions. We demonstrate that while some of these observables are more sensitive to transport properties than traditional flow observables, others are less sensitive, making them suitable for studying different stages of the evolution.",
-        "venue": "ArXiv.org",
-        "link": "https://doi.org/10.48550/arxiv.2405.02245",
-        "published": "2024-05-03",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "N. J. Abdulameer",
-        "title": "Disentangling centrality bias and final-state effects in the production of high-$p_T$ $π^0$ using direct $γ$ in $d$$+$Au collisions at $\\sqrt{s_{_{NN}}}=200$ GeV",
-        "abstract": "PHENIX presents a simultaneous measurement of the production of direct $γ$ and $π^0$ in $d$$+$Au collisions at $\\sqrt{s_{_{NN}}}=200$ GeV over a $p_T$ range of 7.5 to 18 GeV/$c$ for different event samples selected by event activity, i.e. charged-particle multiplicity detected at forward rapidity. Direct-photon yields are used to empirically estimate the contribution of hard-scattering processes in the different event samples. Using this estimate, the average nuclear-modification factor $R_{d\\rm Au,EXP}^{γ^{\\rm dir}}$ is $0.925{\\pm}0.023({\\rm stat}){\\pm}0.15^{\\rm (scale)}$, consistent with unity for minimum-bias (MB) $d$$+$Au events. For event classes with moderate event activity, $R_{d\\rm Au,EXP}^{γ^{\\rm dir}}$ is consistent with the MB value within 5\\% uncertainty. These results confirm that the previously observed enhancement of high-$p_T$ $π^0$ production found in small-system collisions with low event activity is a result of a bias in interpreting event activity within the Glauber framework. In contrast, for the top 5\\% of events with the highest event activity, $R_{d\\rm Au,EXP}^{γ^{\\rm dir}}$ is suppressed by 20\\% relative to the MB value with a significance of $4.5σ$, which may be due to final-state effects.",
-        "venue": "arXiv (Cornell University)",
-        "link": "https://doi.org/10.48550/arxiv.2303.12899",
-        "published": "2023-03-22",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "N. J. Abdulameer",
-        "title": "Transverse single-spin asymmetry of charged hadrons at forward and backward rapidity in polarized $p$+$p$, $p$+Al, and $p$+Au collisions at $\\sqrt{s_{NN}}=200$ GeV}",
-        "abstract": "Reported here are transverse single-spin asymmetries ($A_{N}$) in the production of charged hadrons as a function of transverse momentum ($p_T$) and Feynman-$x$ ($x_F$) in polarized $p^{\\uparrow}$+$p$, $p^{\\uparrow}$+Al, and $p^{\\uparrow}$+Au collisions at $\\sqrt{s_{_{NN}}}=200$ GeV. The measurements have been performed at forward and backward rapidity ($1.4&lt;|η|&lt;2.4$) over the range of $1.50$) in $p^{\\uparrow}$+$p$ collisions, whereas the $p^{\\uparrow}$+Al and $p^{\\uparrow}$+Au results show smaller asymmetries. This finding provides new opportunities to investigate the origin of transverse single-spin asymmetries and a tool to study nuclear effects in $p$+$A$ collisions.",
-        "venue": "arXiv (Cornell University)",
-        "link": "https://doi.org/10.48550/arxiv.2303.07191",
-        "published": "2023-03-13",
-        "is_arxiv": true
-      }
-    ],
-    "Topic: Brain Module Module": [
-      {
-        "first_author": "Mia-Katrin Kvalsund",
-        "title": "The generalist brain module: Module repetition in neural networks in light of the minicolumn hypothesis",
-        "abstract": "Modularity in neural networks is a term with multiple interpretations. On the one hand, modularity clearly defines a structural property characterized by sparseness and clustering of neurons. On the other hand, the term modularity in the literature often does not specify function specificity and instead works with field-specific assumptions. Therefore, this narrative review details the underrepresented dichotomy between single-function and multi-function modules as it emerged through cognitive science and bled its way into modern machine learning. Specifically, this review focuses on the generalist module. We define the generalist module as being a structural module that has been trained to perform in multiple roles, thus generalizing to many inputs. Then, we tie this module historically, structurally, and functionally to the minicolumn, a structure in the brain that repeats to form the neocortex. By gathering works consistent with this phenomenon and describing its properties, we detail a module that is capable of many collective intelligence benefits: generalization, scalability, and adaptability-a module that can challenge longstanding problems in AI today such as energy efficiency. However, while promising empirical results suggest such systems can generalize to out-of-distribution problems, theoretical results are still lacking. With this review, we hope to connect unfamiliar communities and bodies of literature to facilitate future work toward adaptable, green, and general AI.",
-        "venue": "Neural Networks",
-        "link": "https://doi.org/10.1016/j.neunet.2026.109928",
-        "published": "2026-11-17",
         "is_arxiv": false
       }
     ],
@@ -119426,6 +119426,86 @@
         "link": "https://arxiv.org/abs/2612.08109v2",
         "published": "2026-11-23T09:39:14Z",
         "is_arxiv": true
+      }
+    ],
+    "Topic: Qcd Phase Diagram": [
+      {
+        "first_author": "Zi-ning Wang",
+        "title": "Fierz-complete four-quark interactions and the QCD phase diagram",
+        "abstract": "The dynamics of Fierz-complete four-quark interactions and its influence on the QCD phase diagram have been investigated within the functional renormalization group approach to QCD at finite temperature and densities. It is found that in the vacuum the pion and sigma channels play the overwhelmingly dominant role, and all the other channels are negligible. However, when it is near the critical end point (CEP), the magnitude of four-quark couplings in other channels increases sizably, and they become more and more important. In comparison to the single scalar-pseudoscalar channel of four-quark interactions, the dynamics of Fierz-complete four-quark interactions increases a bit the curvature of the phase boundary and moves the CEP to the location of larger baryon chemical potential and smaller temperature.",
+        "venue": "Physical Review D",
+        "link": "https://doi.org/10.1103/ymgd-32dj",
+        "published": "2026-11-17",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Mate Csanad",
+        "title": "Exploring the QCD phase diagram via the collision energy dependence of multi-particle femtoscopy with PHENIX",
+        "abstract": "Exploration of the rich structure of the QCD phase diagram is an important topic in the RHIC heavy ion program. One of the ultimate goals of this program is to search for the critical endpoint. Investigation of the space-time structure of hadron emissions at various phase transition points using Bose-Einstein correlations of identical bosons may provide insight on the location of the critical endpoint. PHENIX has performed comprehensive measurements of the Bose-Einstein correlation in Au+Au collisions at sqrt(sNN) = 15, 19, 27, 39, 62.4, and 200 GeV, where we incorporated Levy-type source functions to describe the measured correlation functions. We put particular focus on one of the parameters of the Levy-type source functions, the index of stability alpha, which is related to one of the critical exponents (the so-called correlation exponent eta). We have measured its collision energy and centrality dependence. We have also extended our analysis from two-particle to three-particle correlations to characterize the nature of the hadron emission source. The three particle correlations confirmed the findings of the two-particle correlations, and also provide insight on the pion production mechanism beyond the core-halo model.",
+        "venue": "J. Phys.: Conf. Ser. 1602 (2020) 012009",
+        "link": "https://arxiv.org/abs/2007.04751v2",
+        "published": "2020-07-09T12:47:46Z",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: How Intangibles Drive": [
+      {
+        "first_author": "Gert Bijnens",
+        "title": "Unveiling the J-curve: How intangibles drive productivity mismeasurement",
+        "abstract": "This paper identifies a firm-level Productivity J-curve induced by intangible investment. Using novel microdata on business-to-business transactions for Belgian firms, we construct a comprehensive measure of intangibles covering software, R&D, design, training, and organizational capital. Because these investments are expensed instead of capitalized, conventional TFP measures misclassify them as intermediate inputs, overstating inputs relative to output. Exploiting their lumpy timing in a difference-in-differences event study, we show that TFP is underestimated by about 1.7%–3.0% over seven years. Intangible investment spikes are followed by higher profits and lower marginal costs, indicating that the J-curve reflects mismeasured, rather than absent, returns to intangible investment. Linking intangible capital to systematic mismeasurement provides new evidence on the productivity slowdown and highlights intangibles as a source of downward measurement bias.",
+        "venue": "Research Policy",
+        "link": "https://doi.org/10.1016/j.respol.2026.105663",
+        "published": "2026-11-17",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Collisions Sqrt Gev": [
+      {
+        "first_author": "Xiang-Yu Wu",
+        "title": "The production of lepton pairs in heavy-ion collisions at SPS and RHIC energies",
+        "abstract": "We perform a quantitative study of dilepton production and elliptic flow in In+In collisions at $\\sqrt{s_{\\rm NN}}=17.3$ GeV and isobar collisions at $\\sqrt{s_{\\rm NN}}=200$ GeV, concentrating on the low and intermediate invariant mass regions. The medium evolution is simulated event-by-event with the multistage iEBE-MUSIC framework, and the electromagnetic emission combines for the first time quark-gluon plasma (QGP) emission calculated at next-to-leading order (NLO) in the strong coupling with in-medium radiation calculated with hadronic many-body theory. Freeze-out and surviving primordial $ρ$ decays are also included. The calculations are compared with the high-precision dimuon spectra measured by the NA60 Collaboration, and with STAR preliminary measurements of dielectron spectra and elliptic flow. We obtain effective temperatures extracted from the transverse-mass spectra, and we calculate the elliptic flow of the different dilepton sources. Our results suggest that dilepton measurements in the low-mass and high $p_T$ region can provide insight into higher-order corrections to the QGP emission rate.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.23506",
+        "published": "2026-11-17",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Kaiser Shafi",
+        "title": "Flow harmonic correlations via multi-particle symmetric and asymmetric cumulants in Au+Au collisions at \\(\\sqrt{s_{NN}}\\) = 200 GeV",
+        "abstract": "We study multi-particle azimuthal correlations in Au+Au collisions at $\\sqrt{s_{NN}}$ = 200 GeV. We use initial conditions obtained from a Monte-Carlo Glauber model and evolve them within a viscous relativistic hydrodynamics framework that eventually gives way to a transport model in the late hadronic stage of the evolution. We compute the multi-particle symmetric and asymmetric cumulants and present the results for their sensitivity to the shear and bulk viscosities during the hydrodynamic evolution. We also check their sensitivity to resonance decay and hadronic interactions. We demonstrate that while some of these observables are more sensitive to transport properties than traditional flow observables, others are less sensitive, making them suitable for studying different stages of the evolution.",
+        "venue": "ArXiv.org",
+        "link": "https://doi.org/10.48550/arxiv.2405.02245",
+        "published": "2024-05-03",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "N. J. Abdulameer",
+        "title": "Disentangling centrality bias and final-state effects in the production of high-$p_T$ $π^0$ using direct $γ$ in $d$$+$Au collisions at $\\sqrt{s_{_{NN}}}=200$ GeV",
+        "abstract": "PHENIX presents a simultaneous measurement of the production of direct $γ$ and $π^0$ in $d$$+$Au collisions at $\\sqrt{s_{_{NN}}}=200$ GeV over a $p_T$ range of 7.5 to 18 GeV/$c$ for different event samples selected by event activity, i.e. charged-particle multiplicity detected at forward rapidity. Direct-photon yields are used to empirically estimate the contribution of hard-scattering processes in the different event samples. Using this estimate, the average nuclear-modification factor $R_{d\\rm Au,EXP}^{γ^{\\rm dir}}$ is $0.925{\\pm}0.023({\\rm stat}){\\pm}0.15^{\\rm (scale)}$, consistent with unity for minimum-bias (MB) $d$$+$Au events. For event classes with moderate event activity, $R_{d\\rm Au,EXP}^{γ^{\\rm dir}}$ is consistent with the MB value within 5\\% uncertainty. These results confirm that the previously observed enhancement of high-$p_T$ $π^0$ production found in small-system collisions with low event activity is a result of a bias in interpreting event activity within the Glauber framework. In contrast, for the top 5\\% of events with the highest event activity, $R_{d\\rm Au,EXP}^{γ^{\\rm dir}}$ is suppressed by 20\\% relative to the MB value with a significance of $4.5σ$, which may be due to final-state effects.",
+        "venue": "arXiv (Cornell University)",
+        "link": "https://doi.org/10.48550/arxiv.2303.12899",
+        "published": "2023-03-22",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "N. J. Abdulameer",
+        "title": "Transverse single-spin asymmetry of charged hadrons at forward and backward rapidity in polarized $p$+$p$, $p$+Al, and $p$+Au collisions at $\\sqrt{s_{NN}}=200$ GeV}",
+        "abstract": "Reported here are transverse single-spin asymmetries ($A_{N}$) in the production of charged hadrons as a function of transverse momentum ($p_T$) and Feynman-$x$ ($x_F$) in polarized $p^{\\uparrow}$+$p$, $p^{\\uparrow}$+Al, and $p^{\\uparrow}$+Au collisions at $\\sqrt{s_{_{NN}}}=200$ GeV. The measurements have been performed at forward and backward rapidity ($1.4&lt;|η|&lt;2.4$) over the range of $1.50$) in $p^{\\uparrow}$+$p$ collisions, whereas the $p^{\\uparrow}$+Al and $p^{\\uparrow}$+Au results show smaller asymmetries. This finding provides new opportunities to investigate the origin of transverse single-spin asymmetries and a tool to study nuclear effects in $p$+$A$ collisions.",
+        "venue": "arXiv (Cornell University)",
+        "link": "https://doi.org/10.48550/arxiv.2303.07191",
+        "published": "2023-03-13",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Brain Module Module": [
+      {
+        "first_author": "Mia-Katrin Kvalsund",
+        "title": "The generalist brain module: Module repetition in neural networks in light of the minicolumn hypothesis",
+        "abstract": "Modularity in neural networks is a term with multiple interpretations. On the one hand, modularity clearly defines a structural property characterized by sparseness and clustering of neurons. On the other hand, the term modularity in the literature often does not specify function specificity and instead works with field-specific assumptions. Therefore, this narrative review details the underrepresented dichotomy between single-function and multi-function modules as it emerged through cognitive science and bled its way into modern machine learning. Specifically, this review focuses on the generalist module. We define the generalist module as being a structural module that has been trained to perform in multiple roles, thus generalizing to many inputs. Then, we tie this module historically, structurally, and functionally to the minicolumn, a structure in the brain that repeats to form the neocortex. By gathering works consistent with this phenomenon and describing its properties, we detail a module that is capable of many collective intelligence benefits: generalization, scalability, and adaptability-a module that can challenge longstanding problems in AI today such as energy efficiency. However, while promising empirical results suggest such systems can generalize to out-of-distribution problems, theoretical results are still lacking. With this review, we hope to connect unfamiliar communities and bodies of literature to facilitate future work toward adaptable, green, and general AI.",
+        "venue": "Neural Networks",
+        "link": "https://doi.org/10.1016/j.neunet.2026.109928",
+        "published": "2026-11-17",
+        "is_arxiv": false
       }
     ],
     "Topic: World Modeling Visual": [
@@ -301913,17 +301993,6 @@
         "abstract": "Many companies, including Ericsson, experience increased software verification costs.",
         "venue": "",
         "link": "https://doi.org/10.22215/etd/2020-14190",
-        "published": "2020-01-01",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Phase Diagram": [
-      {
-        "first_author": "이재성",
-        "title": "A Coupled Phase Diagram Experiment and the Thermodynamic Modeling of the ZnO-SnO2-SiO2 System",
-        "abstract": "The development of an accurate thermodynamic database to calculate the thermodynamic properties and phase equilibria in complex systems plays an important role in the development of many ceramic and metallurgical processes.Thermodynamic database is developed by the comprehensive critical evaluation and optimization of all the thermodynamic property and phase diagram data.As part of a large thermodynamic database development for glassmaking and metallurgical applications, the entire ZnO-SnO2-SiO2 system was critically evaluated and optimized.Due to the lack of phase diagram experiment data in the ZnO-SnO2, SnO2-SiO2, and the ternary ZnO-SnO2-SiO2 system, the phase equilibria in the binary and ternary systems were determined using the classical quenching experiments and differential thermal analysis (DTA) followed by X-ray diffraction (XRD) analysis and electron probe microanalysis (EPMA).Sealed platinum capsules were employed for preventing the evaporation of ZnO and SnO2 in the experiments.In the course of the optimization, the melting temperature of SnO2 was re-evaluated.The phase diagrams of ZnO-SnO2, SnO2-SiO2, and ZnO-SnO2-SiO2 systems were constructed for the first time.By using the construct thermodynamic database containing the Gibbs energy functions of all phases in the ternary system, ii phase equilibria and the thermodynamic properties within the ternary system could be accurately calculated.All the thermodynamic calculations and optimization in the present study were carried out using the FactSage TM thermochemical software.",
-        "venue": "Seoul National University Open Repository (Seoul National University)",
-        "link": "https://openalex.org/W3113967163",
         "published": "2020-01-01",
         "is_arxiv": false
       }
