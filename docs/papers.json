@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-18T00:24:11.939946+00:00",
+  "generated_at_utc": "2026-12-19T00:22:25.993967+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30785,
+  "total_papers": 30798,
   "categories": {
     "LLM": [
       {
@@ -15,6 +15,15 @@
         "link": "https://doi.org/10.1145/3845814.3850063",
         "published": "2027-04-10",
         "is_arxiv": false
+      },
+      {
+        "first_author": "Zinan Liu",
+        "title": "Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning",
+        "abstract": "Artificial intelligence has achieved remarkable progress in multimodal understanding through large Vision-Language Models (VLMs), which map visual and linguistic concepts into shared, continuous semantic spaces. However, the immense computational cost of the dense, synchronous matrix multiplications underlying these models fundamentally restricts their deployment in real-time, resource-constrained environments. By contrast, biological nervous systems process complex sensory streams with exceptional energy efficiency using sparse, event-driven temporal spikes. While Spiking Neural Networks (SNNs) replicate this biological efficiency, bridging the representational gap between the continuous, high-dimensional embeddings of modern VLMs and the discrete temporal dynamics of SNNs remains a formidable scientific challenge. Here, we introduce SpikeVLM, an end-to-end spike-guided knowledge distillation framework that translates continuous multimodal representations into a compact, event-driven spiking architecture. By stabilizing temporal spiking dynamics across hierarchical layers and explicitly aligning temporally aggregated spike tokens with the visual and linguistic manifolds of a teacher model, our framework enables SNNs to achieve complex, cross-modal reasoning. Evaluated across diverse static and neuromorphic benchmarks, SpikeVLM retains up to 92.5% of the continuous model's reasoning performance while operating entirely on sparse synaptic events. This structural shift requires only 4.6% of the original model parameters and reduces energy consumption by 84.3%, providing a scalable pathway for integrating highly capable, energy-efficient neuromorphic perception into embodied AI and edge robotics.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.28168v1",
+        "published": "2026-12-17T08:27:58Z",
+        "is_arxiv": true
       },
       {
         "first_author": "Rui-Jie Zhu",
@@ -1022,15 +1031,6 @@
         "venue": "arXiv",
         "link": "https://arxiv.org/abs/2602.02230v2",
         "published": "2026-02-02T15:33:30Z",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "Yanbin Huang",
-        "title": "Parallel Training in Spiking Neural Networks",
-        "abstract": "The bio-inspired integrate-fire-reset mechanism of spiking neurons constitutes the foundation for efficient processing in Spiking Neural Networks (SNNs). Recent progress in large models demands that spiking neurons support highly parallel computation to scale efficiently on modern GPUs. This work proposes a novel functional perspective that provides general guidance for designing parallel spiking neurons. We argue that the reset mechanism, which induces complex temporal dependencies and hinders parallel training, should be removed. However, any such modification should satisfy two principles: 1) preserving the functions of reset as a core biological mechanism; and 2) enabling parallel training without sacrificing the serial inference ability of spiking neurons, which underpins their efficiency at test time. To this end, we identify the functions of the reset and analyze how to reconcile parallel training with serial inference, upon which we propose a dynamic decay spiking neuron. We conduct comprehensive testing of our method in terms of: 1) Training efficiency and extrapolation capability. On 16k-length sequences, we achieve a 25.6x training speedup over the pioneering parallel spiking neuron, and our models trained on 2k-length can stably perform inference on sequences as long as 30k. 2) Generality. We demonstrate the consistent effectiveness of the proposed method across five task categories (image classification, neuromorphic event processing, time-series forecasting, language modeling, and reinforcement learning), three network architectures (spiking CNN/Transformer/SSMs), and two spike activation modes (spike/integer activation). 3) Energy consumption. The spiking firing of our neuron is lower than that of vanilla and existing parallel spiking neurons.",
-        "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2602.01133v1",
-        "published": "2026-02-01T10:10:47Z",
         "is_arxiv": true
       },
       {
@@ -11894,6 +11894,15 @@
     ],
     "Event-based Vision": [
       {
+        "first_author": "Yusen Qiu",
+        "title": "SpikeRWKV: Efficient Spatiotemporal Representation Learning with Receptance Weighted Key-Value Modeling for Spiking Vision",
+        "abstract": "Spiking neural networks (SNNs) offer an energy-efficient backbone for event-based vision, where accurate recognition requires both spatial modeling of scene structure and temporal modeling of how events unfold. Spiking Transformers capture global spatial dependencies through self-attention, yet the dense pairwise query-key interactions of self-attention scale quadratically with the number of spatial tokens, ignore spike sparsity, and leave temporal information to the implicit dynamics of spiking neurons. This calls for a spike-compatible framework that couples efficient global spatial aggregation with explicit temporal modeling. To this end, we propose SpikeRWKV, which performs joint spatiotemporal modeling through weighted key-value (WKV) recurrence over binary spikes. Spatially, bidirectional WKV scans along two orthogonal axes aggregate global context with linear complexity. Along time, the Temporal WKV SCAN with learnable decay carries historical spike activity across timesteps in a recurrent state. Selective Spike Gating then introduces channel competition within each head, so that the aggregated responses are selectively transmitted as binary spikes. Experiments show that SpikeRWKV achieves the best accuracy on CIFAR10-DVS and N-Caltech101, matches or exceeds the strongest baselines on CIFAR-10, CIFAR-100, DVS-Gesture and N-CARS, and reaches the best ImageNet-1K accuracy at its $\\sim$16.6M-parameter budget.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.28671v1",
+        "published": "2026-12-17T13:34:24Z",
+        "is_arxiv": true
+      },
+      {
         "first_author": "Yongqi Ding",
         "title": "Convergence-Aware Temporal Exit for Efficient Spiking Neural Network Inference",
         "abstract": "Spiking Neural Networks (SNNs) have long been plagued by inefficiency in multi-timestep iterative inference. Existing early exit methods rely solely on spatial metrics and ignore spike temporal dynamics, resulting in suboptimal efficiency-performance trade-offs due to redundant confidence accumulation and prediction drift. In this paper, we establish the asymptotic stability of SNN's predicted outputs, and show that temporal prediction consistency can serve as a quantitative stable convergence metric. Based on this insight, we construct a spatio-temporal joint metric that integrates multi-step temporal prediction consistency with instantaneous spatial confidence, enabling immediate exit upon stable convergence to eliminate temporal redundancy. Furthermore, we relax the rigid constraint of multi-timestep consistency to a convergence-aware dynamic threshold across timesteps, thereby proposing the Convergence-Aware Temporal Exit (CATE) framework as a generalized confidence-based early exit paradigm, with the standard fixed confidence threshold serving as a special case. Extensive experiments across various foundational SNNs in 1D, 2D, and 3D benchmarks validated the effectiveness and generality of the proposed CATE framework. Notably, on CIFAR10-DVS, CATE reduces average inference timesteps and energy consumption by 67.6% and 66.07% respectively, achieving 86.8% accuracy with only 3.24 timesteps and even outperforming full-timestep inference by mitigating prediction drift.",
@@ -20131,6 +20140,15 @@
         "is_arxiv": false
       },
       {
+        "first_author": "Yusuf Ahmed Khan",
+        "title": "STAR: Astrocyte-inspired state-augmented repair for supervised memristive AI hardware systems",
+        "abstract": "Memristive crossbar arrays have emerged as a promising platform for efficient on-chip learning, enabling local learning rules such as Equilibrium Propagation (EP) to be realized without the memory and data-movement overhead of conventional backpropagation. However, as these devices age, permanent stuck-at (SA) faults accumulate at individual synaptic elements, irreversibly corrupting the stored weights and degrading model performance in ways that in-situ retraining alone cannot address. Existing mitigation strategies either rely on hardware redundancy at significant area and power cost, or require explicit fault localization that is impractical to perform continuously on-chip. This paper adopts a brain-inspired fault recovery route motivated by self-repair functionalities enabled by astrocytes -- a type of glial cell. We couple a computational neuroscience study of astrocytic neuromodulation under permanent synaptic faults with an algorithmic recovery mechanism for faulted crossbar-mapped networks. Our computational neuroscience study characterizes how astrocytes modulate surviving synapses in a bidirectional EP-specific network setting under both SA-0 and high-conductance stuck-at fault conditions, revealing that recovery operates at the neural population level. Motivated by this observation, we propose a retraining-based repair mechanism that augments EP with an additional repair nudge anchored to pre-fault activation targets of the healthy network, encouraging surviving weights to collectively reconstruct pre-fault internal representations without any information of which weights are faulty. To our knowledge, STAR is the first astrocyte-inspired repair mechanism to operate under a supervised local learning rule and to scale to convolutional networks. Experiments across MLP and CNN architectures on MNIST, CIFAR-10, and CIFAR-100 demonstrate recovery gains approaching 60\\% over standard in-situ retraining. STAR is further robust to additional hardware non-idealities, including conductance quantization and noisy weight updates, as well as to asymmetric stuck-at fault distributions.",
+        "venue": "Neuromorphic Computing and Engineering",
+        "link": "https://doi.org/10.1088/2634-4386/aed03b",
+        "published": "2026-12-17",
+        "is_arxiv": false
+      },
+      {
         "first_author": "Haihang Xia",
         "title": "ITL-RSTDP: A Hardware-Efficient Reward-Modulated STDP Learning Engine with Intrinsic-Timing and Logarithmic Approximation",
         "abstract": "Spiking neural networks (SNNs) have attracted increasing attention in applications such as communication systems and robotics due to their event-driven operation and low power consumption. Spike-timing-dependent plasticity (STDP) is widely adopted in SNNs for its event-driven and online learning capabilities. Reward-modulated STDP (R-STDP) extends conventional STDP by incorporating reward signals to enable task-oriented learning. However, large-scale SNNs require numerous R-STDP modules, imposing substantial hardware overhead. To address this challenge, this paper proposes intrinsic-timing and logarithmic-approximation R-STDP (ITL-RSTDP), which exploits intrinsic spike timing and approximate arithmetic to reduce computational complexity and hardware costs. Furthermore, a learning engine integrating leaky integrate-and-fire (LIF) neurons and ITL-RSTDP is developed and implemented on an FPGA. Compared with state-of-the-art designs, the proposed ITL-RSTDP FPGA implementation reduces LUT utilization by 9.48%, improves throughput by 44.88%, and decreases energy consumption per operation by 81.82%.",
@@ -20232,9 +20250,9 @@
       {
         "first_author": "Fatemeh Shirinzadeh",
         "title": "EDICT: Event-Driven RRAM-CIM for Reliable Binarized Temporal Spiking Network Inference",
-        "abstract": "Time-to-first-spike (TTFS) spiking neural networks offer sparse computation, but translating this sparsity into hardware efficiency requires event-driven execution. This paper presents EDICT, an event-driven RRAM compute-in-memory (CIM) architecture for binarized temporal spiking neural networks. Binary synaptic weights are stored as differential RRAM conductance pairs, while CMOS logic performs membrane updates, threshold comparison, spike scheduling, and output decoding. Crossbar rows are activated only when valid presynaptic spike events occur, reducing unnecessary crossbar evaluations and peripheral activity. For a 784-600-10 BS4NN network evaluated on MNIST, activity-scaled NeuroSim estimates indicate latency and energy reductions of 3.94 and 3.89, respectively, compared with conventional time-stepped CIM execution using the same mapped layers. The selected configuration reports 99.96% classification accuracy, an estimated compute-engine energy of 372.9 nJ per inference, and a latency of 0.453 ms. Its estimated average power is 0.823 mW, compared with the reported 57.0 mW of the FPGA BS4NN core.",
+        "abstract": "This paper presents EDICT, an event-driven RRAM compute-in-memory (CIM) architecture for binarized temporal spiking neural networks. EDICT exploits temporal sparsity by activating crossbar rows only upon presynaptic spike events. On MNIST, activity-scaled NeuroSim estimates indicate latency and energy reductions of 3.92 and 3.88 , respectively, compared with conventional time-stepped CIM execution. With 11-bit sensing, EDICT achieves 99.96% software-reference agreement under the FPGA verification criterion and 97.1% earliest-spike membership accuracy under the BS4NN evaluation protocol, at an estimated energy of 374.4 nJ per inference. Under 20% conductance variation, mean membership accuracy remains at 95.37% after threshold calibration",
         "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2612.08117v1",
+        "link": "https://arxiv.org/abs/2612.08117v2",
         "published": "2026-11-27T08:11:31Z",
         "is_arxiv": true
       },
@@ -47304,6 +47322,15 @@
     ],
     "ANN-to-SNN Conversion": [
       {
+        "first_author": "Qixuan Li",
+        "title": "An ANN-like Temporal Spiking Neural Network for Direct Learning With Sparse Firing and Reduced Operator Complexity",
+        "abstract": "Artificial neural networks (ANNs) have achieved strong performance, but their dense multiply-and-accumulate operations, frequent memory access, and high-precision arithmetic limit efficiency on resource-constrained platforms. Spiking neural networks (SNNs) provide an event-driven alternative, and temporal coding can represent information with few spikes. However, direct training of multilayer temporal SNNs remains challenging because complex forward spike-time formulations can also complicate local derivative calculation in backpropagation. This paper proposes an ANN-like Temporal Spiking Neural Network (AT-SNN), a simplified temporal SNN model for direct learning with time-to-first-spike (TTFS) coding. Using a leaky integrate-and-fire (LIF) inspired membrane response, AT-SNN adopts a decay-crossing firing rule with a fixed threshold. In the transformed spike-time domain, this rule yields a denominator-free local response, enabling ANN-like weighted temporal propagation and simple local derivatives. Conditional firing converts each raw response into either a valid spike or a no-fire state, producing nonlinear temporal gating and input-dependent sparse activation. Compared with an ANN baseline under the same architecture, AT-SNN reduces active hidden neurons by 105.66 on average with only a 0.45 percentage-point test accuracy loss under a specific temporal input setting. Comparisons with representative fully connected temporal SNNs using TTFS coding on MNIST and Fashion-MNIST show competitive performance with a compact hidden-neuron budget. Formula-level operator analysis further indicates that AT-SNN requires fewer local arithmetic operations under the controlled dense-layer setting. Overall, AT-SNN provides a direct, sparse, and operator-efficient framework for temporal SNN learning.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.27665v1",
+        "published": "2026-12-16T23:57:51Z",
+        "is_arxiv": true
+      },
+      {
         "first_author": "Shaohong Gu",
         "title": "A New Perspective on ANN-to-SNN Conversion: Hardware-Aligned Multi-Threshold Neuron Dynamics for Neuromorphic Inference",
         "abstract": "By accumulating spikes over multiple timesteps, rate coding approximates the real-valued activations of an ANN, a principle that underpins numerous ANN-to-SNN conversion methods. However, the converted SNNs typically incur loss in accuracy compared to the original ANN. Existing methods either increase a number of timesteps or introduce more complex neuronal dynamics to reduce this accuracy gap. Yet, both approaches ultimately lead to the same outcome: redundancy either in information or in computation, thereby suffering from efficiency degradation. To address this issue, we propose \\textbf{PRIME} (\\underline{P}otential-\\underline{R}esidual \\underline{I}ntegration for \\underline{M}ulti-threshold \\underline{E}ncoding), a multi-threshold concurrent spiking neuron framework redesigned from a hardware data representation perspective:a) We introduce the Residual Membrane Potential Amplification (RMPA) mechanism, which replaces rate coding with Integration Coding by actively amplifying the residual membrane potential. RMPA enables the binary representation of spikes to carry substantially more information, achieving near-lossless conversion with as few as two timesteps.b) Complementarily, we implement concurrent spike firing in multi-threshold neurons, where spikes are decoded directly from the binary representation of floating-point data, eliminating membrane potential--threshold comparisons and replacing multiplications with lightweight bit-shift and accumulation operations that align with hardware computation primitives. At $T=2$ and $D=3$, we achieve competitive performance across both vision and language benchmarks with only 40.6\\% of the FP32 bit-transmission cost and 13.4\\% of the FP32 multiplication energy consumption. The PRIME framework establishes a new design principle for efficient ANN-to-SNN conversion, bridging the gap between algorithmic efficiency and hardware constraints.",
@@ -71618,7 +71645,7 @@
         "title": "Spiking World-Action Models for Robotic Manipulation",
         "abstract": "World action models (WAMs) predict how the world responds to actions and offer a promising path toward general embodied intelligence, but they are large and run the network many times per plan, so they are hard to deploy on robots. Spiking neural networks (SNNs) compute with sparse binary spikes and use additions instead of multiplications, which saves power. However, existing WAMs use dense videos as the world state, so a spiking version would spend most of its computation on the background. We therefore introduce SpikingWAM, the first spiking WAM, which uses a sparse task skeleton as the world state. Inspired by biological motor control, which attends only to the key positions of a task, the Task Skeleton State (TSS) keeps the keypoints of the arm and the task objects, and a small spiking front end estimates the object keypoints from images. Body Frame Spike Coding (BFSC) and Grid Coincidence Attention (GCA) keep millimetre precision, and the Persistent Single Step Readout (PSR) runs the network once per plan. On the simulated benchmarks LIBERO, LIBERO-Plus and RoboTwin 2.0, SpikingWAM achieves competitive success rates with far less energy than ANN methods and surpasses all compared methods on LIBERO-Plus. Real robot experiments further confirm its effectiveness. These results show that a task skeleton lets spiking networks implement WAMs at very low energy, offering a new solution for low power embodied intelligence. Project page: https://wxqnl.github.io/spikingwam/",
         "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2611.30041v2",
+        "link": "https://arxiv.org/abs/2611.30041v3",
         "published": "2026-11-23T04:48:43Z",
         "is_arxiv": true
       },
@@ -115601,6 +115628,70 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Qcd Phase": [
+      {
+        "first_author": "Wei-jie Fu",
+        "title": "Strangeness neutrality and the QCD phase diagram",
+        "abstract": "We map out the phase structure of N f = 2 + 1 flavour QCD at strangeness neutrality with functional QCD. We find a critical end point at $(T_{\\rm CEP},\\mu_{B,{\\rm CEP}})|_{n_S=0} = (92, 696)$ ,MeV. The computation is done with the functional renormalisation group, and we systematically improve on previous works, hence reducing the systematic error significantly. Our results pass relevant QCD benchmarks: they agree well with and corroborate the QCD phase structure from functional QCD results at vanishing strangeness chemical potential. Moreover, they agree well with lattice QCD results at vanishing chemical potential. Specifically, the ratio of the second order curvature coefficient κ 2 agrees with that obtained from lattice computations, κ 2 ( n S = 0 ) / κ 2 ( μ S = 0 ) = 0.897 ( 20 ) .",
+        "venue": "Physical Review D",
+        "link": "https://doi.org/10.1103/7zs8-yl87",
+        "published": "2026-12-17",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Alejandro Ayala",
+        "title": "Plasma screening and the critical end point in the QCD phase diagram",
+        "abstract": "In heavy-ion collisions, fluctuations of conserved charges are known to be sensitive observables to probe criticality for the QCD phase transition and to locate the position of the putative critical end point (CEP). In this work we seek to show that the Linear Sigma Model with quarks produces an effective description of the QCD phase diagram in which deviations from a Hadron Resonance Gas are due to plasma screening effects, encoded in the contribution of the ring diagrams. Accounting for these, it is possible to include in the description the effect of long-range correlations. To set the model parameters we use LQCD results for the crossover transition at vanishing chemical potential. Finally, studying baryon number fluctuations from the model, we show that the CEP can be located within the HADES and/or the lowest end of the NICA energy domain, √ sNN ∼ 2 GeV.",
+        "venue": "Suplemento de la Revista Mexicana de Física",
+        "link": "https://doi.org/10.31349/suplrevmexfis.3.040917",
+        "published": "2022-12-10",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Musim Goal-Driven Framework": [
+      {
+        "first_author": "Muhammad Noman Almani",
+        "title": "muSim: a goal-driven framework for elucidating the neural control of movement through musculoskeletal modeling",
+        "abstract": "",
+        "venue": "Nature Methods",
+        "link": "https://doi.org/10.1038/s41592-026-03395-1",
+        "published": "2026-12-17",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Functional Qcd": [
+      {
+        "first_author": "Yi Lu",
+        "title": "Extracting freeze-out conditions in the beam-energy scan via functional QCD",
+        "abstract": "Fluctuations of conserved charges provide a link between high quality theoretical results and precision measurements of heavy ion collisions. We compare results for ratios of the lowest order baryon number susceptibilities from functional QCD approaches to proton number cumulants extracted from experiments. We find that they meet at a specific temperature and chemical potential for each collision energy. This is indicative of the respective freeze-out point. From this self-consistent determination of the freeze-out parameters we extract a prediction for the kurtosis on the freeze-out line. At a collision energy around 5 GeV, the kurtosis exhibits a peak. Together with further observables, the location and height of the kurtosis resolve this regime with the onset of new phases, one of the scenarios being a critical end point.",
+        "venue": "Physical Review D",
+        "link": "https://doi.org/10.1103/3p84-p4vz",
+        "published": "2026-12-17",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Fair Rhic Beam": [
+      {
+        "first_author": "Dai-Neng Liu",
+        "title": "Hadron polarization and equation of state at energies available at the Facility for Antiproton and Ion Research FAIR and for the RHIC Beam Energy Scan experiments",
+        "abstract": "The Λ global polarization indicates that hot and dense matter created in non-central heavy-ion collisions carries large orbital angular momentum. However, the relation between hadronic polarization and the medium’s collective rotation remains to be validated. Using the UrQMD transport model, we calculate the thermal vorticity-induced polarization of Λ s in Ag+Ag and Au+Au collisions from $\\sqrt{s_{\\rm NN}}=2.24$ - 7.7 GeV and a range of centralities. Two different equations of state used in the UrQMD simulation are compared: one resembles a hadron resonance gas, while the other is based on the chiral mean field (CMF) model, providing a more realistic description of dense nuclear matter including a chiral transition that is consistent with lattice QCD expectations. The polarization is sensitive to the equation of state and a softer EoS leads to smaller values. In addition, we show that the Λ polarization in the experimental acceptance and centrality selection does not decrease for even lower beam energies. Our results indicate that the process leading to the large vorticity is a result of the large shear in the baryon current created by its stopping.",
+        "venue": "Physical Review C",
+        "link": "https://doi.org/10.1103/144k-vbwr",
+        "published": "2026-12-17",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Cell Shoot Atlas": [
+      {
+        "first_author": "Anita Giabardo",
+        "title": "A comprehensive epidermal map from a poplar single‐cell shoot atlas reveals new trichome‐specific genes",
+        "abstract": "Poplar (Populus spp.) is a model system for tree biology. Specifically, P. tremula × P. alba INRA 717-1B4 (hereafter 'poplar 717') has become a platform for functional genomics and synthetic biology. Here, we present a single-cell RNA-seq atlas of the poplar 717 shoot, including apical meristem, primary and secondary stems, and three stages of leaf development. Analysis of c. 159 000 cells resolved 40 transcriptionally distinct clusters representing seven major cell types, providing a high-resolution view of shoot development and tissue organization. We focused on the epidermis, which constituted > 15% of cells in the shoot atlas, for in-depth characterization of epidermal heterogeneity. We annotated epidermal cell subclusters corresponding to developmental stages, spatial location, and specialized cell types, including a distinct population of nonglandular trichomes. Coupling the single-cell RNA-seq atlas with bulk transcriptome data from glabrous mutants enabled the identification of novel trichome markers. Experimental validation of a representative trichome-specific promoter established a tool with potential to support cell type-targeted-metabolic engineering. We provide the poplar 717 atlas to the community through the BioPoplar Atlas Viewer (http://bio-poplar-atlas.com), providing a platform to explore the poplar transcriptome at single-cell resolution and a foundation for data-driven cell type-aware genetic engineering strategies in poplar.",
+        "venue": "New Phytologist",
+        "link": "https://doi.org/10.1111/nph.71791",
+        "published": "2026-12-16",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Adventitious Root Formation": [
       {
         "first_author": "Shipeng Yang",
@@ -115642,6 +115733,17 @@
         "venue": "Physics Letters B",
         "link": "https://doi.org/10.1016/j.physletb.2026.141264",
         "published": "2026-12-12",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Off Quasiparticles": [
+      {
+        "first_author": "Z. Hulcher",
+        "title": "Sensitivity of jet observables to Molière scattering off quasiparticles in quark-gluon plasma",
+        "abstract": "Quark-gluon plasma (QGP) behaves as a strongly coupled liquid when viewed at length scales of order the inverse of its temperature and longer. However, when it is probed at sufficiently short length scales, with sufficiently high momentum-exchange, the asymptotic freedom of QCD mandates the presence of quark- and gluon-like quasiparticles. High-energy partons in jets can trigger such perturbative, high momentum-exchange 2 → 2 Molière scatterings off quasiparticles in the medium, making jets useful probes with which to study the microscopic structure of QGP. Prior to this work, as appropriate for a strongly coupled liquid, nonperturbative soft momentum-exchanges between jet partons and the hydrodynamic droplet of QGP produced in a heavy-ion collision, as well as the wakes that jets excite in the droplet, had been accounted for in the hybrid strong/weak coupling model of jet quenching. Here, we present a full calculation of Molière scattering and describe how it is implemented in the Hybrid Model. Molière scattering off a quasiparticle in the medium results in the deflection of the jet parton and the excitation of a parton from the thermal medium that recoils after being kicked. The scattered jet parton and the recoil parton continue to propagate through the QGP, lose energy and momentum, excite wakes, and may further re-scatter. Using the Hybrid Model, we study how Molière scatterings impact a variety of observables including jet shapes and fragmentation functions, the Soft Drop splitting angle R g, jet girth g, and observables that focus on the number and angular distribution of subjets within jets. We demonstrate that photon-tagged jets provide a particularly sensitive probe: selecting events by the photon energy mitigates the selection bias inherent in inclusive jet measurements and enhances sensitivity to rare large-angle scatterings. We find that Molière scatterings broaden both the R g and g distributions when jets significantly softer than the photon are included. Our results point the way towards distinctive model-independent experimental signatures of hard scattering of jet partons off quasiparticles in QGP.",
+        "venue": "Journal of High Energy Physics",
+        "link": "https://doi.org/10.1007/jhep12(2026)110",
+        "published": "2026-12-11",
         "is_arxiv": false
       }
     ],
@@ -115996,6 +116098,17 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Early Congestion Warning": [
+      {
+        "first_author": "Muhammad Bilal",
+        "title": "Network-Optimised Spiking neural network for topology-mediated early congestion warning",
+        "abstract": "",
+        "venue": "Computer Networks",
+        "link": "https://doi.org/10.1016/j.comnet.2026.113006",
+        "published": "2026-12-01",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Lung Adenocarcinoma": [
       {
         "first_author": "Matthew Zatzman",
@@ -116043,6 +116156,17 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Parallel Training": [
+      {
+        "first_author": "Yanbin Huang",
+        "title": "Parallel Training in Spiking Neural Networks",
+        "abstract": "",
+        "venue": "Neural Networks",
+        "link": "https://doi.org/10.1016/j.neunet.2026.110050",
+        "published": "2026-12-01",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Autoresearch Rest Framework": [
       {
         "first_author": "Sebastian Senge",
@@ -116061,6 +116185,17 @@
         "abstract": "We present measurements of cumulants of the event-by-event net-proton distribution at mid-rapidity, and their ratios, up to the sixth order as a function of charged-particle multiplicity in 40 96 Zr+ 40 96 Zr and 44 96 Ru+ 44 96 Ru (isobar) collisions at a nucleon–nucleon center-of-mass energy ( s NN ) of 200 GeV. The data were collected by the STAR experiment, with a total of two billion events recorded for each collision system. The measurements are compared with those obtained from p + p and Au+Au collisions at the same center-of-mass energy. The higher-order cumulant ratios C 4 / C 2 and C 6 / C 2 show a decreasing trend with increasing charged-particle multiplicity in each of the collision systems, while C 5 / C 1 shows only a weak multiplicity dependence within uncertainties. The isobar results follow the dependence observed in the Au+Au data. The overall trend of the higher-order cumulant ratios is a progressive approach with increasing multiplicity, within uncertainties, toward predictions by Lattice Gauge Theory for thermalized QCD matter undergoing a crossover transition.",
         "venue": "Physics Letters B",
         "link": "https://doi.org/10.1016/j.physletb.2026.141175",
+        "published": "2026-12-01",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Adult Laying Hen": [
+      {
+        "first_author": "Laëtitia Lagoutte",
+        "title": "A single-nucleus atlas of the adult laying hen liver reveals transcriptional heterogeneity and enhanced transcript detection through enriched genome annotation",
+        "abstract": "The liver of laying hens plays a central role in metabolism and reproduction, supporting the synthesis of egg yolk precursors under strong hormonal regulation. Despite its physiological importance, a high-resolution cellular reference of the adult chicken liver is still lacking. Here, we generated a single-nucleus RNA sequencing atlas of the adult laying hen liver from eight individuals, providing a comprehensive view of its cellular composition and transcriptional landscape. Using this framework, we identified major hepatic cell populations, including hepatocytes, endothelial cells, cholangiocytes, hepatic stellate cells, and diverse immune cell types, revealing a broadly conserved vertebrate liver architecture. However, hepatocyte zonation, a key feature of mammalian liver organization, was not observed, consistent with the absence of hepatocyte zonation reported in birds. Importantly, we demonstrate that the use of an enriched genome annotation, incorporating additional protein-coding and long non-coding RNA models, substantially improves transcript detection and enhances cell-type resolution in single-nucleus datasets. This improved resolution allows more accurate marker-based assignment of hepatocyte subpopulations and refines the interpretation of hepatic cellular heterogeneity. Within hepatocytes, we uncovered transcriptionally distinct subpopulations associated with lipid metabolism and reproductive function, including estrogen-responsive programs involving cytochrome P450 genes such as CYP2C23A and CYP2C23B. In parallel, we characterized a complex immune compartment composed of resident macrophages and adaptive immune cells, highlighting the dual metabolic and immunological roles of the avian liver. Overall, this atlas provides a high-resolution reference for avian liver biology and demonstrates that improved genome annotation enhances the resolution and interpretation of cellular heterogeneity in single-cell transcriptomic studies.",
+        "venue": "Genomics",
+        "link": "https://doi.org/10.1016/j.ygeno.2026.111351",
         "published": "2026-12-01",
         "is_arxiv": false
       }
@@ -117486,15 +117621,15 @@
         "is_arxiv": true
       }
     ],
-    "Topic: Optical Nonlinearities": [
+    "Topic: Charged Neutral": [
       {
-        "first_author": "Antonio Fieramosca",
-        "title": "Fully integrated perovskite active polaritonic circuits",
-        "abstract": "Photonic integrated circuits are emerging as a key technology for compact, analogue and energy-efficient optical information processing1. Yet, their practical implementation remains limited by the intrinsically weak optical nonlinearities of conventional materials, which demand high power and large device footprints to achieve substantial nonlinear responses2. Exciton-polaritons, hybrid light-matter excitations of semiconducting materials, offer a promising route to overcome these limitations by combining strong optical nonlinearities with the high speed and scalability typical of photonic platforms3-5. However, despite their potential, fully integrated on-chip polaritonic systems simultaneously delivering room-temperature waveguide lasing, controllable optical routing and amplification have remained elusive. Here we demonstrate a fully integrated perovskite polaritonic circuit that brings these functionalities together in a single-step-grown platform. We realize precise and scalable polariton circuits with integrated gratings that act as both couplers and reflectors, enabling in-plane Fabry-Pérot cavities. These structures support robust in-plane polariton lasing with coherent guided emission at a geometry-defined wavelength, optical amplification of propagating polaritons and nonlinear optical phase control exceeding π, all within the same on-chip architecture. Our results establish perovskite polariton circuits as a scalable platform for active and interferometric integrated photonics.",
-        "venue": "Nature",
-        "link": "https://doi.org/10.1038/s41586-026-11299-5",
-        "published": "2026-11-18",
-        "is_arxiv": false
+        "first_author": "Angelika Tefelska for the NA61/SHINE Collaboration",
+        "title": "Measurement of charged and neutral kaons in Ar+Sc collisions at the NA61/SHINE experiment",
+        "abstract": "Measurements of charged and neutral kaon production provide a direct test of the approximate isospin symmetry of strong interactions. The NA61/SHINE Collaboration previously reported an excess of charged over neutral kaons in the 10\\% most central Ar+Sc collisions at 75$A$~GeV/$c$~\\cite{isospin_nc}. This contribution presents new preliminary results on \\Ks production in the 10\\% most central Ar+Sc collisions at 150$A$~GeV/$c$ (center-of-mass energy per nucleon pair $\\sNN=16.8$~GeV). The neutral-kaon measurement is compared with published charged-kaon data from the same collision system and centrality class. At mid-rapidity, the preliminary charged-to-neutral kaon ratio is $R_K=(K^+ + K^-)/(2K^{0}_{\\mathrm{S}})=1.209\\pm0.065$, where the quoted uncertainty is total. The new result extends the \\NAS observation of the charged-over-neutral kaon excess to the highest Super Proton Synchrotron (SPS) energy available for the Ar+Sc system.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.28339v1",
+        "published": "2026-12-17T10:23:17Z",
+        "is_arxiv": true
       }
     ],
     "Topic: Sensing-Aware Polarity Coding": [
@@ -119426,6 +119561,17 @@
         "link": "https://arxiv.org/abs/2612.08109v2",
         "published": "2026-11-23T09:39:14Z",
         "is_arxiv": true
+      }
+    ],
+    "Topic: Optical Nonlinearities": [
+      {
+        "first_author": "Antonio Fieramosca",
+        "title": "Fully integrated perovskite active polaritonic circuits",
+        "abstract": "Photonic integrated circuits are emerging as a key technology for compact, analogue and energy-efficient optical information processing1. Yet, their practical implementation remains limited by the intrinsically weak optical nonlinearities of conventional materials, which demand high power and large device footprints to achieve substantial nonlinear responses2. Exciton-polaritons, hybrid light-matter excitations of semiconducting materials, offer a promising route to overcome these limitations by combining strong optical nonlinearities with the high speed and scalability typical of photonic platforms3-5. However, despite their potential, fully integrated on-chip polaritonic systems simultaneously delivering room-temperature waveguide lasing, controllable optical routing and amplification have remained elusive. Here we demonstrate a fully integrated perovskite polaritonic circuit that brings these functionalities together in a single-step-grown platform. We realize precise and scalable polariton circuits with integrated gratings that act as both couplers and reflectors, enabling in-plane Fabry-Pérot cavities. These structures support robust in-plane polariton lasing with coherent guided emission at a geometry-defined wavelength, optical amplification of propagating polaritons and nonlinear optical phase control exceeding π, all within the same on-chip architecture. Our results establish perovskite polariton circuits as a scalable platform for active and interferometric integrated photonics.",
+        "venue": "Nature",
+        "link": "https://doi.org/10.1038/s41586-026-11299-5",
+        "published": "2026-11-18",
+        "is_arxiv": false
       }
     ],
     "Topic: Qcd Phase Diagram": [
@@ -225030,17 +225176,6 @@
         "abstract": "The finite nuclear thickness affects the energy density (t) and conserved-charge densities such as the net-baryon density nB(t) produced in heavy ion collisions. While the effect is small at high collision energies where the Bjorken energy density formula for the initial state is valid, the effect is large at low collision energies, where the nuclear crossing time is not small compared to the parton formation time. The temperature T(t) and chemical potentials µ(t) of the dense matter can be extracted from the densities for a given equation of state (EOS). Therefore, including the nuclear thickness is essential for the determination of the T-µB trajectory in the QCD phase diagram for relativistic nuclear collisions at low to moderate energies such as the RHIC-BES energies. In this proceeding, we will first discuss our semi-analytical method that includes the nuclear thickness effect and its results on the densities є(t), nB(t), nQ(t), and nS(t). Then, we will show the extracted T(t), µB(t), µQ(t), and µS(t) for a quark-gluon plasma using the ideal gas EOS with quantum or Boltzmann statistics. Finally, we will show the results on the T-µB trajectories in relation to the possible location of the QCD critical end point. This semi-analytical model provides a convenient tool for exploring the trajectories of nuclear collisions in the QCD phase diagram.",
         "venue": "Suplemento de la Revista Mexicana de Física",
         "link": "https://doi.org/10.31349/suplrevmexfis.3.040920",
-        "published": "2022-12-10",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Qcd Phase": [
-      {
-        "first_author": "Alejandro Ayala",
-        "title": "Plasma screening and the critical end point in the QCD phase diagram",
-        "abstract": "In heavy-ion collisions, fluctuations of conserved charges are known to be sensitive observables to probe criticality for the QCD phase transition and to locate the position of the putative critical end point (CEP). In this work we seek to show that the Linear Sigma Model with quarks produces an effective description of the QCD phase diagram in which deviations from a Hadron Resonance Gas are due to plasma screening effects, encoded in the contribution of the ring diagrams. Accounting for these, it is possible to include in the description the effect of long-range correlations. To set the model parameters we use LQCD results for the crossover transition at vanishing chemical potential. Finally, studying baryon number fluctuations from the model, we show that the CEP can be located within the HADES and/or the lowest end of the NICA energy domain, √ sNN ∼ 2 GeV.",
-        "venue": "Suplemento de la Revista Mexicana de Física",
-        "link": "https://doi.org/10.31349/suplrevmexfis.3.040917",
         "published": "2022-12-10",
         "is_arxiv": false
       }
