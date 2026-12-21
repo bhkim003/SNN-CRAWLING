@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-20T00:24:16.562556+00:00",
+  "generated_at_utc": "2026-12-21T00:29:06.267376+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30825,
+  "total_papers": 30828,
   "categories": {
     "LLM": [
       {
@@ -116677,6 +116677,17 @@
         "is_arxiv": true
       }
     ],
+    "Topic: Nuclear Liquid-Gas Phase": [
+      {
+        "first_author": "Mattia Recchi",
+        "title": "Imprints of the nuclear liquid-gas phase transition on net-baryon number fluctuations",
+        "abstract": "We investigate net-baryon number fluctuations in the high-density, low-temperature region of the QCD phase diagram using the parity-doublet model (PDM) under the mean-field approximation. We compute the fluctuation ratios up to sixth order around the nuclear liquid-gas (LG) phase transition, where the high-order ratios are particularly sensitive. To connect the results with heavy-ion experiments, we test several different scenarios of chemical freeze-out. We find that near the LG transition the extracted fluctuations depend strongly on the choice of freeze-out curve. We self-consistently determine four freeze-out points from preliminary results of the STAR Collaboration. Comparing the experimental data with the PDM results along these four points, we find that the model describes the low energy (sqrt(sNN) less than or equal to 4 GeV) data well. This suggests that nucleon interactions and the LG phase transition may contribute significantly to the fluctuations in low energy heavy-ion collisions.",
+        "venue": "Physical Review D",
+        "link": "https://doi.org/10.1103/h234-7fz6",
+        "published": "2026-12-03",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Reward States": [
       {
         "first_author": "Margaret L. DeMaegd",
@@ -116706,17 +116717,6 @@
         "link": "https://doi.org/10.48550/arxiv.2311.18400",
         "published": "2023-11-30",
         "is_arxiv": true
-      }
-    ],
-    "Topic: Nuclear Liquid-Gas Phase": [
-      {
-        "first_author": "Mattia Recchi",
-        "title": "Imprints of the nuclear liquid-gas phase transition on net-baryon number fluctuations",
-        "abstract": "We investigate net-baryon number fluctuations in the high-density, low-temperature region of the QCD phase diagram using the parity-doublet model (PDM) under the mean-field approximation. We compute the fluctuation ratios up to sixth order around the nuclear liquid-gas (LG) phase transition, where the high-order ratios are particularly sensitive. To connect the results with heavy-ion experiments, we test several different scenarios of chemical freeze-out. We find that near the LG transition the extracted fluctuations depend strongly on the choice of freeze-out curve. We self-consistently determine four freeze-out points from preliminary results of the STAR Collaboration. Comparing the experimental data with the PDM results along these four points, we find that the model describes the low energy (sqrt(sNN) less than or equal to 4 GeV) data well. This suggests that nucleon interactions and the LG phase transition may contribute significantly to the fluctuations in low energy heavy-ion collisions.",
-        "venue": "Physical Review D",
-        "link": "https://doi.org/10.1103/h234-7fz6",
-        "published": "2026-12-03",
-        "is_arxiv": false
       }
     ],
     "Topic: Memristive Devices": [
@@ -116759,6 +116759,17 @@
         "link": "https://doi.org/10.1039/d6ra09059a",
         "published": "2026-12-02",
         "is_arxiv": false
+      }
+    ],
+    "Topic: Source Function Regularized": [
+      {
+        "first_author": "Ao-Sheng Xiong",
+        "title": "Model-Independent Reconstruction of the Proton-Proton Source Function via Regularized Inversion",
+        "abstract": "Femtoscopy offers a unique gateway to hadron--hadron interactions beyond the reach of conventional scattering experiments. Its full potential, however, remains constrained by a long-standing obstacle: the particle emission source is a priori unknown, forcing analyses to rely on parametric ansätze whose shape uncertainties are difficult to control. Here we remove this model dependence by solving the inverse problem of the Koonin--Pratt equation, reconstructing effective proton--proton source functions directly from measured correlation functions through Tikhonov regularization, without imposing any analytic source shape. Applied to ALICE measurements in $pp$ collisions at $\\sqrt{s}=0.9$, $7$, and $13$~TeV and in Pb--Pb collisions at $\\sqrt{s_{\\mathrm{NN}}}=5.02$~TeV, our reconstruction maps the source evolution across collision energy, system, and centrality. The sources in $pp$ collisions broaden with increasing collision energy, whereas those in Pb--Pb collisions peak at larger separations. From central to peripheral Pb--Pb collisions, the peak shifts inward and the non-Gaussian tail becomes more pronounced. Despite these departures from Gaussian shape, Gaussian sources still describe the measured correlations at current precision. By turning the emission profile from an assumed input into a quantity constrained by data, this work provides an empirical benchmark for assessing source-shape uncertainties in the femtoscopic extraction of hadron--hadron interactions.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2612.03280",
+        "published": "2026-12-02",
+        "is_arxiv": true
       }
     ],
     "Topic: Qcd Equation State": [
@@ -116890,6 +116901,17 @@
         "abstract": "",
         "venue": "Neural Networks",
         "link": "https://doi.org/10.1016/j.neunet.2026.110050",
+        "published": "2026-12-01",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Onset Deconfinement": [
+      {
+        "first_author": "M. Gaździcki",
+        "title": "Baryon fluctuation signatures of the onset of deconfinement",
+        "abstract": "We compare the collision-energy dependence of proton-number fluctuations in two limiting equilibrium regimes: an ideal hadron resonance gas below the onset-of-deconfinement region and an ideal quark-gluon plasma above it. The markedly different limiting-phase results suggest an anomalous, non-monotonic variation of the proton-number cumulant ratios across the onset of deconfinement in heavy-ion collisions at the nucleon-pair centre-of-mass energy s N N ≃ 8 –12 GeV. The transition region itself is not modelled. Consequently, the calculation does not predict the detailed shape, sharpness, or precise position of the extrema within this interval. The effect originates from the change in the properties of the effective degrees of freedom between confined and deconfined matter. The proposed interpretation relates the collision-energy dependence of proton fluctuations to the previously observed anomalies in hadron production, and it yields semi-quantitative predictions for the limiting phases without introducing parameters adjusted to the fluctuation data.",
+        "venue": "Nuclear Physics B",
+        "link": "https://doi.org/10.1016/j.nuclphysb.2026.117763",
         "published": "2026-12-01",
         "is_arxiv": false
       }
@@ -117589,6 +117611,17 @@
         "abstract": "We investigate the projective and resurgent structure of a spin hydrodynamic attractor in Bjorken expansion. We show that the nonlinear spin solution family is determined by the projective classes of the two dimensional linear solution space, with the attractor and repellor corresponding to two distinguished projective directions and the linear modes ratio generating the full one-parameter transseries tower. Using the projective transseries structure, we show analytically that the data of repellor are encoded in the Borel-Stokes structure of the attractor expansion. These results provide an explicit analytic realization of resurgence relations that are often extracted through high order expansions and numerical Borel analysis, and yield a unified description of the attractor, the repellor, and their Borel-Stokes connection in minimal causal spin hydrodynamics.",
         "venue": "Physical Review D",
         "link": "https://doi.org/10.1103/q4lg-1jnj",
+        "published": "2026-12-01",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Triple Star": [
+      {
+        "first_author": "T. Borkovits",
+        "title": "Eight new triply eclipsing triple star systems",
+        "abstract": "Aims. We have identified numerous triply eclipsing hierarchical triple star systems from observations made with the space telescope TESS. We can potentially determine the dynamical and astrophysical parameters with high precision for many of these systems, in some cases even without the use of radial velocity data. We report here the comprehensive study of eight new triply eclipsing triple star systems taken from this larger sample: TICs 77177148, 220456364, 232874003, 306690194, 343763382, 358795247, 379084660, and 385933895. Methods. In addition to the photometric data from the TESS observations, we obtained supplementary ground-based photometric measurements and radial velocity measurements for some of the systems. The eclipse-timing variation curves extracted from the TESS data and from the ground-based follow-up data, the photometric light curves, radial velocity data, and the spectral energy distribution are combined in a complex photodynamical analysis to yield the stellar and orbital parameters for all of the investigated systems. Results. The outer periods are in the range of 63–294 days, including the currently sixth tightest known triple system, TIC 385933895 with an outer to inner period ratio of 9.82. We find that all of the triples are nearly coplanar, with mutual inclination angles of ≲2.5°. Despite this flatness, we still detect eclipse depth variations in TIC 220456364 that are induced by orbital plane precession. Moreover, we find that TIC 358795247 is likely a (2+1)+1-type hierarchical quadruple system. Finally, we make some statistical assessments of a number of the orbital elements, stellar parameters, and distances of these systems.",
+        "venue": "Astronomy and Astrophysics",
+        "link": "https://doi.org/10.1051/0004-6361/202662981",
         "published": "2026-12-01",
         "is_arxiv": false
       }
@@ -118879,205 +118912,6 @@
         "link": "https://openalex.org/W3113967163",
         "published": "2020-01-01",
         "is_arxiv": false
-      }
-    ],
-    "Topic: All-Magnonic Neuron": [
-      {
-        "first_author": "David Breitbach",
-        "title": "An all-magnonic neuron with tunable fading memory",
-        "abstract": "Magnonics offers nanometer-scale wave propagation and strong nonlinearities, making it attractive for neuromorphic applications such as artificial neurons. Yet, magnonic elements with interconnections solely within the magnonic system remain challenging, preventing the realization of interconnected magnonic neurons to date. Here, we experimentally demonstrate an all-magnonic neuron that reacts to magnon inputs with thresholded, amplified magnon firing and subsequent self-reset, enabling all-magnonic operation and cascading. Our approach is based on micro-antenna excitation on an ultralow damping garnet with perpendicular magnetic anisotropy, where we exploit the positive magnon frequency shift to realize nonlinear activation. Using Brillouin light scattering spectroscopy, we uncover a transient neuron response with tunable fading memory: A 25% change in pump power results in a three-order-of-magnitude tuning in memory time, which we harness, demonstrating temporal integration of up to 50 magnon pulses. Last, we realize neuron triggering in a cascade of three neurons, highlighting its potential for connected magnonic circuits.",
-        "venue": "Science Advances",
-        "link": "https://doi.org/10.1126/sciadv.aeg1429",
-        "published": "2026-11-20",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Pdes Low-Dimensional Distribution-Learning": [
-      {
-        "first_author": "You Yang",
-        "title": "Adaptive-distribution randomized neural networks for PDEs: A low-dimensional distribution-learning framework",
-        "abstract": "",
-        "venue": "Journal of Computational Physics",
-        "link": "https://doi.org/10.1016/j.jcp.2026.115603",
-        "published": "2026-11-20",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Heavy-Ion Collisions": [
-      {
-        "first_author": "Luciano M. Abreu",
-        "title": "Probing the G (3900) state in heavy-ion collisions",
-        "abstract": "We investigate the interactions of the recently confirmed exotic hadron G (3900) —with quantum numbers J P C = 1 − − —with the hadronic medium composed of light mesons produced in heavy-ion collisions. Using an effective Lagrangian approach, we compute both vacuum and thermally averaged cross sections for processes such as G (3900) + π → D (*) + D ¯ (*) and their inverse reactions. Following recent proposals, the G (3900) is interpreted as a P -wave D D ¯ * / D * D ¯ molecular state. The resulting thermally averaged cross sections are employed in a rate equation to determine the time evolution of the G (3900) multiplicity, with initial conditions provided by statistical and coalescence hadronization models. We find that the large decay width of the G (3900) leads to a strong suppression of its abundance during the hadronic phase. Although decay is the dominant depletion mechanism, the full kinetic evolution shows that regeneration through inverse reactions becomes relevant at intermediate and late times, making the final yield different from that obtained from a decay-only treatment. The final G (3900) multiplicity is considerably smaller than that of the Z c (3900), under the assumptions adopted here.",
-        "venue": "Physical Review D",
-        "link": "https://doi.org/10.1103/nxdr-1l99",
-        "published": "2026-11-20",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Yan-ru Bao",
-        "title": "Impact on Final-State Bulk Observables in Heavy-Ion Collisions from an Extended MC Glauber Model of Quantum Rotors",
-        "abstract": "Nuclear structure is closely connected to anisotropic flow in central heavy-ion collisions (HICs), so flow observables provide important probes for constraining nuclear deformation. Conventional Monte Carlo (MC) models typically describe deformed nuclei as classical rotors with definite orientations, whereas the ground states of even--even nuclei with $J=0$ are rotationally invariant. Motivated by the importance of rotational symmetry restoration, we systematically investigate symmetric collisions involving the representative even--even nuclei $^{20}\\mathrm{Ne}$, $^{28}\\mathrm{Si}$, $^{96}\\mathrm{Ru}$, and $^{238}\\mathrm{U}$ using an extended MC Glauber model that incorporates quantum superposition of nuclear orientations. In the final state, the quantum treatment suppresses elliptic flow $v_2\\{2\\}$, with the strongest effect observed in ultra-central Ne+Ne collisions. Quantum superposition further induces system-dependent changes in normalized symmetric cumulants and shifts the Pearson correlation between $v_2^2$ and $[p_T]$ toward the corresponding near-spherical reference values. Moreover, the quantum treatment modifies cross-system flow ratios and the U+U/Au+Au covariance ratio used experimentally to constrain nuclear deformation parameters. Our results suggest that the quantum-rotor treatment may affect the interpretation of nuclear structure information inffered from heavy-ion collision final-state observables.",
-        "venue": "arXiv",
-        "link": "https://doi.org/10.48550/arxiv.2611.02507",
-        "published": "2026-11-02",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "Neelkamal Mallick",
-        "title": "Improved nonflow control for multiparticle correlators and system-size-dependent evolution from OO to Pb--Pb collisions at the LHC",
-        "abstract": "Multiparticle correlations of event-plane angles, known as symmetry plane correlators (SPCs), and correlations of anisotropic flow amplitudes of different harmonics, known as symmetric cumulants (SCs), help constrain the initial conditions and the transport properties of the system formed in heavy-ion collisions. Such multiparticle correlations are robust against nonflow biases in heavy-ion collisions; however, in small systems the nonflow contribution is sizeable and can distort SPCs and SCs at low multiplicity, mimicking a flow-like signal. Evidence of nuclear-geometry-induced collectivity in light-ion collisions, such as OO and Ne--Ne, has been established at the LHC. Measurements of SPCs and SCs in these systems, and their comparison to heavy-ion collisions, can therefore clarify the system-size dependence of these correlations and the strength of nonlinear mode coupling. In this work, an improved nonflow subtraction framework based on multiplicity reweighting ($\\czero$) and $v_1$-estimator-based ($\\cone$) scaling is validated for selected SPCs and SCs using a controlled toy model and the \\textsc{Pythia~8~Angantyr} model, where collective flow is absent by construction. We find that $\\cone$ provides the more reliable nonflow control and apply it to predict the SPCs and normalized SCs in OO collisions at $\\sqrt{s_{\\rm NN}}=5.36$~TeV with the \\textsc{ampt} string-melting model. The results are compared with published Pb--Pb measurements from ALICE and from \\textsc{ampt} as a function of midrapidity charged-particle multiplicity $\\langle N_{\\rm ch}\\rangle(|η|<0.5)$, placing light- and heavy-ion systems on a common system-size axis.",
-        "venue": "arXiv",
-        "link": "https://doi.org/10.48550/arxiv.2610.36922",
-        "published": "2026-10-27",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "Ralf Rapp",
-        "title": "Quarkonia in Medium and Transport in Heavy-Ion Collisions",
-        "abstract": "The transport and spectral properties of heavy quarkonia in hot QCD matter are a central ingredient to describe their observables in high-energy heavy-ion collisions. We review recent activity in evaluating these properties, including a nonperturbative quantum many-body approach where the basic two-body interaction kernel is constrained by quantities that can be computed with good precision in thermal lattice QCD. We then give a brief overview of quarkonium transport approaches to heavy-ion collisions. Focusing on the semiclassical approach we discuss the current interpretation of charmonium and bottomonium observables at RHIC and the LHC, including excitation functions that started with 𝐽/𝜓 and 𝜓′ data from the heavy-ion program at the SPS.",
-        "venue": "",
-        "link": "https://doi.org/10.22323/1.465.0114",
-        "published": "2025-02-07",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "D. Kincses",
-        "title": "Lévy walk of pions in heavy-ion collisions",
-        "abstract": "Abstract The process of Lévy walk, i.e., movement patterns described by heavy-tailed random walks, plays a role in various phenomena, from chemical and microbiological systems through marine predators to climate change. Recent experiments have suggested that this phenomenon also appears in heavy-ion collisions. However, the theoretical interpretation supporting such findings is still debated. In high-energy collisions of heavy nuclei, the strongly interacting Quark Gluon Plasma is created, which, similarly to the early Universe, undergoes a rapid expansion and transition back to hadronic matter. In the subsequent expanding hadron gas, particles interact until kinetic freeze-out, when their momenta stop changing, and they freely transition toward the detectors. Measuring spatial freeze-out distributions is a crucial tool in understanding the dynamics of the created matter and the interactions among its constituents. In this paper, we introduce a three-dimensional analysis of the spatial freeze-out distribution of pions (the most abundant particles in such collisions). Utilising Monte-Carlo simulations of high-energy collisions, we show that the chain of processes ending in a final state pion has a step length distribution leading to Lévy-stable distributions. Subsequently, we show that simulated pion freeze-out distributions indeed exhibit heavy tails and can be described by a three-dimensional elliptically contoured symmetric Lévy-stable distribution.",
-        "venue": "Communications Physics",
-        "link": "https://doi.org/10.1038/s42005-025-01973-x",
-        "published": "2025-02-05",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "O. Vitiuk",
-        "title": "Nonequilibrium Phenomenology of Identified Particle Spectra in Heavy-Ion Collisions at LHC Energies",
-        "abstract": "This is the first public version of ThermalBlastMC. ThermalBlastMC is a Monte Carlo event generator for thermal particle production from an expanding relativistic medium, based on the blast-wave model and the Cooper-Frye freeze-out prescription. The generator is designed for event-by-event simulations of hadron emission in relativistic heavy-ion collisions and supports fully differential particle sampling in phase space. The underlying physics model follows a boost-invariant, cylindrically symmetric freeze-out hypersurface with collective flow and allows for quantum statistics through Fermi-Dirac and Bose-Einstein distribution functions. Particles are generated by sampling both the space-time coordinates of the freeze-out surface and the particle momenta in a way that exactly reproduces the Cooper-Frye formula. A detailed description of the blast-wave model, assumptions, and formalism can be found in arXiv:2409.09019. If you are using the ThermalBlastMC, please cite this paper as well as the corresponding software DOI.",
-        "venue": "arXiv (Cornell University)",
-        "link": "https://doi.org/10.48550/arxiv.2409.09019",
-        "published": "2024-09-13",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "L. Cunqueiro",
-        "title": "Isolating perturbative QCD splittings in heavy-ion collisions",
-        "abstract": "We define a new strategy to scan jet substructure in heavy-ion collisions. The scope is multifold: (i) test the dominance of vacuum jet dynamics at early times, (ii) capture the transition from coherent to incoherent jet energy loss, and (iii) study elastic scatterings in the medium, which are either hard and perturbative or soft and responsible for jet thermalization. To achieve that, we analyze the angular distribution of the hardest splitting, <a:math xmlns:a=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><a:msub><a:mi>θ</a:mi><a:mrow><a:mi>hard</a:mi></a:mrow></a:msub></a:math>, above a transverse momentum scale, <c:math xmlns:c=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><c:mrow><c:msubsup><c:mrow><c:mi>k</c:mi></c:mrow><c:mrow><c:mi>t</c:mi></c:mrow><c:mrow><c:mi>min</c:mi></c:mrow></c:msubsup></c:mrow></c:math>, in high-<e:math xmlns:e=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><e:msub><e:mi>p</e:mi><e:mi>t</e:mi></e:msub></e:math> jets. Sufficiently high values of <g:math xmlns:g=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><g:msubsup><g:mi>k</g:mi><g:mi>t</g:mi><g:mi>min</g:mi></g:msubsup></g:math> target the regime in which the observable is uniquely determined by vacuumlike splittings and energy loss, leaving the jet substructure unmodified compared to proton-proton collisions. Decreasing <i:math xmlns:i=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><i:msubsup><i:mi>k</i:mi><i:mi>t</i:mi><i:mi>min</i:mi></i:msubsup></i:math> enhances the sensitivity to the relation between energy loss and the intrajet structure and, in particular, to observe signatures of color decoherence at small angles. At wider angles it also becomes sensitive to hard elastic scatterings with the medium and, therefore, the perturbative regime of medium response. Choosing <k:math xmlns:k=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><k:msubsup><k:mi>k</k:mi><k:mi>t</k:mi><k:mi>min</k:mi></k:msubsup><k:mo>≈</k:mo><k:mn>0</k:mn></k:math> leads to order one effects of nonperturbative origin such as hadronization and, potentially, soft scatterings responsible for jet thermalization. We perform a comprehensive analysis of this observable with three state-of-the-art jet-quenching Monte Carlo event generators. Our study paves the way for defining jet observables in heavy-ion collisions dominated by perturbative QCD and thus calculable from first principles. Published by the American Physical Society 2024",
-        "venue": "Physical review. D/Physical review. D.",
-        "link": "https://doi.org/10.1103/physrevd.110.014015",
-        "published": "2024-07-10",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Ze-Fang Jiang",
-        "title": "External-magnetic-field-induced paramagnetic squeezing effect in heavy-ion collisions at energies available at the CERN Large Hadron Collider",
-        "abstract": "In noncentral heavy-ion collisions, the quark-gluon plasma (QGP) encounters the most intense magnetic field ever produced in nature, with a strength of approximately $\\ensuremath{\\sim}{10}^{19\\ensuremath{-}20}$ gauss. Recent lattice QCD calculations reveal that the QGP exhibits paramagnetic properties at high temperatures. When an external strong magnetic field is applied, it generates an anisotropic squeezing force density that competes with pressure gradients resulting from the purely QGP geometric expansion. In this study, we employ ($3+1$)-dimensional ideal hydrodynamics simulations to estimate the paramagnetic squeezing effect of this force density on the anisotropic expansion of QGP in noncentral $\\mathrm{Pb}+\\mathrm{Pb}$ collisions at the Large Hadron Collider. We consider both up-to-date magnetic susceptibility and various magnetic field profiles in this work. We find that the impact of rapidly decaying magnetic fields is insignificant, while enduring magnetic fields produce a strong force density that diminishes the momentum anisotropy of the QGP by up to 10% at the intial stage, leaving a visible imprint on the elliptic flow ${v}_{2}$ of final charged particles. Our results provide insights into the interplay between magnetic fields and the dynamics of QGP expansion in noncentral heavy-ion collisions.",
-        "venue": "Physical review. C",
-        "link": "https://doi.org/10.1103/physrevc.110.014902",
-        "published": "2024-07-03",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Benjamin Audurier",
-        "title": "Heavy-ion physics at the LHC",
-        "abstract": "Heavy-ion collisions have been part of the programme of the LHC since its conception. The main nucleus–nucleus system is 20882+Pb+20882+Pb. During the Runs 1 and 2, the LHC provided Pb+Pb collisions with centre-of-mass energy per nucleon pair √sNN=2.76 and 5.02 TeV, Xe+Xe with √sNN=5.44 TeV, and p+Pb with √sNN=5.02 and 8.16 TeV. The LHC performance with heavy-ion beams is described in Ref. 1. The ALICE detector was conceived to be dedicated to the study of heavy-ion collisions. The ATLAS and CMS experiments participated in the programme since the very beginning, and the LHCb experiment participated since the end of Run 1. Figure 1 shows event displays of Pb+Pb collisions from the four experiments.",
-        "venue": "WORLD SCIENTIFIC eBooks",
-        "link": "https://doi.org/10.1142/9789811280184_0005",
-        "published": "2023-09-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Jiaxuan. Luo",
-        "title": "The effect of initial nuclear deformation on dielectron photoproduction in hadronic heavy-ion collisions",
-        "abstract": "Significant excesses of $e^+e^-$ pair production at very low transverse momentum ($p_T &lt;$ 0.15 GeV/c) were observed by the STAR collaboration in hadronic heavy-ion collisions. Such enhancement is assumed to be a sign of photon-photon production in heavy-ion collisions with hadronic overlap, based on comparisons with model calculations for spherical Au + Au collisions. However, there is a lack of calculations for $e^+e^-$ pair production from coherent photon-photon interactions in hadronic U + U collisions, due to the deformity of Uranium nuclei. In this article, we present calculations for $e^+e^-$ pair photoproduction at $\\sqrt{s_{NN}}$ = 193 GeV in both spherical and deformed U + U collisions within STAR detector acceptance using the equivalent photon approximation (EPA). We conduct event-by-event analysis to investigate the effects of initial nuclear deformation on pair production. Our numerical results show good agreement with experimental data for the 40%--60% and 60%--80% centrality classes in U + U collisions, and the differences between spherical and deformed configurations are approximately 3\\%. We also calculate the yields of the photoproduced $e^+e^-$ pair in hadronic deformed Ru + Ru and Zr + Zr collisions at $\\sqrt{s_{NN}}$ = 200 GeV. The results reveal that the ratios of the yields of Ru to Zr exhibit very small differences ($&lt;$ 1%) between spherical and deformed cases.",
-        "venue": "arXiv (Cornell University)",
-        "link": "https://doi.org/10.48550/arxiv.2308.03070",
-        "published": "2023-08-06",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "A. Abdulsalam",
-        "title": "Dissociation rates and recombination likelihood of bottomonium states in heavy-ion collisions at sNN=5.02 TeV",
-        "abstract": "In the medium of relativistic heavy-ion collisions, dissociation of the quarkonium and its survival have been studied to understand the properties of Quark Gluon Plasma (QGP). The coupled rates of dissociation and recombination reactions in QGP are commonly solved with the Boltzmann transport equation in which the formation and dissociation reactions compete with each other. Since the dissociation of newly formed bound-states is not accounted in the Boltzmann equation, a framework of decoupled rates is developed to assess the combined effect of gluon-induced dissociation and recombination (though it is small for [Formula: see text]) together with color screening on bottomonium production in heavy-ion collisions at center of mass energy [Formula: see text][Formula: see text]TeV. To calculate the recombination rates, we have employed an effective method of Bateman solution which ensures the correlated effect between the recombination and the dissociation of the newly combined bottomonium in the QGP medium. The modifications of bottomonium have been estimated in an inflating QGP with the constraints matching with the dynamics of [Formula: see text] collision events at LHC.",
-        "venue": "International Journal of Modern Physics A",
-        "link": "https://doi.org/10.1142/s0217751x2350104x",
-        "published": "2023-07-21",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "M. Kozhevnikova",
-        "title": "Light-Nuclei Production in Heavy-Ion Collisions at sNN = 6.4 – 19.6 GeV in THESEUS Generator Based on Three-Fluid Dynamics",
-        "abstract": "Light-nuclei production in relativistic heavy-ion collisions is simulated within an updated Three-fluid Hydrodynamics-based Event Simulator Extended by UrQMD (Ultra-relativistic Quantum Molecular Dynamics) final State interactions (THESEUS). The simulations are performed in the collision energy range of sNN= 6.4–19.6 GeV. The light-nuclei are produced within the thermodynamical approach on an equal basis with hadrons. Since the light nuclei do not participate in the UrQMD evolution, the only additional parameter related to the light nuclei, i.e., the energy density of late freeze-out, is used for the imitation of the afterburner stage of the collision. The updated THESEUS provides a reasonable reproduction of data on bulk observables of the light nuclei, especially their functional dependence on the collision energy and light-nucleus mass. Various ratios, d/p, t/p, t/d, and N(t)×N(p)/N2(d), are also considered. Imperfect reproduction of the light-nuclei data leaves room for medium effects in produced light nuclei.",
-        "venue": "Particles",
-        "link": "https://doi.org/10.3390/particles6010024",
-        "published": "2023-03-16",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "P. Parfenov",
-        "title": "Model Study of the Energy Dependence of Anisotropic Flow in Heavy-Ion Collisions at sNN = 2–4.5 GeV",
-        "abstract": "The anisotropic flow is one of the important observables sensitive to the equation of state (EOS) and transport properties of the strongly interacting matter created in relativistic heavy-ion collisions. In this work, we report a detailed multi-differential study of the directed (v1), elliptic (v2), triangular (v3), and quadrangular (v4) flow coefficients of protons in relativistic heavy-ion collisions at sNN = 2.2–4.5 GeV using several hadronic transport models. Recent published results for Au + Au collisions at sNN = 2.4 GeV from HADES experiment and at sNN = 3.0 GeV from the STAR experiment have been used for comparison. The study motivates further experimental investigations of the anisotropic collective flow of protons and neutrons in a high baryon density region.",
-        "venue": "Particles",
-        "link": "https://doi.org/10.3390/particles5040040",
-        "published": "2022-12-09",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "L. C. Bland",
-        "title": "Evidence for a QCD accelerator in relativistic heavy-ion collisions",
-        "abstract": "We report measurements of forward jets produced in $\\mathrm{Cu}+\\mathrm{Au}$ collisions at $\\sqrt{{s}_{NN}}=200$ GeV at the Relativistic Heavy Ion Collider. The jet-energy distributions extend to energies much larger than expected by Feynman scaling. This constitutes the first clear evidence for Feynman-scaling violations in heavy-ion collisions. Such high-energy particle production has been in models via QCD string interactions, but so far is untested by experiment. One such model calls this a hadronic accelerator. Studies with a particular heavy-ion event generator (hijing) show that photons and mesons exhibit such very high-energy production in a heavy-ion collision, so a QCD accelerator appropriately captures the physics associated with such QCD string interactions. All models other than hijing used for hadronic interactions in the study of extensive air showers from cosmic rays either do not include these QCD string interactions or have smaller effects from the QCD accelerator.",
-        "venue": "Physical review. C",
-        "link": "https://doi.org/10.1103/physrevc.106.034902",
-        "published": "2022-09-06",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Shen Chun",
-        "title": "Dynamic modeling for heavy-ion collisions",
-        "abstract": "Recent theory progress in (3+1)D dynamical descriptions of relativistic nuclear collisions at finite baryon density are reviewed. Heavy-ion collisions at different collision energies produce strongly coupled nuclear matter to probe the phase structure of Quantum Chromodynamics (QCD). Dynamical frameworks serve as a quantitative tool to study properties of hot QCD matter and map collisions to the QCD phase diagram. Outstanding challenges are highlighted when confronting theoretical models with the current and forthcoming experimental measurements from the RHIC beam energy scan program.",
-        "venue": "SHILAP Revista de lepidopterología",
-        "link": "https://doi.org/10.1051/epjconf/202225902001",
-        "published": "2022-01-01",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "V. Riabov",
-        "title": "Short-Lived Resonances as Probes of the Medium Produced in Heavy-Ion Collisions",
-        "abstract": "Hadronic resonances play an important role in the study of the physics of heavy-ion collisions. In these proceedings, we discuss how the resonances can probe the reaction dynamics, the strangeness production and the properties of the hadronic phase in heavy-ion collisions at center-of-mass energies of sNN = 4–11 GeV. The resonance properties predicted by the general-purpose event generators are found to be very sensitive to the properties and space-time evolution of the medium produced in heavy-ion collisions.",
-        "venue": "Particles",
-        "link": "https://doi.org/10.3390/particles4010001",
-        "published": "2020-12-25",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Jun Xu",
-        "title": "Elliptic flow splittings between particles and their antiparticles in relativistic heavy-ion collisions",
-        "abstract": "<p indent=\"0mm\">Relativistic heavy-ion collisions are an important experimental way of studying the new state of matter as well as the phase diagram of the quantum chromodynamics (QCD) under extremely high temperatures and high densities. The elliptic flow is an important experimental observable in relativistic heavy-ion collisions. In recent years, the beam-energy scan program has been carried out on the relativistic heavy-ion collider at Brookhaven National Laboratory in USA, where phenomena different from those in heavy-ion collisions at extremely high energies, such as the elliptic flow splittings between particles and their antiparticles, are observed. Based on an extended multiphase transport model, this phenomenon can be explained through different mean-field potentials for particles and their antiparticles. In the almond-shaped medium produced in these collisions, particles affected by the repulsive potential are more likely to leave the system, while those affected by the attractive potential are more likely to be trapped in the system, enhancing and reducing their respective elliptic flow. The partonic mean-field potentials are extracted from an extended 3-flavor Nambu-Jona-Lasinio (NJL) model. Quarks are affected by more repulsive potentials compared with their antiquarks as a result of the vector-isoscalar coupling, while <italic>d</italic> quarks are affected by a more repulsive potential compared with <italic>u</italic> quarks as a result of the vector-isovector coupling, in the baryon-rich and <italic>d</italic>-quark-rich medium. The hadronic mean-field potentials are also incorporated through the relativistc mean-field model for baryons and antibaryons, and through the chiral effective field theory for kaons and antikaons as well as for <italic>π</italic><sup><italic>+</italic></sup> and <italic>π</italic><sup><italic>−</italic></sup>. In the baryon-rich and neutron-rich medium, antinucleons, antikaons, and <italic>π</italic><sup><italic>+</italic></sup><italic> </italic>are affected by more attractive potentials than nucleons, kaons, and <italic>π</italic><sup><italic>−</italic></sup>, respectively. It is found that a strong vector-isoscalar and vector-isovector coupling are needed to reproduce the elliptic flow splittings between nucleons and antinucleons, kaons and antikaons, as well as <italic>π</italic><sup><italic>+</italic></sup> and <italic>π</italic><sup><italic>−</italic></sup>, as observed experimentally by the STAR Collaboration. On the other hand, the NJL model can be used to study the spontaneous chiral symmetry breaking and the phase diagram of the chiral phase transition. In order to describe both the chiral and deconfinement phase transition, one needs to extend the NJL model by incorporating the Polyakov-loop contribution (pNJL). Although the temperature of the crtical point for the chiral phase transition is higher in the pNJL model, it is found that the position or the behavior of the critical point is sensitive to the strength of the vector-isoscalar and the vector-isovector couplings in both the NJL and the pNJL model. In addition, the equation of state of baryon-rich and <italic>d</italic>-quark-rich quark matter is sensitive to these couplings as well. With these couplings constrainted by the elliptic flow splittings between particles and their antiparticles, information of the quark matter equation of state as well as the QCD phase diagram at finite baryon and isospin chemical potentials can be thus extracted. The study shows that the QCD critical point may be at very low temperatures or does not even exist, while the strong vector-isoscalar and vector-isovector couplings favor a stiff equation of state of quark matter at high net-baryon and isovector densities. In future studies, the transport framework can be further extended to incorporate the Polyakov-loop contribution.",
-        "venue": "Chinese Science Bulletin (Chinese Version)",
-        "link": "https://doi.org/10.1360/tb-2019-0543",
-        "published": "2020-02-20",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Clinical Histological Transcriptomic": [
-      {
-        "first_author": "Siting Wei",
-        "title": "Clinical, histological, and transcriptomic clustering capture distinct clinically relevant aspects of carotid atherosclerosis",
-        "abstract": "AIMS: Patients with carotid atherosclerosis exhibit substantial heterogeneity in clinical presentation, plaque characteristics, and future cardiovascular risk, which do not always align. Clinical variables, plaque morphology, and molecular profiles are all used for patient stratification, yet it remains unclear which aspects of disease these data types capture and how they relate to clinically relevant outcomes. We therefore aimed to determine how clustering based on clinical, histological, and transcriptomic data relates to current cerebrovascular symptoms, plaque biology, and future cardiovascular risk. METHODS AND RESULTS: We analysed 1075 patients undergoing carotid endarterectomy with matched clinical, histological, and transcriptomic data. Unsupervised clustering was applied separately to each data modality, and resulting clusters were evaluated for overlap and association with current symptom status and 3-year major adverse cardiovascular events (MACE). Clusters derived from different modalities showed limited overlap, but distinct associations with clinical outcomes. Clinical clusters were most strongly associated with 3-year MACE, whereas histological and transcriptomic clusters were more closely related to current cerebrovascular symptoms. Transcriptomic clusters further delineated molecular pathways and plaque biology. Integration of modalities provided modest improvement in outcome stratification, indicating that these data types capture complementary rather than redundant information. CONCLUSION: Clinical, histological, and transcriptomic data capture distinct but complementary aspects of carotid atherosclerosis, reflecting systemic cardiovascular risk, local plaque phenotype, and underlying biology, with differing relevance to current cerebrovascular symptoms and future cardiovascular risk. The choice of data modality should therefore be guided by the intended clinical or biological question, rather than assuming a single approach can capture the full disease spectrum.",
-        "venue": "Cardiovascular Research",
-        "link": "https://doi.org/10.1093/cvr/cvag226",
-        "published": "2026-11-20",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Holographic Gradients": [
-      {
-        "first_author": "Kerem Ekec",
-        "title": "Single-shot holographic gradients for training wavefronts through disorder",
-        "abstract": "Training optical systems in situ needs the gradient of their loss, yet a camera records only intensity and the medium is never exactly known. We show that one off-axis hologram gives this gradient, an approach we call holographic gradients. Light passes through the medium only forward; the hologram measures the error, and a compact adjoint, fitted to ten probes, is refreshed in seconds during training. Each step costs one modulated pattern. Through a thin diffuser, it focuses light and forms images as well as a measured transmission matrix, without its thousands of patterns. Under controlled drift, refreshing the adjoint recovers a grating to 17.6 dB, against 9.1 dB for a frozen model and 19.5 dB without drift, and training succeeds through a thick diffuser. Trained offline, the reference beam becomes a computing layer that plays a video game. Holographic gradients let optical systems learn while they operate, from imaging through dynamic media to self-correcting processors.",
-        "venue": "arXiv",
-        "link": "https://doi.org/10.48550/arxiv.2611.27439",
-        "published": "2026-11-20",
-        "is_arxiv": true
       }
     ],
     "Topic: Charged Neutral": [
@@ -121019,6 +120853,205 @@
         "venue": "arXiv",
         "link": "https://arxiv.org/abs/2612.08109v2",
         "published": "2026-11-23T09:39:14Z",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: All-Magnonic Neuron": [
+      {
+        "first_author": "David Breitbach",
+        "title": "An all-magnonic neuron with tunable fading memory",
+        "abstract": "Magnonics offers nanometer-scale wave propagation and strong nonlinearities, making it attractive for neuromorphic applications such as artificial neurons. Yet, magnonic elements with interconnections solely within the magnonic system remain challenging, preventing the realization of interconnected magnonic neurons to date. Here, we experimentally demonstrate an all-magnonic neuron that reacts to magnon inputs with thresholded, amplified magnon firing and subsequent self-reset, enabling all-magnonic operation and cascading. Our approach is based on micro-antenna excitation on an ultralow damping garnet with perpendicular magnetic anisotropy, where we exploit the positive magnon frequency shift to realize nonlinear activation. Using Brillouin light scattering spectroscopy, we uncover a transient neuron response with tunable fading memory: A 25% change in pump power results in a three-order-of-magnitude tuning in memory time, which we harness, demonstrating temporal integration of up to 50 magnon pulses. Last, we realize neuron triggering in a cascade of three neurons, highlighting its potential for connected magnonic circuits.",
+        "venue": "Science Advances",
+        "link": "https://doi.org/10.1126/sciadv.aeg1429",
+        "published": "2026-11-20",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Pdes Low-Dimensional Distribution-Learning": [
+      {
+        "first_author": "You Yang",
+        "title": "Adaptive-distribution randomized neural networks for PDEs: A low-dimensional distribution-learning framework",
+        "abstract": "",
+        "venue": "Journal of Computational Physics",
+        "link": "https://doi.org/10.1016/j.jcp.2026.115603",
+        "published": "2026-11-20",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Heavy-Ion Collisions": [
+      {
+        "first_author": "Luciano M. Abreu",
+        "title": "Probing the G (3900) state in heavy-ion collisions",
+        "abstract": "We investigate the interactions of the recently confirmed exotic hadron G (3900) —with quantum numbers J P C = 1 − − —with the hadronic medium composed of light mesons produced in heavy-ion collisions. Using an effective Lagrangian approach, we compute both vacuum and thermally averaged cross sections for processes such as G (3900) + π → D (*) + D ¯ (*) and their inverse reactions. Following recent proposals, the G (3900) is interpreted as a P -wave D D ¯ * / D * D ¯ molecular state. The resulting thermally averaged cross sections are employed in a rate equation to determine the time evolution of the G (3900) multiplicity, with initial conditions provided by statistical and coalescence hadronization models. We find that the large decay width of the G (3900) leads to a strong suppression of its abundance during the hadronic phase. Although decay is the dominant depletion mechanism, the full kinetic evolution shows that regeneration through inverse reactions becomes relevant at intermediate and late times, making the final yield different from that obtained from a decay-only treatment. The final G (3900) multiplicity is considerably smaller than that of the Z c (3900), under the assumptions adopted here.",
+        "venue": "Physical Review D",
+        "link": "https://doi.org/10.1103/nxdr-1l99",
+        "published": "2026-11-20",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Yan-ru Bao",
+        "title": "Impact on Final-State Bulk Observables in Heavy-Ion Collisions from an Extended MC Glauber Model of Quantum Rotors",
+        "abstract": "Nuclear structure is closely connected to anisotropic flow in central heavy-ion collisions (HICs), so flow observables provide important probes for constraining nuclear deformation. Conventional Monte Carlo (MC) models typically describe deformed nuclei as classical rotors with definite orientations, whereas the ground states of even--even nuclei with $J=0$ are rotationally invariant. Motivated by the importance of rotational symmetry restoration, we systematically investigate symmetric collisions involving the representative even--even nuclei $^{20}\\mathrm{Ne}$, $^{28}\\mathrm{Si}$, $^{96}\\mathrm{Ru}$, and $^{238}\\mathrm{U}$ using an extended MC Glauber model that incorporates quantum superposition of nuclear orientations. In the final state, the quantum treatment suppresses elliptic flow $v_2\\{2\\}$, with the strongest effect observed in ultra-central Ne+Ne collisions. Quantum superposition further induces system-dependent changes in normalized symmetric cumulants and shifts the Pearson correlation between $v_2^2$ and $[p_T]$ toward the corresponding near-spherical reference values. Moreover, the quantum treatment modifies cross-system flow ratios and the U+U/Au+Au covariance ratio used experimentally to constrain nuclear deformation parameters. Our results suggest that the quantum-rotor treatment may affect the interpretation of nuclear structure information inffered from heavy-ion collision final-state observables.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.02507",
+        "published": "2026-11-02",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Neelkamal Mallick",
+        "title": "Improved nonflow control for multiparticle correlators and system-size-dependent evolution from OO to Pb--Pb collisions at the LHC",
+        "abstract": "Multiparticle correlations of event-plane angles, known as symmetry plane correlators (SPCs), and correlations of anisotropic flow amplitudes of different harmonics, known as symmetric cumulants (SCs), help constrain the initial conditions and the transport properties of the system formed in heavy-ion collisions. Such multiparticle correlations are robust against nonflow biases in heavy-ion collisions; however, in small systems the nonflow contribution is sizeable and can distort SPCs and SCs at low multiplicity, mimicking a flow-like signal. Evidence of nuclear-geometry-induced collectivity in light-ion collisions, such as OO and Ne--Ne, has been established at the LHC. Measurements of SPCs and SCs in these systems, and their comparison to heavy-ion collisions, can therefore clarify the system-size dependence of these correlations and the strength of nonlinear mode coupling. In this work, an improved nonflow subtraction framework based on multiplicity reweighting ($\\czero$) and $v_1$-estimator-based ($\\cone$) scaling is validated for selected SPCs and SCs using a controlled toy model and the \\textsc{Pythia~8~Angantyr} model, where collective flow is absent by construction. We find that $\\cone$ provides the more reliable nonflow control and apply it to predict the SPCs and normalized SCs in OO collisions at $\\sqrt{s_{\\rm NN}}=5.36$~TeV with the \\textsc{ampt} string-melting model. The results are compared with published Pb--Pb measurements from ALICE and from \\textsc{ampt} as a function of midrapidity charged-particle multiplicity $\\langle N_{\\rm ch}\\rangle(|η|<0.5)$, placing light- and heavy-ion systems on a common system-size axis.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2610.36922",
+        "published": "2026-10-27",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Ralf Rapp",
+        "title": "Quarkonia in Medium and Transport in Heavy-Ion Collisions",
+        "abstract": "The transport and spectral properties of heavy quarkonia in hot QCD matter are a central ingredient to describe their observables in high-energy heavy-ion collisions. We review recent activity in evaluating these properties, including a nonperturbative quantum many-body approach where the basic two-body interaction kernel is constrained by quantities that can be computed with good precision in thermal lattice QCD. We then give a brief overview of quarkonium transport approaches to heavy-ion collisions. Focusing on the semiclassical approach we discuss the current interpretation of charmonium and bottomonium observables at RHIC and the LHC, including excitation functions that started with 𝐽/𝜓 and 𝜓′ data from the heavy-ion program at the SPS.",
+        "venue": "",
+        "link": "https://doi.org/10.22323/1.465.0114",
+        "published": "2025-02-07",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "D. Kincses",
+        "title": "Lévy walk of pions in heavy-ion collisions",
+        "abstract": "Abstract The process of Lévy walk, i.e., movement patterns described by heavy-tailed random walks, plays a role in various phenomena, from chemical and microbiological systems through marine predators to climate change. Recent experiments have suggested that this phenomenon also appears in heavy-ion collisions. However, the theoretical interpretation supporting such findings is still debated. In high-energy collisions of heavy nuclei, the strongly interacting Quark Gluon Plasma is created, which, similarly to the early Universe, undergoes a rapid expansion and transition back to hadronic matter. In the subsequent expanding hadron gas, particles interact until kinetic freeze-out, when their momenta stop changing, and they freely transition toward the detectors. Measuring spatial freeze-out distributions is a crucial tool in understanding the dynamics of the created matter and the interactions among its constituents. In this paper, we introduce a three-dimensional analysis of the spatial freeze-out distribution of pions (the most abundant particles in such collisions). Utilising Monte-Carlo simulations of high-energy collisions, we show that the chain of processes ending in a final state pion has a step length distribution leading to Lévy-stable distributions. Subsequently, we show that simulated pion freeze-out distributions indeed exhibit heavy tails and can be described by a three-dimensional elliptically contoured symmetric Lévy-stable distribution.",
+        "venue": "Communications Physics",
+        "link": "https://doi.org/10.1038/s42005-025-01973-x",
+        "published": "2025-02-05",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "O. Vitiuk",
+        "title": "Nonequilibrium Phenomenology of Identified Particle Spectra in Heavy-Ion Collisions at LHC Energies",
+        "abstract": "This is the first public version of ThermalBlastMC. ThermalBlastMC is a Monte Carlo event generator for thermal particle production from an expanding relativistic medium, based on the blast-wave model and the Cooper-Frye freeze-out prescription. The generator is designed for event-by-event simulations of hadron emission in relativistic heavy-ion collisions and supports fully differential particle sampling in phase space. The underlying physics model follows a boost-invariant, cylindrically symmetric freeze-out hypersurface with collective flow and allows for quantum statistics through Fermi-Dirac and Bose-Einstein distribution functions. Particles are generated by sampling both the space-time coordinates of the freeze-out surface and the particle momenta in a way that exactly reproduces the Cooper-Frye formula. A detailed description of the blast-wave model, assumptions, and formalism can be found in arXiv:2409.09019. If you are using the ThermalBlastMC, please cite this paper as well as the corresponding software DOI.",
+        "venue": "arXiv (Cornell University)",
+        "link": "https://doi.org/10.48550/arxiv.2409.09019",
+        "published": "2024-09-13",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "L. Cunqueiro",
+        "title": "Isolating perturbative QCD splittings in heavy-ion collisions",
+        "abstract": "We define a new strategy to scan jet substructure in heavy-ion collisions. The scope is multifold: (i) test the dominance of vacuum jet dynamics at early times, (ii) capture the transition from coherent to incoherent jet energy loss, and (iii) study elastic scatterings in the medium, which are either hard and perturbative or soft and responsible for jet thermalization. To achieve that, we analyze the angular distribution of the hardest splitting, <a:math xmlns:a=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><a:msub><a:mi>θ</a:mi><a:mrow><a:mi>hard</a:mi></a:mrow></a:msub></a:math>, above a transverse momentum scale, <c:math xmlns:c=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><c:mrow><c:msubsup><c:mrow><c:mi>k</c:mi></c:mrow><c:mrow><c:mi>t</c:mi></c:mrow><c:mrow><c:mi>min</c:mi></c:mrow></c:msubsup></c:mrow></c:math>, in high-<e:math xmlns:e=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><e:msub><e:mi>p</e:mi><e:mi>t</e:mi></e:msub></e:math> jets. Sufficiently high values of <g:math xmlns:g=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><g:msubsup><g:mi>k</g:mi><g:mi>t</g:mi><g:mi>min</g:mi></g:msubsup></g:math> target the regime in which the observable is uniquely determined by vacuumlike splittings and energy loss, leaving the jet substructure unmodified compared to proton-proton collisions. Decreasing <i:math xmlns:i=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><i:msubsup><i:mi>k</i:mi><i:mi>t</i:mi><i:mi>min</i:mi></i:msubsup></i:math> enhances the sensitivity to the relation between energy loss and the intrajet structure and, in particular, to observe signatures of color decoherence at small angles. At wider angles it also becomes sensitive to hard elastic scatterings with the medium and, therefore, the perturbative regime of medium response. Choosing <k:math xmlns:k=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><k:msubsup><k:mi>k</k:mi><k:mi>t</k:mi><k:mi>min</k:mi></k:msubsup><k:mo>≈</k:mo><k:mn>0</k:mn></k:math> leads to order one effects of nonperturbative origin such as hadronization and, potentially, soft scatterings responsible for jet thermalization. We perform a comprehensive analysis of this observable with three state-of-the-art jet-quenching Monte Carlo event generators. Our study paves the way for defining jet observables in heavy-ion collisions dominated by perturbative QCD and thus calculable from first principles. Published by the American Physical Society 2024",
+        "venue": "Physical review. D/Physical review. D.",
+        "link": "https://doi.org/10.1103/physrevd.110.014015",
+        "published": "2024-07-10",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Ze-Fang Jiang",
+        "title": "External-magnetic-field-induced paramagnetic squeezing effect in heavy-ion collisions at energies available at the CERN Large Hadron Collider",
+        "abstract": "In noncentral heavy-ion collisions, the quark-gluon plasma (QGP) encounters the most intense magnetic field ever produced in nature, with a strength of approximately $\\ensuremath{\\sim}{10}^{19\\ensuremath{-}20}$ gauss. Recent lattice QCD calculations reveal that the QGP exhibits paramagnetic properties at high temperatures. When an external strong magnetic field is applied, it generates an anisotropic squeezing force density that competes with pressure gradients resulting from the purely QGP geometric expansion. In this study, we employ ($3+1$)-dimensional ideal hydrodynamics simulations to estimate the paramagnetic squeezing effect of this force density on the anisotropic expansion of QGP in noncentral $\\mathrm{Pb}+\\mathrm{Pb}$ collisions at the Large Hadron Collider. We consider both up-to-date magnetic susceptibility and various magnetic field profiles in this work. We find that the impact of rapidly decaying magnetic fields is insignificant, while enduring magnetic fields produce a strong force density that diminishes the momentum anisotropy of the QGP by up to 10% at the intial stage, leaving a visible imprint on the elliptic flow ${v}_{2}$ of final charged particles. Our results provide insights into the interplay between magnetic fields and the dynamics of QGP expansion in noncentral heavy-ion collisions.",
+        "venue": "Physical review. C",
+        "link": "https://doi.org/10.1103/physrevc.110.014902",
+        "published": "2024-07-03",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Benjamin Audurier",
+        "title": "Heavy-ion physics at the LHC",
+        "abstract": "Heavy-ion collisions have been part of the programme of the LHC since its conception. The main nucleus–nucleus system is 20882+Pb+20882+Pb. During the Runs 1 and 2, the LHC provided Pb+Pb collisions with centre-of-mass energy per nucleon pair √sNN=2.76 and 5.02 TeV, Xe+Xe with √sNN=5.44 TeV, and p+Pb with √sNN=5.02 and 8.16 TeV. The LHC performance with heavy-ion beams is described in Ref. 1. The ALICE detector was conceived to be dedicated to the study of heavy-ion collisions. The ATLAS and CMS experiments participated in the programme since the very beginning, and the LHCb experiment participated since the end of Run 1. Figure 1 shows event displays of Pb+Pb collisions from the four experiments.",
+        "venue": "WORLD SCIENTIFIC eBooks",
+        "link": "https://doi.org/10.1142/9789811280184_0005",
+        "published": "2023-09-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Jiaxuan. Luo",
+        "title": "The effect of initial nuclear deformation on dielectron photoproduction in hadronic heavy-ion collisions",
+        "abstract": "Significant excesses of $e^+e^-$ pair production at very low transverse momentum ($p_T &lt;$ 0.15 GeV/c) were observed by the STAR collaboration in hadronic heavy-ion collisions. Such enhancement is assumed to be a sign of photon-photon production in heavy-ion collisions with hadronic overlap, based on comparisons with model calculations for spherical Au + Au collisions. However, there is a lack of calculations for $e^+e^-$ pair production from coherent photon-photon interactions in hadronic U + U collisions, due to the deformity of Uranium nuclei. In this article, we present calculations for $e^+e^-$ pair photoproduction at $\\sqrt{s_{NN}}$ = 193 GeV in both spherical and deformed U + U collisions within STAR detector acceptance using the equivalent photon approximation (EPA). We conduct event-by-event analysis to investigate the effects of initial nuclear deformation on pair production. Our numerical results show good agreement with experimental data for the 40%--60% and 60%--80% centrality classes in U + U collisions, and the differences between spherical and deformed configurations are approximately 3\\%. We also calculate the yields of the photoproduced $e^+e^-$ pair in hadronic deformed Ru + Ru and Zr + Zr collisions at $\\sqrt{s_{NN}}$ = 200 GeV. The results reveal that the ratios of the yields of Ru to Zr exhibit very small differences ($&lt;$ 1%) between spherical and deformed cases.",
+        "venue": "arXiv (Cornell University)",
+        "link": "https://doi.org/10.48550/arxiv.2308.03070",
+        "published": "2023-08-06",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "A. Abdulsalam",
+        "title": "Dissociation rates and recombination likelihood of bottomonium states in heavy-ion collisions at sNN=5.02 TeV",
+        "abstract": "In the medium of relativistic heavy-ion collisions, dissociation of the quarkonium and its survival have been studied to understand the properties of Quark Gluon Plasma (QGP). The coupled rates of dissociation and recombination reactions in QGP are commonly solved with the Boltzmann transport equation in which the formation and dissociation reactions compete with each other. Since the dissociation of newly formed bound-states is not accounted in the Boltzmann equation, a framework of decoupled rates is developed to assess the combined effect of gluon-induced dissociation and recombination (though it is small for [Formula: see text]) together with color screening on bottomonium production in heavy-ion collisions at center of mass energy [Formula: see text][Formula: see text]TeV. To calculate the recombination rates, we have employed an effective method of Bateman solution which ensures the correlated effect between the recombination and the dissociation of the newly combined bottomonium in the QGP medium. The modifications of bottomonium have been estimated in an inflating QGP with the constraints matching with the dynamics of [Formula: see text] collision events at LHC.",
+        "venue": "International Journal of Modern Physics A",
+        "link": "https://doi.org/10.1142/s0217751x2350104x",
+        "published": "2023-07-21",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "M. Kozhevnikova",
+        "title": "Light-Nuclei Production in Heavy-Ion Collisions at sNN = 6.4 – 19.6 GeV in THESEUS Generator Based on Three-Fluid Dynamics",
+        "abstract": "Light-nuclei production in relativistic heavy-ion collisions is simulated within an updated Three-fluid Hydrodynamics-based Event Simulator Extended by UrQMD (Ultra-relativistic Quantum Molecular Dynamics) final State interactions (THESEUS). The simulations are performed in the collision energy range of sNN= 6.4–19.6 GeV. The light-nuclei are produced within the thermodynamical approach on an equal basis with hadrons. Since the light nuclei do not participate in the UrQMD evolution, the only additional parameter related to the light nuclei, i.e., the energy density of late freeze-out, is used for the imitation of the afterburner stage of the collision. The updated THESEUS provides a reasonable reproduction of data on bulk observables of the light nuclei, especially their functional dependence on the collision energy and light-nucleus mass. Various ratios, d/p, t/p, t/d, and N(t)×N(p)/N2(d), are also considered. Imperfect reproduction of the light-nuclei data leaves room for medium effects in produced light nuclei.",
+        "venue": "Particles",
+        "link": "https://doi.org/10.3390/particles6010024",
+        "published": "2023-03-16",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "P. Parfenov",
+        "title": "Model Study of the Energy Dependence of Anisotropic Flow in Heavy-Ion Collisions at sNN = 2–4.5 GeV",
+        "abstract": "The anisotropic flow is one of the important observables sensitive to the equation of state (EOS) and transport properties of the strongly interacting matter created in relativistic heavy-ion collisions. In this work, we report a detailed multi-differential study of the directed (v1), elliptic (v2), triangular (v3), and quadrangular (v4) flow coefficients of protons in relativistic heavy-ion collisions at sNN = 2.2–4.5 GeV using several hadronic transport models. Recent published results for Au + Au collisions at sNN = 2.4 GeV from HADES experiment and at sNN = 3.0 GeV from the STAR experiment have been used for comparison. The study motivates further experimental investigations of the anisotropic collective flow of protons and neutrons in a high baryon density region.",
+        "venue": "Particles",
+        "link": "https://doi.org/10.3390/particles5040040",
+        "published": "2022-12-09",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "L. C. Bland",
+        "title": "Evidence for a QCD accelerator in relativistic heavy-ion collisions",
+        "abstract": "We report measurements of forward jets produced in $\\mathrm{Cu}+\\mathrm{Au}$ collisions at $\\sqrt{{s}_{NN}}=200$ GeV at the Relativistic Heavy Ion Collider. The jet-energy distributions extend to energies much larger than expected by Feynman scaling. This constitutes the first clear evidence for Feynman-scaling violations in heavy-ion collisions. Such high-energy particle production has been in models via QCD string interactions, but so far is untested by experiment. One such model calls this a hadronic accelerator. Studies with a particular heavy-ion event generator (hijing) show that photons and mesons exhibit such very high-energy production in a heavy-ion collision, so a QCD accelerator appropriately captures the physics associated with such QCD string interactions. All models other than hijing used for hadronic interactions in the study of extensive air showers from cosmic rays either do not include these QCD string interactions or have smaller effects from the QCD accelerator.",
+        "venue": "Physical review. C",
+        "link": "https://doi.org/10.1103/physrevc.106.034902",
+        "published": "2022-09-06",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Shen Chun",
+        "title": "Dynamic modeling for heavy-ion collisions",
+        "abstract": "Recent theory progress in (3+1)D dynamical descriptions of relativistic nuclear collisions at finite baryon density are reviewed. Heavy-ion collisions at different collision energies produce strongly coupled nuclear matter to probe the phase structure of Quantum Chromodynamics (QCD). Dynamical frameworks serve as a quantitative tool to study properties of hot QCD matter and map collisions to the QCD phase diagram. Outstanding challenges are highlighted when confronting theoretical models with the current and forthcoming experimental measurements from the RHIC beam energy scan program.",
+        "venue": "SHILAP Revista de lepidopterología",
+        "link": "https://doi.org/10.1051/epjconf/202225902001",
+        "published": "2022-01-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "V. Riabov",
+        "title": "Short-Lived Resonances as Probes of the Medium Produced in Heavy-Ion Collisions",
+        "abstract": "Hadronic resonances play an important role in the study of the physics of heavy-ion collisions. In these proceedings, we discuss how the resonances can probe the reaction dynamics, the strangeness production and the properties of the hadronic phase in heavy-ion collisions at center-of-mass energies of sNN = 4–11 GeV. The resonance properties predicted by the general-purpose event generators are found to be very sensitive to the properties and space-time evolution of the medium produced in heavy-ion collisions.",
+        "venue": "Particles",
+        "link": "https://doi.org/10.3390/particles4010001",
+        "published": "2020-12-25",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Jun Xu",
+        "title": "Elliptic flow splittings between particles and their antiparticles in relativistic heavy-ion collisions",
+        "abstract": "<p indent=\"0mm\">Relativistic heavy-ion collisions are an important experimental way of studying the new state of matter as well as the phase diagram of the quantum chromodynamics (QCD) under extremely high temperatures and high densities. The elliptic flow is an important experimental observable in relativistic heavy-ion collisions. In recent years, the beam-energy scan program has been carried out on the relativistic heavy-ion collider at Brookhaven National Laboratory in USA, where phenomena different from those in heavy-ion collisions at extremely high energies, such as the elliptic flow splittings between particles and their antiparticles, are observed. Based on an extended multiphase transport model, this phenomenon can be explained through different mean-field potentials for particles and their antiparticles. In the almond-shaped medium produced in these collisions, particles affected by the repulsive potential are more likely to leave the system, while those affected by the attractive potential are more likely to be trapped in the system, enhancing and reducing their respective elliptic flow. The partonic mean-field potentials are extracted from an extended 3-flavor Nambu-Jona-Lasinio (NJL) model. Quarks are affected by more repulsive potentials compared with their antiquarks as a result of the vector-isoscalar coupling, while <italic>d</italic> quarks are affected by a more repulsive potential compared with <italic>u</italic> quarks as a result of the vector-isovector coupling, in the baryon-rich and <italic>d</italic>-quark-rich medium. The hadronic mean-field potentials are also incorporated through the relativistc mean-field model for baryons and antibaryons, and through the chiral effective field theory for kaons and antikaons as well as for <italic>π</italic><sup><italic>+</italic></sup> and <italic>π</italic><sup><italic>−</italic></sup>. In the baryon-rich and neutron-rich medium, antinucleons, antikaons, and <italic>π</italic><sup><italic>+</italic></sup><italic> </italic>are affected by more attractive potentials than nucleons, kaons, and <italic>π</italic><sup><italic>−</italic></sup>, respectively. It is found that a strong vector-isoscalar and vector-isovector coupling are needed to reproduce the elliptic flow splittings between nucleons and antinucleons, kaons and antikaons, as well as <italic>π</italic><sup><italic>+</italic></sup> and <italic>π</italic><sup><italic>−</italic></sup>, as observed experimentally by the STAR Collaboration. On the other hand, the NJL model can be used to study the spontaneous chiral symmetry breaking and the phase diagram of the chiral phase transition. In order to describe both the chiral and deconfinement phase transition, one needs to extend the NJL model by incorporating the Polyakov-loop contribution (pNJL). Although the temperature of the crtical point for the chiral phase transition is higher in the pNJL model, it is found that the position or the behavior of the critical point is sensitive to the strength of the vector-isoscalar and the vector-isovector couplings in both the NJL and the pNJL model. In addition, the equation of state of baryon-rich and <italic>d</italic>-quark-rich quark matter is sensitive to these couplings as well. With these couplings constrainted by the elliptic flow splittings between particles and their antiparticles, information of the quark matter equation of state as well as the QCD phase diagram at finite baryon and isospin chemical potentials can be thus extracted. The study shows that the QCD critical point may be at very low temperatures or does not even exist, while the strong vector-isoscalar and vector-isovector couplings favor a stiff equation of state of quark matter at high net-baryon and isovector densities. In future studies, the transport framework can be further extended to incorporate the Polyakov-loop contribution.",
+        "venue": "Chinese Science Bulletin (Chinese Version)",
+        "link": "https://doi.org/10.1360/tb-2019-0543",
+        "published": "2020-02-20",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Clinical Histological Transcriptomic": [
+      {
+        "first_author": "Siting Wei",
+        "title": "Clinical, histological, and transcriptomic clustering capture distinct clinically relevant aspects of carotid atherosclerosis",
+        "abstract": "AIMS: Patients with carotid atherosclerosis exhibit substantial heterogeneity in clinical presentation, plaque characteristics, and future cardiovascular risk, which do not always align. Clinical variables, plaque morphology, and molecular profiles are all used for patient stratification, yet it remains unclear which aspects of disease these data types capture and how they relate to clinically relevant outcomes. We therefore aimed to determine how clustering based on clinical, histological, and transcriptomic data relates to current cerebrovascular symptoms, plaque biology, and future cardiovascular risk. METHODS AND RESULTS: We analysed 1075 patients undergoing carotid endarterectomy with matched clinical, histological, and transcriptomic data. Unsupervised clustering was applied separately to each data modality, and resulting clusters were evaluated for overlap and association with current symptom status and 3-year major adverse cardiovascular events (MACE). Clusters derived from different modalities showed limited overlap, but distinct associations with clinical outcomes. Clinical clusters were most strongly associated with 3-year MACE, whereas histological and transcriptomic clusters were more closely related to current cerebrovascular symptoms. Transcriptomic clusters further delineated molecular pathways and plaque biology. Integration of modalities provided modest improvement in outcome stratification, indicating that these data types capture complementary rather than redundant information. CONCLUSION: Clinical, histological, and transcriptomic data capture distinct but complementary aspects of carotid atherosclerosis, reflecting systemic cardiovascular risk, local plaque phenotype, and underlying biology, with differing relevance to current cerebrovascular symptoms and future cardiovascular risk. The choice of data modality should therefore be guided by the intended clinical or biological question, rather than assuming a single approach can capture the full disease spectrum.",
+        "venue": "Cardiovascular Research",
+        "link": "https://doi.org/10.1093/cvr/cvag226",
+        "published": "2026-11-20",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Holographic Gradients": [
+      {
+        "first_author": "Kerem Ekec",
+        "title": "Single-shot holographic gradients for training wavefronts through disorder",
+        "abstract": "Training optical systems in situ needs the gradient of their loss, yet a camera records only intensity and the medium is never exactly known. We show that one off-axis hologram gives this gradient, an approach we call holographic gradients. Light passes through the medium only forward; the hologram measures the error, and a compact adjoint, fitted to ten probes, is refreshed in seconds during training. Each step costs one modulated pattern. Through a thin diffuser, it focuses light and forms images as well as a measured transmission matrix, without its thousands of patterns. Under controlled drift, refreshing the adjoint recovers a grating to 17.6 dB, against 9.1 dB for a frozen model and 19.5 dB without drift, and training succeeds through a thick diffuser. Trained offline, the reference beam becomes a computing layer that plays a video game. Holographic gradients let optical systems learn while they operate, from imaging through dynamic media to self-correcting processors.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.27439",
+        "published": "2026-11-20",
         "is_arxiv": true
       }
     ],
