@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-21T00:29:06.267376+00:00",
+  "generated_at_utc": "2026-12-22T00:24:20.767509+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30828,
+  "total_papers": 30832,
   "categories": {
     "LLM": [
       {
@@ -90236,6 +90236,15 @@
     ],
     "Image Classification": [
       {
+        "first_author": "Doo Seok Jeong",
+        "title": "Thresholds, Not Normalization: A Homeostatic Spiking Layer at Parity Without the Overhead",
+        "abstract": "Spiking neural networks processing long event streams frequently rely on normalization to match input currents to a fixed firing threshold. During training, this reliance introduces batch reductions, square roots, and divisions at every timestep; at inference, per-timestep normalization folds into $T$ stored scale-and-shift pairs per neuron, and per-sample normalization cannot be folded at all. We propose adapting the threshold itself instead of the incoming current. We introduce HomeoLayer, a leaky integrate-and-fire layer featuring $\\ell_2$-normalized weights, a per-feature affine transform, closed-form spike-probability gradients, and an end-to-end learned threshold controller. Pooling this controller over the batch or layer recovers the classic BatchNorm/LayerNorm dichotomy. At inference, HomeoLayer utilizes only additions and multiplications, stores no running statistics, and remains completely batch-independent. Across two architectures and four datasets (SHD, SSC, GSC, and N-MNIST), HomeoLayer achieves parity with per-timestep batch normalization while maintaining a fraction of the per-neuron state. Furthermore, learning the firing rate target eliminates the need for manual threshold tuning. Transplanting the controller into existing adaptive models (C-SiLIF and RadLIF) successfully replaces native normalization with a marginal accuracy cost. This work is open-sourced at https://github.com/dooseokjeong/snn_homeolayer",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.29758v1",
+        "published": "2026-12-17T22:50:56Z",
+        "is_arxiv": true
+      },
+      {
         "first_author": "Andreas Massey",
         "title": "Biological Realism in Spiking Neural Networks: Receptive Fields, Reward-Modulated Plasticity, and Prediction Reliability",
         "abstract": "Spiking neural networks (SNNs) are often motivated by their biological realism, yet whether a given realistic feature improves predictive performance is usually assumed rather than tested. We test two such features, network connectivity and the learning rule, on four image datasets (MNIST, KMNIST, FMNIST, and notMNIST). For connectivity, we compare elongated, oriented receptive fields (RFs), modeled on neurons in the primary visual cortex, with random connections. In an unsupervised network that learns without labels, RFs outperform random connections on every dataset, but none of the learning rules we tested improves on the same RF network with learning switched off (frozen weights). In a supervised network, where a reward signal guides learning in class-specific groups of neurons, plasticity improves on frozen weights on every dataset, although RFs now outperform random connections only on the two handwritten datasets. A classifier used in practice must also recognize when its predictions should not be trusted, and an SNN already computes the signals needed for this, the spike counts of its neurons and the confidence of its output, yet these signals are rarely used to decide whether to answer. We therefore test whether the supervised network can use them: abstaining on the tenth of the images it is least confident about raises its MNIST accuracy from 94.6% to 98.1%, and scores computed from its hidden activity reject images from datasets it was never trained on better than its output confidence on average, although a detector on the raw pixels outperforms both.",
@@ -115700,6 +115709,17 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Nvhku R-Cov": [
+      {
+        "first_author": "Jarel Elgin Tolentino",
+        "title": "RBD loop 2 plasticity is a key determinant for HKU5 coronavirus emergence in mink",
+        "abstract": "The emergence of novel coronaviruses from animals continues to pose a significant zoonotic threat. Here, we investigate the evolutionary origins and virological properties of a mink-derived HKU5-related coronavirus (nvHKU5r-CoV). Phylogenetic and recombination analyses reveal that nvHKU5r-CoV originated from bat HKU5-like viruses circulating in southeastern China. We characterize the spike loop 2 region as a critical determinant of ACE2 receptor specificity, directly interacting with the receptor, and show that the bat HKU5r-CoV with the closest loop 2 sequence to nvHKU5r-CoV could already utilize mink ACE2. Using AlphaFold3, we predicted spike-ACE2 binding consistent with our experimental infectivity results. Targeted mutagenesis demonstrates that a single amino acid substitution (R548S) enables robust entry of nvHKU5r-CoV spike via human ACE2. We further show that this substitution can arise in vitro, in a replication-competent VSV system, as a result of selection for infecting human ACE2-expressing cells. Molecular dating suggests that nvHKU5r-CoV transmitted from bats to mink within the last decade, consistent with an expansion of mink fur farming in China. Together, these findings highlight the molecular and structural determinants of HKU5r-CoV emergence, while emphasizing fur farming as a key risk factor for how bat HKU5r-CoVs can transmit to farmed animals and ultimately humans.",
+        "venue": "Nature Communications",
+        "link": "https://doi.org/10.1038/s41467-026-80697-0",
+        "published": "2026-12-20",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Star Experimental Overview": [
       {
         "first_author": "Isaac Mooney",
@@ -115780,7 +115800,7 @@
         "first_author": "Shipeng Yang",
         "title": "Single-cell atlas of vascular-associated programs in tomato adventitious root formation",
         "abstract": "Adventitious root formation underpins the vegetative propagation of many crops, yet the cell types and gene programs of young adventitious roots remain poorly resolved in crop species. Here we present a single-cell transcriptomic atlas of post-emergence adventitious roots of tomato (Solanum lycopersicum) comprising 7,248 cells in 12 populations, with cell identities supported by machine-learning marker scoring and RNA in situ hybridization. Vascular-associated populations formed the largest fraction of the atlas. Because protoplast isolation can itself alter gene expression, we also profiled nuclei from the same tissue without enzymatic digestion, in two biological replicates, and annotated them independently: the phloem and stele gene-expression programs of the protoplast atlas were recovered in nuclei, whereas a protoplasting-response program was confined to protoplasts. Co-expression network analysis identified the late embryogenesis abundant gene LEA3 as the hub of a stele-enriched module. LEA3 was localized to the root stele and to stem vascular parenchyma by in situ hybridization, was detected in nuclei as well as in protoplasts, was expressed from 2 to 96 h after excision, and was induced most strongly by combined auxin and abscisic acid treatment. Regulatory network inference ranked the DOF transcription factor DOF11 as the top regulator of the root stele cluster, and DOF11 activated the LEA3 promoter 7-fold in a transient expression assay. These findings identify a LEA3-marked vascular program in post-emergence tomato adventitious roots and provide a cell-resolved resource for studying adventitious rooting in a crop.",
-        "venue": "PLANT PHYSIOLOGY",
+        "venue": "Plant Physiology",
         "link": "https://doi.org/10.1093/plphys/kiag936",
         "published": "2026-12-16",
         "is_arxiv": false
@@ -115805,6 +115825,17 @@
         "venue": "Zenodo (CERN European Organization for Nuclear Research)",
         "link": "https://doi.org/10.5281/zenodo.24946789",
         "published": "2026-12-16",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Fixed Point": [
+      {
+        "first_author": "László Márk",
+        "title": "Applications of the Sector Calculus XIV: Reversing Seams — Time Reflection, Conjugation and the Chiral Fixed Point of Prions",
+        "abstract": "A system that closes on itself up to a fixed factor is described by that factor, the seam parameter, and the value it takes is the sector. Three operations reverse rather than translate: reflecting time about an instant, conjugating the gluing, and mirroring a chain. Written on the seam parameter they are one involution, whose fixed set on the unit circle is the pair of real values, so the Möbius seam is the only non-trivial fixed point. Where a reversing seam is carried by an antilinear map whose square is a multiple of the identity, that multiple lies in the same set, and which of the two it is, is set by the map and not by the parameter of a closure commuting with it; the two minus signs that the odd sector and the quaternionic type share in one notation are thereby separated. Time reflection sends the factor of a delayed closure to its reciprocal, which on the unit circle is its conjugate, so that the time-reflecting and the conjugating case act on the seam parameter in the same way. The reading is applied to forward–backward filtering and anticausal closure, to time mirrors and phase conjugation, to real and quaternionic antilinear seams, and to the two conjugating exchanges of signal transmission and of a pumped medium. For a polypeptide main chain the mirror acts as the same involution on the rotation per residue, and the fixed point is the fully extended rotation. Such a chain coincides with its own mirror image, read backwards so that nitrogen is matched with carbon, exactly on the anti-diagonal of the conformational map at trans peptide geometry, provided the peptide unit is symmetric under reversal; under that hypothesis the coincidence set and the sector fixed point are one, while a real peptide unit separates them and leaves the coincidence set empty. Where a coincidence does exist the distance to the mirror image vanishes linearly rather than quadratically, with a slope equal to the part of the first-order difference that no rigid motion absorbs; the hand of the chain is the sine of the rotation and so vanishes at the same order, which makes the ratio of the two the reciprocal of that slope. For a real backbone the obstruction to exact coincidence is chemical rather than conformational, and the unequal bond angles at the nitrogen and at the carbon carry the larger part of it. The share of the conformational map that the β sector covers is measured under both readings of the alternation of the side chains, the reading that suits an untwisted sheet and the reading that suits a twisted one: the first obeys an exact tolerance law and its area falls as the reciprocal of the strand length, the second does not depend on length and gives the sector 2.46 times the area of the α register. On a growing strand paired with a template, a rung whose factor differs from the sector changes the spectrum and no gauge removes it, while on a single strand the same mismatch changes nothing; and the difference between capping the two ends of a two-ended growth is the odd-sector amplitude exactly. A chain whose register is a tree carries no sector to pass on; a template leaves it a freedom given in closed form, an interface transmits only from its second bond and halves that freedom with each one, a closed sheet admits the Möbius sector only at an even strand count, and only a chain whose register bonds cross between chains reproduces the interface it was given, which built backbones confirm. The conversion of a chain towards the fixed point is read as a restoration of symmetry, and on that reading a return has to select a hand, which a chiral environment can do and an increase of energy cannot.",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "link": "https://doi.org/10.5281/zenodo.25250401",
+        "published": "2026-12-15",
         "is_arxiv": false
       }
     ],
@@ -116624,17 +116655,6 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Qcd Critical Endpoint": [
-      {
-        "first_author": "Zhibin Li",
-        "title": "Flavor-dependent QCD critical endpoint and dual-channel fluctuations from multicharge holography",
-        "abstract": "We construct a thermodynamically self-consistent holographic QCD framework incorporating multiple conserved charges. By introducing three independent bulk U ( 1 ) gauge fields, our Einstein-Maxwells-dilaton (EMsD) model naturally accommodates the coupled chemical potential landscape ( μ B , μ Q , μ S ) inherent to realistic heavy-ion collisions. Crucially, thermodynamic consistency is enforced at the level of holographic renormalization, ensuring exact Maxwell cross-derivative relations without ad hoc patching. Calibrated exclusively at zero density, the model exhibits genuine predictive power for finite-density thermodynamics. We reveal that finite charge and strangeness densities induce pronounced nonmonotonic shifts in the critical endpoint (CEP) location. Furthermore, by mapping the freeze-out trajectories, we demonstrate that the allowed parameter bands robustly encompass empirical hadron resonance gas (HRG) fits. Within this physical regime, higher-order cumulant ratios for both net-baryon and net-charge channels exhibit coherent critical peaks at S N N ≈ 5 – 7 GeV , and the theoretical calculations show improved agreement with experimental results under the heavy-ion collision conditions ( ρ S = 0 , ρ Q / ρ B = 0.4 ) compared to the case μ S = μ Q = 0 . This hierarchical dual-channel signature provides a decisive, background-free strategy for the ongoing experimental search for the QCD critical point.",
-        "venue": "Physical Review D",
-        "link": "https://doi.org/10.1103/svtn-mc8x",
-        "published": "2026-12-04",
-        "is_arxiv": false
-      }
-    ],
     "Topic: Dynamics Within Deep": [
       {
         "first_author": "Eric Jahns",
@@ -116642,6 +116662,17 @@
         "abstract": "",
         "venue": "Neural Networks",
         "link": "https://doi.org/10.1016/j.neunet.2026.110024",
+        "published": "2026-12-04",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Qcd Critical Endpoint": [
+      {
+        "first_author": "Zhibin Li",
+        "title": "Flavor-dependent QCD critical endpoint and dual-channel fluctuations from multicharge holography",
+        "abstract": "We construct a thermodynamically self-consistent holographic QCD framework incorporating multiple conserved charges. By introducing three independent bulk U ( 1 ) gauge fields, our Einstein-Maxwells-dilaton (EMsD) model naturally accommodates the coupled chemical potential landscape ( μ B , μ Q , μ S ) inherent to realistic heavy-ion collisions. Crucially, thermodynamic consistency is enforced at the level of holographic renormalization, ensuring exact Maxwell cross-derivative relations without ad hoc patching. Calibrated exclusively at zero density, the model exhibits genuine predictive power for finite-density thermodynamics. We reveal that finite charge and strangeness densities induce pronounced nonmonotonic shifts in the critical endpoint (CEP) location. Furthermore, by mapping the freeze-out trajectories, we demonstrate that the allowed parameter bands robustly encompass empirical hadron resonance gas (HRG) fits. Within this physical regime, higher-order cumulant ratios for both net-baryon and net-charge channels exhibit coherent critical peaks at S N N ≈ 5 – 7 GeV , and the theoretical calculations show improved agreement with experimental results under the heavy-ion collision conditions ( ρ S = 0 , ρ Q / ρ B = 0.4 ) compared to the case μ S = μ Q = 0 . This hierarchical dual-channel signature provides a decisive, background-free strategy for the ongoing experimental search for the QCD critical point.",
+        "venue": "Physical Review D",
+        "link": "https://doi.org/10.1103/svtn-mc8x",
         "published": "2026-12-04",
         "is_arxiv": false
       }
@@ -118883,35 +118914,15 @@
         "is_arxiv": true
       }
     ],
-    "Topic: Responsible Scaling Policy": [
+    "Topic: Elliptic Problems": [
       {
-        "first_author": "M. Taalabi",
-        "title": "TWO SAFETY APPROACHES : On the Stochastic Envelope and the Deterministic Gate — A Comparative Case Study of Anthropic's Responsible Scaling Policy and ST-T1024 A1–A17",
-        "abstract": "There are two ways to make an AI system safe. One is to contain a stochastic process —measure it, mitigate it probabilistically, and govern it through institutions of trust. The other is to gate a deterministic process — bound it by construction, verify it mechanically, and govern it through signed declarations. These are not two grades of the same thing. They are two different theories of what safetyis. This paper presents both, on the evidence each has produced, as two cases. Case One isAnthropic's Responsible Scaling Policy, the Claude Constitution, and the interpretabilityprogramme that underwrites them. Case Two is ST-T1024 A1–A16, extended by the newlypublished A17, which moves the safety question from the individual agent to the collective. The paper does not argue that one case refutes the other. It argues that the two casesanswer different questions, and that the difference is visible in what each can and cannot certify. Case One can certify a process — that a lab measured, reported, and mitigated. Case Two can certify a system — that a declared class was respected or refused. The first is governance by disclosure. The second is governance by construction. And A17 — the most recent ST-T1024 extension — is the case that makes the difference sharpest, because it asks the question the stochastic envelope cannot answer: can a collection of individually safe agents become collectively unsafe?",
-        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-        "link": "https://doi.org/10.5281/zenodo.24429464",
-        "published": "2026-11-21",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Phase Diagram": [
-      {
-        "first_author": "Vinícius S. Franção",
-        "title": "Exploring the phase diagram of dense and hot matter with HBT interferometry",
-        "abstract": "We investigate the HBT radii of pions produced in Au+Au collisions at selected energies from the STAR-BES program, using an event-by-event hybrid model that combines AMPT initial conditions, 3+1D viscous hydrodynamic evolution with a QCD equation of state at finite baryon chemical potential, and hadronic transport with SMASH. The goal is to explore the source's space-time structure and its possible connection to the structure of the QCD phase diagram. The hybrid chain was first validated by comparing identified-particle spectra and anisotropic flow, yielding a globally consistent description of the experimental data, with more evident discrepancies at the lowest energies.",
+        "first_author": "Zhaodong Xu",
+        "title": "An operator iteration method based on neural networks for solving elliptic problems to machine precision",
+        "abstract": "Existing neural network-based methods for solving partial differential equations often suffer from unsatisfactory accuracy. To enable sustained improvement in accuracy, we propose an operator iteration (OI) method based on neural networks with steepest descent for elliptic problems. We start from the energy functional associated to the elliptic problems and apply the steepest descent method at the continuous operator level. At each iteration, we use a neural network-based method to generate a search direction, and then obtain the step size by minimizing the energy functional along this direction. The direction is constructed by solving an auxiliary elliptic problem, which can avoid the accumulation of high-order spatial derivatives associated with direct residual directions. Some existing methods, such as SNN, DGM, DRM, and PINN, can be used to solve these auxiliary problems. We prove that both the energy functional and the error decrease strictly. We also quantify how the accuracy of solving the auxiliary problem controls the one-step error reduction. We extend the procedure to a class of nonlinear elliptic problems by combining some linearization method. Numerical experiments for several linear and nonlinear examples demonstrate the effectiveness of our method and show that the method can attain errors at the level of machine precision.",
         "venue": "arXiv",
-        "link": "https://doi.org/10.48550/arxiv.2611.28513",
-        "published": "2026-11-21",
+        "link": "https://arxiv.org/abs/2612.30840v1",
+        "published": "2026-12-18T14:19:42Z",
         "is_arxiv": true
-      },
-      {
-        "first_author": "이재성",
-        "title": "A Coupled Phase Diagram Experiment and the Thermodynamic Modeling of the ZnO-SnO2-SiO2 System",
-        "abstract": "The development of an accurate thermodynamic database to calculate the thermodynamic properties and phase equilibria in complex systems plays an important role in the development of many ceramic and metallurgical processes.Thermodynamic database is developed by the comprehensive critical evaluation and optimization of all the thermodynamic property and phase diagram data.As part of a large thermodynamic database development for glassmaking and metallurgical applications, the entire ZnO-SnO2-SiO2 system was critically evaluated and optimized.Due to the lack of phase diagram experiment data in the ZnO-SnO2, SnO2-SiO2, and the ternary ZnO-SnO2-SiO2 system, the phase equilibria in the binary and ternary systems were determined using the classical quenching experiments and differential thermal analysis (DTA) followed by X-ray diffraction (XRD) analysis and electron probe microanalysis (EPMA).Sealed platinum capsules were employed for preventing the evaporation of ZnO and SnO2 in the experiments.In the course of the optimization, the melting temperature of SnO2 was re-evaluated.The phase diagrams of ZnO-SnO2, SnO2-SiO2, and ZnO-SnO2-SiO2 systems were constructed for the first time.By using the construct thermodynamic database containing the Gibbs energy functions of all phases in the ternary system, ii phase equilibria and the thermodynamic properties within the ternary system could be accurately calculated.All the thermodynamic calculations and optimization in the present study were carried out using the FactSage TM thermochemical software.",
-        "venue": "Seoul National University Open Repository (Seoul National University)",
-        "link": "https://openalex.org/W3113967163",
-        "published": "2020-01-01",
-        "is_arxiv": false
       }
     ],
     "Topic: Charged Neutral": [
@@ -120854,6 +120865,37 @@
         "link": "https://arxiv.org/abs/2612.08109v2",
         "published": "2026-11-23T09:39:14Z",
         "is_arxiv": true
+      }
+    ],
+    "Topic: Responsible Scaling Policy": [
+      {
+        "first_author": "M. Taalabi",
+        "title": "TWO SAFETY APPROACHES : On the Stochastic Envelope and the Deterministic Gate — A Comparative Case Study of Anthropic's Responsible Scaling Policy and ST-T1024 A1–A17",
+        "abstract": "There are two ways to make an AI system safe. One is to contain a stochastic process —measure it, mitigate it probabilistically, and govern it through institutions of trust. The other is to gate a deterministic process — bound it by construction, verify it mechanically, and govern it through signed declarations. These are not two grades of the same thing. They are two different theories of what safetyis. This paper presents both, on the evidence each has produced, as two cases. Case One isAnthropic's Responsible Scaling Policy, the Claude Constitution, and the interpretabilityprogramme that underwrites them. Case Two is ST-T1024 A1–A16, extended by the newlypublished A17, which moves the safety question from the individual agent to the collective. The paper does not argue that one case refutes the other. It argues that the two casesanswer different questions, and that the difference is visible in what each can and cannot certify. Case One can certify a process — that a lab measured, reported, and mitigated. Case Two can certify a system — that a declared class was respected or refused. The first is governance by disclosure. The second is governance by construction. And A17 — the most recent ST-T1024 extension — is the case that makes the difference sharpest, because it asks the question the stochastic envelope cannot answer: can a collection of individually safe agents become collectively unsafe?",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "link": "https://doi.org/10.5281/zenodo.24429464",
+        "published": "2026-11-21",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Phase Diagram": [
+      {
+        "first_author": "Vinícius S. Franção",
+        "title": "Exploring the phase diagram of dense and hot matter with HBT interferometry",
+        "abstract": "We investigate the HBT radii of pions produced in Au+Au collisions at selected energies from the STAR-BES program, using an event-by-event hybrid model that combines AMPT initial conditions, 3+1D viscous hydrodynamic evolution with a QCD equation of state at finite baryon chemical potential, and hadronic transport with SMASH. The goal is to explore the source's space-time structure and its possible connection to the structure of the QCD phase diagram. The hybrid chain was first validated by comparing identified-particle spectra and anisotropic flow, yielding a globally consistent description of the experimental data, with more evident discrepancies at the lowest energies.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.28513",
+        "published": "2026-11-21",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "이재성",
+        "title": "A Coupled Phase Diagram Experiment and the Thermodynamic Modeling of the ZnO-SnO2-SiO2 System",
+        "abstract": "The development of an accurate thermodynamic database to calculate the thermodynamic properties and phase equilibria in complex systems plays an important role in the development of many ceramic and metallurgical processes.Thermodynamic database is developed by the comprehensive critical evaluation and optimization of all the thermodynamic property and phase diagram data.As part of a large thermodynamic database development for glassmaking and metallurgical applications, the entire ZnO-SnO2-SiO2 system was critically evaluated and optimized.Due to the lack of phase diagram experiment data in the ZnO-SnO2, SnO2-SiO2, and the ternary ZnO-SnO2-SiO2 system, the phase equilibria in the binary and ternary systems were determined using the classical quenching experiments and differential thermal analysis (DTA) followed by X-ray diffraction (XRD) analysis and electron probe microanalysis (EPMA).Sealed platinum capsules were employed for preventing the evaporation of ZnO and SnO2 in the experiments.In the course of the optimization, the melting temperature of SnO2 was re-evaluated.The phase diagrams of ZnO-SnO2, SnO2-SiO2, and ZnO-SnO2-SiO2 systems were constructed for the first time.By using the construct thermodynamic database containing the Gibbs energy functions of all phases in the ternary system, ii phase equilibria and the thermodynamic properties within the ternary system could be accurately calculated.All the thermodynamic calculations and optimization in the present study were carried out using the FactSage TM thermochemical software.",
+        "venue": "Seoul National University Open Repository (Seoul National University)",
+        "link": "https://openalex.org/W3113967163",
+        "published": "2020-01-01",
+        "is_arxiv": false
       }
     ],
     "Topic: All-Magnonic Neuron": [
