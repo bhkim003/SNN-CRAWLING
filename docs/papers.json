@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-22T00:24:20.767509+00:00",
+  "generated_at_utc": "2026-12-23T00:24:19.462211+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30832,
+  "total_papers": 30841,
   "categories": {
     "LLM": [
       {
@@ -15,6 +15,15 @@
         "link": "https://doi.org/10.1145/3845814.3850063",
         "published": "2027-04-10",
         "is_arxiv": false
+      },
+      {
+        "first_author": "Sihang Guo",
+        "title": "When Weak Attention Goes Silent: Repairing Context-Amplified Attention Distortion in Spiking Language Models",
+        "abstract": "Spiking neural networks (SNNs) offer sparse, event-driven inference for large language models (LLMs). Converting pretrained artificial neural networks (ANNs) to SNNs with few timesteps can preserve short-input performance yet impair retrieval as context grows. Component replacements in LLaMA-2-7B converted with distribution-aware multi-granularity phase coding (DMPC) at eight timesteps identify post-Softmax few-spike encoding as a major recoverable bottleneck. Response diagnostics show that the zero-response region erases substantial attention mass carried by weak probabilities. Uniform downscaling can improve weak-input resolution at the expense of high-end coverage. We propose the Downstream-Calibrated Phase Neuron (DCPN) to repair both ends of the response at a fixed deployment budget, defined by timestep count and response-parameter storage. DCPN adjusts the final-phase threshold and readout to encode weak inputs and coordinates earlier readouts to support high-end coverage. It screens candidates by reconstructing attention-weighted value outputs and confirms them using validation negative log-likelihood in the progressively converted model. Across four LLaMA and Qwen models, DCPN consistently improves long-context retrieval over DMPC at eight timesteps, with gains extending to 64K contexts. On Qwen3-8B at 16K, DCPN improves NeedleBench and RULER scores by 73.33 and 47.89 percentage points, respectively. These improvements are accompanied by lower mean perplexity across all four models and minimal changes in short-input accuracy.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.33343v1",
+        "published": "2026-12-20T14:50:11Z",
+        "is_arxiv": true
       },
       {
         "first_author": "Zinan Liu",
@@ -86,6 +95,15 @@
         "venue": "arXiv",
         "link": "https://arxiv.org/abs/2612.08612v1",
         "published": "2026-12-05T06:10:54Z",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Mohsen Kaboli",
+        "title": "Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation",
+        "abstract": "Robots must acquire physical information through contact and use it to regulate subsequent actions. Tactile measurements of geometry, loading, deformation and friction depend on the exploratory motion, transduction mechanism and robot embodiment. This narrative review examines that dependency across active and interactive perception, multimodal representation learning, grasping and dexterous manipulation, foundation models and action-conditioned world models. We formulate tactile inference as a partially observable interaction problem and organize the literature by measurable physical quantities, learning objectives and decision making capabilities. Particular attention is given to the limits of optical tactile interfaces, distributed sensing, and the distinction between semantic transfer and prediction of physical consequences. We identify evaluation requirements for comparing sensing and learning systems under controlled interventions, sensor shifts and real-time control constraints. The resulting framework treats touch as evidence generated through action, rather than as an independent input to a general-purpose model.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2612.13773",
+        "published": "2026-12-04",
         "is_arxiv": true
       },
       {
@@ -6580,6 +6598,15 @@
         "is_arxiv": true
       },
       {
+        "first_author": "Feiyu Ji",
+        "title": "LeDet: Low-Latency Event-Wise Detection of Small Objects",
+        "abstract": "Event cameras asynchronously capture brightness changes with high temporal resolution and low latency. Their temporal information can complement the limited spatial cues of small objects, helping distinguish sparse target responses from background activity and noise. However, unstructured event streams do not readily fit networks designed for frames or volumes. To address this mismatch, many existing methods group events into time bins, sacrificing the very advantages that set event cameras apart. We propose LeDet, a lightweight asynchronous framework for event-wise small-object detection. LeDet combines local temporal encoding and time-aware gated memory in a spatially sparse recurrent framework. The encoding captures timing cues at and around each event location, while the memory selectively retains historical evidence and integrates new observations. Each incoming event updates the memory, and an event-wise detection head maps the resulting feature directly to a prediction. Experiments on EV-UAV demonstrate that LeDet achieves 88.98\\% IoU, surpassing the strongest baseline by 13.08 and 15.36 percentage points in IoU and ACC, respectively. With only 0.16M parameters, LeDet delivers predictions with a mean event-response latency of $22\\,μ\\mathrm{s}$, over 1,000-fold lower than that of the fastest evaluated baseline configurations.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2612.12418",
+        "published": "2026-12-08",
+        "is_arxiv": true
+      },
+      {
         "first_author": "Yuxuan Hou",
         "title": "SNN-STEM: Towards High-Performance Aerial Object Detection with Frequency-Enhanced Spiking Neural Networks",
         "abstract": "Object detection from unmanned aerial vehicles (UAVs) is an important task in edge intelligence, but UAVs' endurance is severely limited by the high energy consumption of conventional Artificial Neural Networks (ANNs). While Spiking Neural Networks (SNNs) offer a promising, energy-efficient alternative, an accuracy gap remains in complex aerial scenes. In this paper, we identify that this gap may derive from the intrinsic frequency-domain properties of spiking neurons: they act as a temporal low-pass filter, attenuating high-frequency information crucial for encoding precision, and as a spatial \"low-cut\" filter, eroding low-frequency components vital for representing prevalent small objects in aerial imagery. To overcome these challenges, we propose SNN-STEM: spatial and temporal enhancement modules. Our temporal module enriches input with multi-frequency cues via a novel RGB-F encoding, while our spatial module supplements attenuated low-frequency signals using a frequency-aware shortcut. Extensive experiments on the VisDrone and VHR-10 datasets demonstrate that SNN-STEM consistently boosts the performance of state-of-the-art SNN detectors with minimal overheads. In particular, the enhanced SpikeYOLO models improve both mAP50 and mAP50:95 on VHR-10, supporting the effectiveness of SNN-STEM for high-performance, energy-efficient aerial object detection.",
@@ -10397,6 +10424,24 @@
       }
     ],
     "Drone": [
+      {
+        "first_author": "Yutong Yang",
+        "title": "Coherence Can Mislead: Lifting Evidence for Event-Based Tiny Object Segmentation",
+        "abstract": "Existing methods for event-based tiny object segmentation often rely on coherent event patterns in space and time to distinguish targets from background. However, due to the event generation mechanism, this cue alone can be unreliable when tiny objects trigger only sparse events or moving backgrounds generate dense and coherent responses. Such sparse target evidence can be further weakened during feature downsampling and aggregation. Motivated by these observations, we propose EviLift, which lifts per-event evidence for reliable event-wise segmentation. Specifically, EviLift introduces Scene-Shared Normalization (SSN) and Local Count Encoding (LCE) to account for varying observation conditions through scene-level references and local observation support. Its Paired Cross-Scale Transport (PCT) preserves fine-scale details and completes cross-scale connections to retain scarce discriminative evidence of tiny targets. During training, Reliability-Constrained Supervision (RCS) adjusts event-wise loss weights according to neighborhood reliability under class-wise weight budgets, mitigating the influence of unreliable neighborhoods. Experiments on EV-UAV and FRED demonstrate that EviLift achieves state-of-the-art performance, surpassing the best prior method on EV-UAV by 15.59 and 14.08 percentage points in IoU and ACC, respectively.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2612.15279",
+        "published": "2026-12-09",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Ahmed Tabia",
+        "title": "Drones are lines: a training-free geometric prior for real-time tiny UAV segmentation in event streams",
+        "abstract": "Event cameras are attractive for anti-UAV surveillance thanks to their microsecond latency and high dynamic range, but drones that cover only a few pixels remain hard to segment: their events are rare and mixed with background activity and sensor noise. We observe that, in the spatio-temporal (x, y, t) space, the events generated by a tiny moving drone are organised along a one-dimensional curve, whereas non-target events are scattered or spread over surfaces. We turn this observation into a training-free geometric prior: for every event, the eigenvalues of its local neighbourhood covariance give linearity, planarity and scattering scores. On the EV-UAV benchmark, linearity alone separates target from non-target events with an AUC of 0.966, and simply thresholding it, without any learning, reaches 56.0% IoU. Injected as three extra input channels into a plain PointNet of 0.23M parameters, the prior raises event-level IoU from 51.3% to 78.6% (+/-1.7, three seeds) at an unchanged network cost of about 1 ms per 4096 events. The complete pipeline processes the event stream about five times faster than it is produced on a single CPU core and a mid-range GPU.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2612.08150",
+        "published": "2026-12-01",
+        "is_arxiv": true
+      },
       {
         "first_author": "Junjie Jiang",
         "title": "Towards bio-inspired visual navigation: a neuromorphic navigation paradigm for MAVs",
@@ -51479,7 +51524,7 @@
         "title": "Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection",
         "abstract": "While deep learning algorithms have achieved impressive performance for automatic arrhythmia detection, they typically require significant computational resources, making them infeasible for continuous on-device monitoring. In this work we introduce a neuromorphic architecture, a hierarchically-gated recurrent spiking neural network (HG-RSNN), whose learnable gates allow information to flow selectively between layers, enabling the extraction of multi-timescale features. Visualization of gate activity across time highlights important regions of ECG waveforms, providing a method for interpreting model activity. On a binary arrhythmia detection task using the MIT-BIH Arrhythmia Database, our model achieves an average area under the receiver-operator curve of 0.914, an improvement of +0.036 over a standard recurrent SNN, while requiring approximately $6\\times$ less energy. HG-RSNN performs comparably to non-spiking baselines while using $2$-$4\\times$ fewer parameters and $40$-$240\\times$ less estimated energy. We further show that HG-RSNN can be trained using a variant of eligibility propagation, a biologically plausible and memory-efficient approximation of backpropagation through time, with marginal loss in performance while requiring $13.5\\times$ less memory, indicating its potential for on-device learning.",
         "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2612.17247v1",
+        "link": "https://arxiv.org/abs/2612.17247v2",
         "published": "2026-12-10T18:26:17Z",
         "is_arxiv": true
       },
@@ -113943,6 +113988,15 @@
     ],
     "Datasets & Benchmarks": [
       {
+        "first_author": "Wanhong HUANG",
+        "title": "Structure Formation and Open-System Evaluation: A Unified Five-Stage Scheme for Evolving Scientific Theories, Computation, and Complex Systems",
+        "abstract": "Scientific theories, adaptive computational architectures, and socio-institutional monitoring systems operate inside open environments whose governing laws, observation channels, and normative criteria co-evolve over time. Classical methodological frameworks in empirical inference and computational benchmarking typically follow a four-stage sequence linking structure formation, forward event emission, inverse parameter estimation, and scalar evaluation. When transported outside closed stationary laboratories into shifting multi-archive settings, this four-stage architecture exhibits four interconnected structural failures: it conflates latent world dynamics with institutional visibility, collapses heterogeneous evaluation criteria into weight-sensitive scalar rankings, overextends local validity claims into fragile timeless invariants, and delegates value-laden trade-offs to automated optimization routines. This paper develops a unified mathematical, formal-verification, and algorithmic framework for structure formation and open-system evaluation organized around an explicit five-stage observable pipeline. The architecture inserts an explicitly typed Stage 3 institutional and physical recording kernel between forward event emission and inverse reconstruction, separating physical or social mechanisms from the channels through which records survive, while replacing scalar evaluation in Stage 5 with trans-boundary Dual Verdicts, non-dominated Pareto vitality profiles, horizon-stratified mortal invariants, and a strict separation between formal-relational computation, manifestational simulation, and sovereign human normative judgment. The formalism synthesizes open theories of evolving scientific languages with physically embodied event-generating systems, encompassing time-variant heterogeneous dynamical spiking neural networks, open-quantum-system spiking networks, and context-fibered self-evolving observable systems. Five theoretical pillars anchor the scheme, each proved step by step and machine-checked in Lean 4 under standard axioms alone. First, a typed categorical calculus of five-stage morphisms establishes functorial compositional soundness together with weakest-link epistemic standing ceilings, proving that omitted or uncalibrated recording kernels structurally block clear causal attribution regardless of downstream numerical fit. Second, a universal recording-confounding impossibility theorem proves that no single-archive decoder can separate shifts in latent world event rates from inverse shifts in recording completeness, accompanied by an exact constructive observational-equivalence witness. Third, a dual-archive capture–recapture identifiability and copying-bias theorem proves exact closed-form separation under two independent archives via Lincoln–Petersen and Chapman estimation, establishes the exact finite-sample union lower bound, and proves universally that positive cross-archive copying dependence induces strict downward estimation bias alongside heteroscedastic variance inflation. Fourth, a Dual-Verdict and Pareto vitality non-scalarizability theorem proves that every scalar aggregation destroys Pareto incomparability, proves that strictly positive linear weights induce arbitrary rank reversals across every incomparable pair in any dimension, and constructs non-convex Pareto optima permanently unreachable by linear scalarizers. Fifth, a horizon-stratified mortal-invariant and Register-O sovereignty theorem separates selective drift-triggered retirement from global theory collapse, enforces non-delegation of human value closures, and proves exact lossless specialization to classical four-stage scalar evaluation inside closed stationary laboratories. Six deterministic empirical studies confront the unified framework against direct classical baselines, including naive four-stage sequential detectors, robust Huber-weighted single-archive monitors, fixed-variance capture–recapture estimators, scalarized multi-criteria selectors, fixed-window sliding retraining, and unverified black-box pipelines. The empirical studies verify single-archive confounding collapse versus dual-archive recovery, quantify systematic downward bias under copying dependence, uncover a heteroscedastic variance-inflation failure mode examined through live studentized error propagation, measure severe scalar rank-reversal churn against exact Pareto-frontier invariance, illustrate selective retirement under a one-sided error monitor under exogenous drift and clock coarsening, and map a modeled lifecycle crossover under declared evaluation scores transparently documenting closed-laboratory regimes where classical four-stage scalar evaluation matches validity with substantially lower instrumentation overhead.",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "link": "https://doi.org/10.17613/vcsmp-84p03",
+        "published": "2026-12-17",
+        "is_arxiv": false
+      },
+      {
         "first_author": "Hardik Rajpal",
         "title": "Quantifying the Emergence of Population-Level Activity in Neuronal Systems",
         "abstract": "Collective neural phenomena, such as oscillations and avalanches, are high-level neural signatures observed in aggregated spiking neuronal activity that have been consistently associated with a range of cognitive functions. However, it is often hard to elucidate whether such phenomena are mere epiphenomena or have causal or informational relevance. Experimental interventions that selectively disrupt the population-level activity are difficult to design, and statistical measures to test their causal power struggle with the high-dimensionality of neuronal activity and the presence of widespread redundancy among neurons. In this work, we investigate this question by leveraging recent information-theoretic tools to identify emergent phenomena between relevant scales of neural activity. For this, we propose a computational framework combining information-theoretic and network science principles, which we use to investigate emergence in both datasets and simulations. Our approach enables characterization of emergence phenomena, identifies the relevant scales at which they take place, and elucidates the network-level mechanisms that underpin them. Results show that neuronal oscillations show substantial emergent behavior for smaller prediction delays, while critical avalanches exhibit their emergent nature at larger timescales. These results are supported by simulations, which show that the emergent signature of oscillations is facilitated by the network structure and interneuronal time-delays. Simulating a multiassembly network tuned through a critical transition further reveals that oscillations and critical avalanches are both emergent but differ in kind, downward causation being exclusive to the oscillatory regime, while critical dynamics come closest to being causally decoupled from their parts. Overall, these results highlight the role of network-level interactions between groups of neuronal assemblies as the key driver of emergent population activity in the brain.",
@@ -115709,6 +115763,28 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Theory Phonon Angular": [
+      {
+        "first_author": "Mamoru Matsuo",
+        "title": "Generalized continuum theory of phonon angular momentum in crystals",
+        "abstract": "We formulate a generalized continuum theory of phonon angular momentum in crystals by introducing a local SO(3) material frame in addition to the macroscopic displacement field. The local frame represents rotational optical degrees of freedom of the unit cell and brings acoustic displacement modes and optical rotational modes into a common long-wavelength continuum description. In the linearized limit, the co-rotated deformation gradient and the rotational gradient associated with the local material frame recover the Eringen microdeformation and wryness tensors; isotropic micropolar elasticity then appears as a special case. Rotational symmetry and Noether’s theorem determine the continuum phonon angular-momentum density, including both the displacement-polarization contribution and the intrinsic microrotation contribution. The theory further identifies the locking limit in which microrotation reduces to lattice vorticity and the improper-symmetry-breaking terms responsible for chiral phonon splitting.",
+        "venue": "Physical review. B./Physical review. B",
+        "link": "https://doi.org/10.1103/8x1s-w1zt",
+        "published": "2026-12-21",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Amplitude-Level Nlo": [
+      {
+        "first_author": "Xi-Jie Zhan",
+        "title": "Amplitude-level NLO predictions for exclusive J / ψ + γ production in ultraperipheral collisions",
+        "abstract": "Exclusive γγ → J / ψ + γ production is studied in the color-singlet channel at leading order in the heavy-quark velocity. The conventional fixed-order next-to-leading-order (NLO) result B + V, comprising Born production and its interference with the renormalized one-loop amplitude, is compared with the amplitude-level NLO result B + V + Q, defined as the full squared modulus of the Born-plus-renormalized-one-loop amplitude. At photon-photon energies W = 80 GeV and 160 GeV, the conventional spectrum becomes negative over finite high- p T intervals already at renormalization scale μ R = W, whereas the amplitude-level result remains non-negative. For p – p collisions at 14 TeV and Pb–Pb collisions at CDATA $\\sqrt{{\\boldsymbol s}_{\\bf NN}}\\,{\\bf =\\,5.52}$ TeV, Q raises the central integrated ultraperipheral rates by 11.6%–18.4%. The amplitude-level prediction reduces their renormalization-scale variation over μ R = { W /2, W, 2 W } by 36%–67% relative to conventional NLO. This numerical reduction does not extend to every differential point and does not by itself establish improved perturbative convergence. Including Q changes both the predicted integrated rates and the shapes of the differential distributions.",
+        "venue": "Chinese Physics Letters",
+        "link": "https://doi.org/10.1088/0256-307x/44/1/010201",
+        "published": "2026-12-21",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Nvhku R-Cov": [
       {
         "first_author": "Jarel Elgin Tolentino",
@@ -115717,6 +115793,17 @@
         "venue": "Nature Communications",
         "link": "https://doi.org/10.1038/s41467-026-80697-0",
         "published": "2026-12-20",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Nilpotent Loops": [
+      {
+        "first_author": "Fariha Iftikhar",
+        "title": "Enumeration of nilpotent loops by orbit counting",
+        "abstract": "In this paper, we study central extensions of nilpotent loops by elementary abelian [Formula: see text]-groups using normalized cocycles. By introducing an affine automorphism group acting on the full cocycle space, we obtain a direct correspondence between affine orbits and isomorphism classes of central extensions. This framework yields an efficient orbit-counting method for enumerating nilpotent loops. We reproduce the known results for orders less than 24, and enumerate the nilpotent loops of order 24 with center of size at least 3.",
+        "venue": "International Journal of Algebra and Computation",
+        "link": "https://doi.org/10.1142/s0218196726500839",
+        "published": "2026-12-19",
         "is_arxiv": false
       }
     ],
@@ -115879,17 +115966,6 @@
         "abstract": "Quark-gluon plasma (QGP) behaves as a strongly coupled liquid when viewed at length scales of order the inverse of its temperature and longer. However, when it is probed at sufficiently short length scales, with sufficiently high momentum-exchange, the asymptotic freedom of QCD mandates the presence of quark- and gluon-like quasiparticles. High-energy partons in jets can trigger such perturbative, high momentum-exchange 2 → 2 Molière scatterings off quasiparticles in the medium, making jets useful probes with which to study the microscopic structure of QGP. Prior to this work, as appropriate for a strongly coupled liquid, nonperturbative soft momentum-exchanges between jet partons and the hydrodynamic droplet of QGP produced in a heavy-ion collision, as well as the wakes that jets excite in the droplet, had been accounted for in the hybrid strong/weak coupling model of jet quenching. Here, we present a full calculation of Molière scattering and describe how it is implemented in the Hybrid Model. Molière scattering off a quasiparticle in the medium results in the deflection of the jet parton and the excitation of a parton from the thermal medium that recoils after being kicked. The scattered jet parton and the recoil parton continue to propagate through the QGP, lose energy and momentum, excite wakes, and may further re-scatter. Using the Hybrid Model, we study how Molière scatterings impact a variety of observables including jet shapes and fragmentation functions, the Soft Drop splitting angle R g, jet girth g, and observables that focus on the number and angular distribution of subjets within jets. We demonstrate that photon-tagged jets provide a particularly sensitive probe: selecting events by the photon energy mitigates the selection bias inherent in inclusive jet measurements and enhances sensitivity to rare large-angle scatterings. We find that Molière scatterings broaden both the R g and g distributions when jets significantly softer than the photon are included. Our results point the way towards distinctive model-independent experimental signatures of hard scattering of jet partons off quasiparticles in QGP.",
         "venue": "Journal of High Energy Physics",
         "link": "https://doi.org/10.1007/jhep12(2026)110",
-        "published": "2026-12-11",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Nilpotent Loops": [
-      {
-        "first_author": "Fariha Iftikhar",
-        "title": "Enumeration of Nilpotent Loops by Orbit Counting",
-        "abstract": "We study central extensions of nilpotent loops by elementary abelian p-groups using normalized cocycles. By introducing an affine automorphism group acting on the full cocycle space, we obtain a direct correspondence between affine orbits and isomorphism classes of central extensions. This framework yields an efficient orbit-counting method for enumerating nilpotent loops. We reproduce the known results for orders less than 24, and enumerate the nilpotent loops of order 24 with center of size at least 3.",
-        "venue": "International Journal of Algebra and Computation",
-        "link": "https://doi.org/10.1142/s0218196726500839",
         "published": "2026-12-11",
         "is_arxiv": false
       }
@@ -116074,6 +116150,15 @@
         "venue": "Zenodo (CERN European Organization for Nuclear Research)",
         "link": "https://doi.org/10.5281/zenodo.24952533",
         "published": "2026-12-07",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Dharmesh Raju Rudraraju",
+        "title": "Securing Autonomous Agentic AI Workflows Against Prompt Injection and Privilege Escalation",
+        "abstract": "Autonomous AI agents that read email, browse the web, call tools, and delegate to other agents turn a model's text-following behaviour into real-world actions. This makes prompt injection, where attacker-controlled content is mistaken for instructions, a direct route to data exfiltration, record tampering, and privilege escalation. Defences that try to make the model itself resistant are probabilistic and have been shown to fail against adaptive attackers. This paper takes the complementary position that an agent should be secured by the enforcement layer around the model, on the assumption that the model can be manipulated. It proposes a threat model and an attack taxonomy for agentic workflows, defines six defence designs from prompt-level filtering to a layered architecture of scoped capabilities, plan-locking, information-flow labels, and targeted human confirmation, and evaluates them in a simulated agent environment with eight tasks, fifteen tools at four privilege levels, and eight attack classes. The model is represented as a stochastic policy that follows an injected instruction with a given probability, and the defences are deterministic policy code. Without defences, attacks succeeded in about 60% of episodes at a follow probability of 0.6 and 77% for persistent memory poisoning. Prompt-level defences reduced this to 3% to 4% for tool-output injection but not for memory poisoning, and their effectiveness fell as detector recall fell (3.6% to 23.9% mean success from recall 0.85 to 0). Tool allowlists blocked out-of-scope tools but left in-scope abuse at 60%. Plan-locking with information-flow labels reduced every attack to zero except in-scope record tampering (30%), whereas scoped capabilities alone left exfiltration to a compromised known contact at 60%. A layered design combining them with targeted human confirmation held mean attack success at 1.1% at a follow probability of 0.6 and at 1.8% at 0.9, with 99% task completion and 0.5 confirmations per task, but its residual attack, in-scope tampering, depended linearly on how often users approve malicious requests. The results come from a simulation whose outcomes follow from the encoded policy semantics, and they should be read as an analysis of coverage and trade-offs, not as measurements of real agents.",
+        "venue": "Mathematics for Applications",
+        "link": "https://doi.org/10.66838/ma.252",
+        "published": "2026-11-25",
         "is_arxiv": false
       },
       {
@@ -116834,17 +116919,6 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Slay-Ing Oversplitting Errors": [
-      {
-        "first_author": "Sai Koukuntla",
-        "title": "SLAy-ing oversplitting errors in high-density electrophysiology spike sorting",
-        "abstract": "High-density electrophysiological probes produce simultaneous recordings of hundreds of single neurons, enabling studies of neuronal populations at high spatiotemporal resolution. Drawing scientific insights from these large-scale data first requires spike sorting to identify the timing and neuronal identity of the recorded action potentials. While scalable, automated spike sorters systematically oversplit spikes from individual ground-truth neurons into multiple detected units-errors that require time-consuming manual curation to correct. Here we introduce the Spike-sorting Lapse Amelioration System (SLAy), an algorithm that uses spike waveform similarity and cross-correlogram metrics to automatically merge oversplit units. Across a range of animal models, brain regions and probe geometries, SLAy recovers ~97% of merges identified by human curators, and human curators agree with ~90% of SLAy's merges. SLAy also identifies valid merges that human curators miss initially. When used alongside automated unit quality labeling, SLAy enables reliable, fully automated spike-sorting curation, a critical capability as electrophysiological recordings grow rapidly in scale.",
-        "venue": "Nature Methods",
-        "link": "https://doi.org/10.1038/s41592-026-03311-7",
-        "published": "2026-12-01",
-        "is_arxiv": false
-      }
-    ],
     "Topic: Autoresearch Rest Framework": [
       {
         "first_author": "Sebastian Senge",
@@ -116854,6 +116928,17 @@
         "link": "https://doi.org/10.48550/arxiv.2612.01141",
         "published": "2026-12-01",
         "is_arxiv": true
+      }
+    ],
+    "Topic: Slay-Ing Oversplitting Errors": [
+      {
+        "first_author": "Sai Koukuntla",
+        "title": "SLAy-ing oversplitting errors in high-density electrophysiology spike sorting",
+        "abstract": "High-density electrophysiological probes produce simultaneous recordings of hundreds of single neurons, enabling studies of neuronal populations at high spatiotemporal resolution. Drawing scientific insights from these large-scale data first requires spike sorting to identify the timing and neuronal identity of the recorded action potentials. While scalable, automated spike sorters systematically oversplit spikes from individual ground-truth neurons into multiple detected units-errors that require time-consuming manual curation to correct. Here we introduce the Spike-sorting Lapse Amelioration System (SLAy), an algorithm that uses spike waveform similarity and cross-correlogram metrics to automatically merge oversplit units. Across a range of animal models, brain regions and probe geometries, SLAy recovers ~97% of merges identified by human curators, and human curators agree with ~90% of SLAy's merges. SLAy also identifies valid merges that human curators miss initially. When used alongside automated unit quality labeling, SLAy enables reliable, fully automated spike-sorting curation, a critical capability as electrophysiological recordings grow rapidly in scale.",
+        "venue": "Nature Methods",
+        "link": "https://doi.org/10.1038/s41592-026-03311-7",
+        "published": "2026-12-01",
+        "is_arxiv": false
       }
     ],
     "Topic: Early Congestion Warning": [
@@ -117745,6 +117830,17 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Euroqol Toddler Infant": [
+      {
+        "first_author": "Janine Verstraete",
+        "title": "Multinational content validity testing of the experimental EuroQol Toddler and Infant Populations (EQ-TIPS)",
+        "abstract": "This study evaluated the content validity of the EuroQol Toddler and Infant Populations (EQ-TIPS), an experimental generic proxy-reported Health-Related Quality of Life (HRQoL) instrument, to inform potential refinement of its descriptive system. Seventy-nine caregivers of children aged 0–3 years were recruited from eight countries (Argentina, Australia, Canada, Egypt, Germany, Singapore, South Africa, and UK) for two focus groups per country. A standard topic guide facilitated discussions of the EQ-TIPS experimental modified version 2.0, which included eight items: “movement”, “play”, “pain”, “communication”, “social relationships”, “feeding/eating”, “sleeping”, and “emotions”. Focus groups were recorded, transcribed and analysed using a standardised a priori framework examining comprehensibility, relevance and comprehensiveness. Country-level public and patient involvement supported the project throughout. Most participants were mothers, with diverse representation across children’s age groups and health conditions. Overall, participants considered EQ-TIPS comprehensive and relevant for measuring their child’s HRQoL. “Movement” had the highest level of comprehensibility (84%) when compared to the intended meaning, while other items were interpreted more narrowly. Item relevance was highest (>65%) for “movement”, “emotions”, “pain”, and “sleeping”. Participants suggested improvements for item comprehensibility and relevance. For example, “emotions” was interpreted as either expression or regulation, not both; regulation was deemed more appropriate for the target ages. The “pain” item required further clarification to focus on presence/severity of pain rather than expression. “Feeding/eating” was often seen as caregiver-led and needed better description, especially for infants. “Social relationships” and “communication” relevance were questioned due to perceived overlap. Suggestions included rewording “play” to reduce the overlap with “social relationships”, and to include cognitive aspects, thereby improving relevance. Eleven additional dimensions were identified, but mentions were infrequent: for example, cognition ( n = 4), behaviour ( n = 4), growth ( n = 3), and bowel habits ( n = 2). The study proposed modifications to enhance the content validity of EQ-TIPS across infants and toddlers with diverse health conditions, supporting refinement of the descriptive system.",
+        "venue": "Health and Quality of Life Outcomes",
+        "link": "https://doi.org/10.1186/s12955-026-02672-z",
+        "published": "2026-11-28",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Tws-V Traceable Visual": [
       {
         "first_author": "Zoe Li",
@@ -117997,6 +118093,15 @@
       }
     ],
     "Diffusion Models": [
+      {
+        "first_author": "Linghao Feng",
+        "title": "Spiking Integrated Diffusion Distillation with Memory Consolidation Enhancement",
+        "abstract": "Spiking mechanisms are a fundamental property of biological neurons, and they differ substantially from the continuous activation functions adopted in modern deep learning paradigms. In this work, we explore the effectiveness of incorporating spiking mechanisms into diffusion distillation, which aims to accelerate diffusion sampling by reducing the number of denoising steps. To this end, we design a Dual-Compartment Leaky Integrate-and-Fire (DLIF) neuron model that integrates a discrete spiking pathway with a continuous activation pathway, thereby unifying event-driven dynamics with continuous activation to facilitate diffusion distillation. Inspired by the analogy between teacher-student distillation and memory consolidation of hippocampus, we introduce a replay-driven distillation strategy to further enhance spiking diffusion distillation. We theoretically show that the spiking mechanism enhances the generalization and robustness, and further establish how it benefits the replay process at the macro level. Experimental results demonstrate the effectiveness of both the spiking mechanism and the replay strategy for diffusion distillation. Compared with existing diffusion acceleration methods and spiking-based diffusion paradigms, our approach achieves a superior trade-off among sampling efficiency, computational cost, and generation quality. Code is available at https://github.com/Caelum2000/sdifftill.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.33929v1",
+        "published": "2026-12-21T03:32:57Z",
+        "is_arxiv": true
+      },
       {
         "first_author": "Sourav Dey",
         "title": "Spin dynamics and polarization in relativistic systems: recent developments",
@@ -118717,17 +118822,6 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Amplitude-Level Nlo": [
-      {
-        "first_author": "Xi-Jie Zhan",
-        "title": "Amplitude-level NLO predictions for exclusive J / ψ + γ production in ultraperipheral collisions",
-        "abstract": "Exclusive γγ → J / ψ + γ production is studied in the color-singlet channel at leading order in the heavy-quark velocity. The conventional fixed-order next-to-leading-order (NLO) result B + V, comprising Born production and its interference with the renormalized one-loop amplitude, is compared with the amplitude-level NLO result B + V + Q, defined as the full squared modulus of the Born-plus-renormalized-one-loop amplitude. At photon-photon energies W = 80 GeV and 160 GeV, the conventional spectrum becomes negative over finite high-pT intervals already at renormalization scale μ R = W, whereas the amplitude-level result remains non-negative. For p - p collisions at 14 TeV and P b - P b collisions at √ s NN = 5.52 TeV, Q raises the central integrated ultraperipheral rates by 11.6%–18.4%. The amplitude-level prediction reduces their renormalization-scale variation over μ R = { W /2, W, 2 W } by 36%–67% relative to conventional NLO. This numerical reduction does not extend to every differential point and does not by itself establish improved perturbative convergence. Including Q changes both the predicted integrated rates and the shapes of the differential distributions.",
-        "venue": "Chinese Physics Letters",
-        "link": "https://doi.org/10.1088/0256-307x/44/1/010201",
-        "published": "2026-11-26",
-        "is_arxiv": false
-      }
-    ],
     "Topic: Biology Quantum": [
       {
         "first_author": "Lea Gassab",
@@ -118783,17 +118877,6 @@
         "venue": "Physics Letters B",
         "link": "https://doi.org/10.1016/j.physletb.2021.136453",
         "published": "2021-06-17",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Theory Phonon Angular": [
-      {
-        "first_author": "Mamoru Matsuo",
-        "title": "Generalized continuum theory of phonon angular momentum in crystals",
-        "abstract": "We formulate a generalized continuum theory of phonon angular momentum in crystals by introducing a local SO(3) material frame in addition to the macroscopic displacement field. The local frame represents rotational optical degrees of freedom of the unit cell and brings acoustic displacement modes and optical rotational modes into a common long-wavelength continuum description. In the linearized limit, the co-rotated deformation gradient and the rotational gradient associated with the local material frame recover the Eringen microdeformation and wryness tensors; isotropic micropolar elasticity then appears as a special case. Rotational symmetry and Noether’s theorem determine the continuum phonon angular-momentum density, including both the displacement-polarization contribution and the intrinsic microrotation contribution. The theory further identifies the locking limit in which microrotation reduces to lattice vorticity and the improper-symmetry-breaking terms responsible for chiral phonon splitting.",
-        "venue": "Physical review. B./Physical review. B",
-        "link": "https://doi.org/10.1103/8x1s-w1zt",
-        "published": "2026-11-25",
         "is_arxiv": false
       }
     ],
@@ -118901,17 +118984,6 @@
         "link": "https://doi.org/10.1103/bjgq-58yt",
         "published": "2026-11-23",
         "is_arxiv": false
-      }
-    ],
-    "Topic: Community Detection": [
-      {
-        "first_author": "Guojun Zhu",
-        "title": "Directed Hypergraphs: Tensor Representation, Embedding Modeling, and Community Detection",
-        "abstract": "Directed hypergraphs, in which each hyperedge connects a set of tail nodes to a set of head nodes, are the natural representation for many-to-many interactions in citation networks, metabolic pathways, and group communications. Despite their broad applicability, community detection for directed hypergraphs remains statistically underdeveloped: most existing methods either collapse hyperedges into pairwise edges, treat the two sides as interchangeable, or require the number of communities to be known. We propose a statistical framework for simultaneous embedding and community detection in nonuniform directed hypergraphs. The method allows each node to have distinct roles as a source and as a target, accommodates varying hyperedge sizes, and automatically determines the unknown numbers of communities on both sides, which need not be equal, through a fusion-penalized likelihood. We establish consistency of the estimated numbers of communities, exact recovery of both membership structures, and consistent probability tensor estimation. We further show that exact recovery is attainable without knowing the numbers of communities by a procedure that does not rely on any particular local solution, and we complement the upper bounds with a minimax lower bound for probability tensor estimation and a necessary condition for exact recovery. To ground the methodology, we construct the Cross-Statistics Citation Network, a new large-scale corpus linking Statistics with Biology, Computer Science, and Economics. Applying our method to this corpus reveals source and target roles of author communities in cross-field knowledge flow, and a pairwise representation of the same citations partly merges these roles.",
-        "venue": "arXiv",
-        "link": "https://doi.org/10.48550/arxiv.2611.29655",
-        "published": "2026-11-22",
-        "is_arxiv": true
       }
     ],
     "Topic: Elliptic Problems": [
@@ -120864,6 +120936,17 @@
         "venue": "arXiv",
         "link": "https://arxiv.org/abs/2612.08109v2",
         "published": "2026-11-23T09:39:14Z",
+        "is_arxiv": true
+      }
+    ],
+    "Topic: Community Detection": [
+      {
+        "first_author": "Guojun Zhu",
+        "title": "Directed Hypergraphs: Tensor Representation, Embedding Modeling, and Community Detection",
+        "abstract": "Directed hypergraphs, in which each hyperedge connects a set of tail nodes to a set of head nodes, are the natural representation for many-to-many interactions in citation networks, metabolic pathways, and group communications. Despite their broad applicability, community detection for directed hypergraphs remains statistically underdeveloped: most existing methods either collapse hyperedges into pairwise edges, treat the two sides as interchangeable, or require the number of communities to be known. We propose a statistical framework for simultaneous embedding and community detection in nonuniform directed hypergraphs. The method allows each node to have distinct roles as a source and as a target, accommodates varying hyperedge sizes, and automatically determines the unknown numbers of communities on both sides, which need not be equal, through a fusion-penalized likelihood. We establish consistency of the estimated numbers of communities, exact recovery of both membership structures, and consistent probability tensor estimation. We further show that exact recovery is attainable without knowing the numbers of communities by a procedure that does not rely on any particular local solution, and we complement the upper bounds with a minimax lower bound for probability tensor estimation and a necessary condition for exact recovery. To ground the methodology, we construct the Cross-Statistics Citation Network, a new large-scale corpus linking Statistics with Biology, Computer Science, and Economics. Applying our method to this corpus reveals source and target roles of author communities in cross-field knowledge flow, and a pairwise representation of the same citations partly merges these roles.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2611.29655",
+        "published": "2026-11-22",
         "is_arxiv": true
       }
     ],
