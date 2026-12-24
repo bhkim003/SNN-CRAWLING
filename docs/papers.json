@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-23T00:24:19.462211+00:00",
+  "generated_at_utc": "2026-12-24T00:24:15.930820+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30841,
+  "total_papers": 30852,
   "categories": {
     "LLM": [
       {
@@ -15,6 +15,15 @@
         "link": "https://doi.org/10.1145/3845814.3850063",
         "published": "2027-04-10",
         "is_arxiv": false
+      },
+      {
+        "first_author": "Si Yong Lee",
+        "title": "Firefly: Multiplier-Free Spiking State-Space Models for Bit-Exact Parallel On-Device Deployment",
+        "abstract": "Spiking neural networks promise multiplier-free inference, but in practice their recurrences and projections still perform real multiplies, and the claimed efficiency is simulated rather than measured on hardware. We present Firefly, a spike-driven state-space model that we deploy as a fully multiplier-free integer pipeline, bit-exact on a real neuromorphic system-on-chip (SoC). Every heavy weight layer consumes binary spikes and the inter-block residual is itself a spike stream, so the backbone is accumulate-only; two-term additive powers of two then remove the last scalar multiplies, leaving no multiplier anywhere in the spike core, without retraining and within +0.42/+0.13/-0.11 pp of multiply-using int8 accuracy. Two design choices make this deployment exact and parallel: a gated soft-reset core written as a fixed-point iterate, so the parallel scan used in training and the sequential sweep used at inference evaluate the same recurrence (zero label-level train-deploy gap, bit-exact in integer arithmetic); and an input-projected gate, decoupled from the recurrent state, whose integer logit reduces consistently across channel-partitioned cores. Across PTB, ADFTD, and PTB-XL, trained FP32 Firefly matches the strongest transformer baselines at 11-110x fewer parameters and 1-3 orders of magnitude lower estimated energy by op count (while outperforming a prior spike-based SSM by +6.8 pp on PTB), and we verify the hardware claims directly: the on-device integer firmware is bit-exact against the integer reference on every full test set (PTB, ADFTD, PTB-XL) and stays within 0.2-0.9 pp of FP32 accuracy on each (on PTB, 87.18% FP32; 86.99% multiply-using int8, 87.41% multiplier-free); the channel-parallel mapping that the input-projected gate makes possible runs at 0.44 s/sample, an 8.38x end-to-end speedup over the scalar layer-partitioned baseline (2.40-2.66x from parallel mapping alone).",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.36394v1",
+        "published": "2026-12-22T06:39:08Z",
+        "is_arxiv": true
       },
       {
         "first_author": "Sihang Guo",
@@ -75,8 +84,8 @@
         "title": "No One-Size-Fits-All: Context-Shaped Neuronal Differentiation for Fully Spike-Driven LLM Conversion",
         "abstract": "Converting pretrained large language models (LLMs) into spiking neural networks (SNNs) offers a path toward event-driven inference. Existing fully spike-driven conversion methods, however, typically share an interval partition and temporal code across instances of a nonlinear primitive. We call this a phenotype-context mismatch when instances across layers and module sites differ in afferent distribution and downstream sensitivity to matched local approximation errors. We introduce Context-Shaped Neuronal Differentiation (CSND), an offline conversion framework that specializes spiking phenotypes while preserving fixed population routing. CSND first groups compatible primitive instances by afferent distribution and downstream sensitivity. It then uses a Context-Aware Gated Neuron (CAGN) to allocate a fixed branch budget according to input frequency, local best-affine complexity, and downstream sensitivity. A BitWeave Neuron decodes bounded-order spike co-occurrences without increasing the simulation horizon, while Circuit-Aware Joint Refinement calibrates interacting populations within Softmax and normalization modules. Population assignments, routing rules, interval boundaries, and parameters are fixed before inference. Across four Qwen3.5 model scales and ten zero-shot tasks, CSND at $T=8$ improves mean accuracy by 0.98 percentage points and lowers perplexity on all 12 model-corpus pairs compared with Global-FS at $T=16$, while remaining within 0.12 percentage points of the artificial neural network (ANN) mean. On Qwen3.5-27B, CSND reaches 70.17% mean accuracy, 0.24 percentage points above the ANN.",
         "venue": "arXiv",
-        "link": "https://arxiv.org/abs/2612.16361v1",
-        "published": "2026-12-10T08:47:13Z",
+        "link": "https://doi.org/10.48550/arxiv.2612.16361",
+        "published": "2026-12-10",
         "is_arxiv": true
       },
       {
@@ -202,6 +211,15 @@
         "abstract": "",
         "venue": "Communications in computer and information science",
         "link": "https://doi.org/10.1007/978-981-92-8146-6_20",
+        "published": "2026-11-24",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Jinyao Shen",
+        "title": "Qiansui: System Design of a Pocket-Sized Spiking Network Instance with a Remote Language Channel",
+        "abstract": "We describe the complete design of a two-part system: a spiking network instance embodied on a consumer handheld, and a host-side layer that supplies its world, its records and its speech. The body is a 256-neuron network in two pools running five epochs per second on an ESP32-S3 at 240 MHz, with two analogue senses, a 56-key keyboard, a 240×135 display that renders Chinese from an embedded bitmap font, a battery gauge, checkpointed identity across the chip's low-power state, and a serial protocol. The host layer provides world channels (a library on disk, a local language model), a metabolic ledger, a homeostatic controller, a self-model, tools, and an append-only archive. The body has run 65,080 subjective epochs across dozens of low-power cycles without losing identity. We report the measured numbers (5.0 epochs/s; 16–17 MMAC/s for scalar int8) and the five implementation faults that cost the most time: an uncalibrated ADC that returns plausible garbage, a truncate-then-write identity file that erased 3,400 epochs of age, a 2.44× speed loss from a default clock setting, an idle time-out measured in subjective rather than wall-clock time, and a keypad that reports nothing until three matrix registers are written. A 0.5-billion-parameter model cannot run on the board: 250 MiB at 4 bits against 8 MiB of flash. Correction in this version: the network scale is stated correctly. The full-scale instance is N = 94 x 94 = 8836 (four pools of 2209); the detailed 600-epoch case study is a reduced N = 1024 instance, because a full-scale run costs about twenty times more per epoch. All reported numbers are unchanged. Correction: the cost attribution in this version is measured, not assumed. A two-epoch profile puts 14.33 s in the step routine and under 0.02 s in every instrument combined, so the earlier statement that instrumentation dominates an awake epoch is withdrawn; the limit on repeated verification is the step routine. All other numbers are unchanged.",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "link": "https://doi.org/10.5281/zenodo.24487007",
         "published": "2026-11-24",
         "is_arxiv": false
       },
@@ -20257,6 +20275,15 @@
         "is_arxiv": true
       },
       {
+        "first_author": "Ravish Kumar Raj",
+        "title": "Reconfigurable multistate MRAM synapses with vortex STNO-based neurons for scalable in-memory convolutional neural networks",
+        "abstract": "Magnetic tunnel junction (MTJ)-based magnetic random-access memory (MRAM) is a promising platform for neuromorphic and in-memory computing owing to its non-volatility, high endurance, fast switching dynamics and CMOS compatibility. However, conventional spin-transfer torque and spin-orbit torque MRAM implementations for neural networks often suffer from large latency, thermal instability and significant read-write overheads. Here, we demonstrate a unified multistate MRAM-spin-torque nano-oscillator (STNO) architecture that integrates synapses and neurons on a single chip for hardware-aware convolutional neural network (CNN) computing. The system employs 1×8 multistate MRAM arrays as programmable synapses coupled with a vortex-based STNO neuron, enabling individual and collective programming through field-line-driven write channels. Multiple configurable resistance states are achieved by tuning internal and external magnetic fields together with bias currents, allowing quantized positive and negative synaptic weights for configurable kernels and pooling operations. The proposed architecture is evaluated through CNN simulations on MNIST, SVHN, CIFAR-10, Google Speech Commands (GSC) and RadioML datasets, achieving accuracies of 99.76%, 87.93%, 78.14%, 87.96%, and 56.46%, respectively. Based on fabricated device dimensions, the proposed computational core, excluding CMOS peripheral circuits, occupies ~6171.2 µm² with an estimated energy consumption of 200.08 pJ per classification cycle for MNIST, highlighting its potential for scalable and low-power neuromorphic computing.",
+        "venue": "Communications Engineering",
+        "link": "https://doi.org/10.1038/s44172-026-00821-2",
+        "published": "2026-12-08",
+        "is_arxiv": false
+      },
+      {
         "first_author": "Venkatesh Swaminathan",
         "title": "Maya-Vaidya P13 (Raktapa): A wave of energy failure in spiking networks that share a thin supply: greed or plain shortage starts it, spare supply stops only the shortage",
         "abstract": "Maya-Vaidya P13: Raktapa (रक्तप; Sanskrit for “blood-drinker”, Monier-Williams 1872; used here as a label only) asks whether harm can travel between spiking networks that share one energy supply. Brain tissue draws on a shared blood supply, and neuromorphic chips share power among the programs they run; in both, one part taking more than its share is a familiar worry. This work asks a narrow question in a model: if one network of spiking neurons is greedy, does the harm stay with its neighbour, or does it reach networks that never touch it? The substrate is four “islands” of 300 leaky integrate-and-fire neurons, each neuron with its own energy budget (the neuron and energy equations of Maya-Vaidya P12, unchanged, ageing off), joined in a chain by channels that move supply towards the island that pulls harder. Every island follows one rule, to pull harder as it starves, and starving neurons fire more because their resting potential rises, an assumption carried over from P12. Only one island, the vampire V, is greedy. Switches turn the hunger rule and the energy-to-excitability drift on and off. 20 seeds per arm, pure NumPy/SciPy on a two-core CPU. (1) The readout was tested before it was trusted. The turning detector flagged planted turning in 20/20 seeds and impossible turning in 0/20 at the main setting, and passed in 5 of 9 cells; the other 4 are below its detection floor and are never read as “no spread”. A world with no vampire stays healthy at 20% and 10% spare supply (19/20 and 19/20 seeds) and fails below that (16/20 at 5%, 0/20 at 0). (2) Harm reaches islands that never touch the vampire. With 10% spare supply, a vampire of greed 2 stays as healthy as control (1.5% of its neurons dead) but kills 57.9% of its neighbour H1, 48.5% of H2 and 64.1% ± 10.0% of H3, two islands away, against 1.6% ± 1.5% in control (two-sided Wilcoxon signed-rank, paired by seed, p = 8.8 × 10⁻⁵, n = 20). (3) The spread needs both rules, and the drift sets its reach. The hunger rule alone protects the neighbour (H1 0.5%); the drift alone spreads two steps in 1/20 seeds; both together in 20/20 (Fisher’s exact test, p = 3.0 × 10⁻¹⁰). H3 loses 0.4%, 34.5%, 64.1% and 81.0% as the drift rises from 0 to 0.25, 0.45 and 0.70. (4) Removing the greed changes no death. Setting the vampire’s greed back to 1 at night 20 leaves every death unchanged, in every island and seed (Wilcoxon p = 1): the damage shows hysteresis. (5) Near the supply limit, a plain shortage starts the same wave. Cutting H1’s supply by 18.7% for 20 nights, the size the vampire took, with no greed anywhere, collapses 13 of 20 chains: H3 loses 44.6% ± 33.1% against 1.6% (Holm p = 0.0059), not distinguishable from the vampire arm (Holm p = 0.2). The source island dies too (49.7%, against 1.5% when it is the vampire): greed decides who survives, not whether the collapse happens. (6) Spare supply stops only the shortage. With 20% spare supply, cuts of the same kind leave every island identical to control in every seed, and H3 is protected (1.6% at greed 2 and 1.6% at greed 3, against 1.6%). But greed still kills 25.6% (greed 2) and 53.4% (greed 3) of the vampire’s neighbour, against 0.9% (raw p = 9.8 × 10⁻⁴ and 8.8 × 10⁻⁵; descriptive). (7) Arrival time decides a newcomer’s fate. Two healthy islands that join the chain after the wave lose 1.1% and 1.2%, as in control; joining while it moves, they lose 43.1% and 61.8% (Wilcoxon p = 8.8 × 10⁻⁵). Reported against itself. The design, the readouts and six kill conditions were fixed in writing before any run (LOCK_01, 3 December 2026), and two later amendments (LOCK_02 and LOCK_03, 4 December 2026) were each fixed before the runs they govern. The kill conditions are published with their verdicts, including those that did not go the author’s way. K0 — FAILED below 10% spare supply: there, ordinary islands turn on each other with no vampire, so vampire arms were run only where K0 passes. K3 — met but fragile: two-step spread in 20/20 and 19/20 seeds, but at greed 2 only 4/20 if an island must keep taking for 4 nights instead of 3; the main evidence was therefore moved to the threshold-free deaths at a distance, and that move is post hoc. K4 — the prediction failed: hysteresis. No stopping rule stopped the spread cleanly (a flow cap removed the second step in 0/20 seeds; a pull cap failed the healthy control; a supply floor met the locked rule at greed 3 (19/20) but not at greed 2 (18/20), and still let H3 lose 24.9% at greed 2, so no rule is counted as a real stop). The adversary pass was written after the first results; its sharpest objection, that the vampire might be only a spark, was tested by LOCK_02 and turned out to be right near the supply limit, and the headline changed. No biological novelty is claimed. The real patterns named in the paper (reversed Robin Hood syndrome in stroke, spreading depolarisation, tumours that take from nerves, cascading failure in infrastructure networks) are parallels, not claims. The closest model is a Kuramoto-oscillator preprint by Kroma-Wiley and colleagues in which one population starves another through a shared bath; it has no spikes, no per-neuron energy and no test of whether a drained population turns on a third. The contribution is that test, in spiking networks. Confounds stated plainly: one small world (chains of four islands, one network recipe, 60 nights, two supply margins); the hunger rule and the drift are assumptions; the channel equation is invented; constants carried over from P12 were not varied; supply is a flow, not a store; several arms split into seeds that collapse and seeds that do not, so every figure shows every seed; and cited findings were checked through tool summaries of full texts or abstracts, not read word by word. Scope-lock per Maya-Meta P2 (DOI 10.5281/zenodo.20621503): a reproducible signature within THIS architecture under THIS protocol — Property, not Law. Try it. Open the interactive dashboard in your web browser, with its plain-language FAQ; nothing to download. It replays every seed night by night and computes nothing new; its data are the results file behind Figures 1–3, 4A–B and 5, embedded unchanged. Reproducibility: the code, all 20 seeds of every arm, the per-seed results, the three locks, the equations (E1–E15), the adversary pass, the citation check and a reproduction test suite are kept together in the IPNL repository for this paper. The repository is private; access is available on request. MEDICAL ADVISORY: a model result only — NOT a medical device, NOT clinical decision support, NOT medical advice, and not a claim about any patient or any chip. No drug or treatment is evaluated. For medical emergencies in India: 112. Series: Part of the Maya-Vaidya Series — neuromorphic AI for clinical neuroscience. India-first. P13 builds on the neuron and energy model of P12 (Nidāna, concept DOI 10.5281/zenodo.24712416). Links: GitHub Repository | Full Series Index — immanispraeses.com | Code and data: private repository, available on request — research@immanispraeses.com Venkatesh Swaminathan · Candidate for M.Sc. (Data Science and AI), BITS Pilani · founder@immanispraeses.comImmanis Praeses Niralamba Learning Labs, Bengaluru, India · Immanis Praeses Niralamba Learning Labs Private Limited · CIN U72100KA2026PTC227157 · Udyam UDYAM-KR-02-0138043 · DPIIT-recognised startup, certificate DIPP291539 · ORCID: 0000-0002-3315-7907 · Canary: MayaNexusVS2026NLL_BengaluruContinuing the work published as Nexus Learning Labs, 2025–2026.",
@@ -20266,7 +20293,7 @@
         "is_arxiv": false
       },
       {
-        "first_author": "James B. Aimone",
+        "first_author": "James Bradley Aimone",
         "title": "A structure-trace framework for identifying neuromorphic computing advantages",
         "abstract": "Neuromorphic computing is often proposed as a low-power alternative to conventional architectures, but its value proposition remains difficult to state precisely. We introduce a framework that distinguishes the instantiated structure of a neuromorphic algorithm from its realized execution trace and use this distinction to analyze time, footprint, and energy scaling. In the ideal parallel limit, neuromorphic time and footprint obey the same depth-size trade-offs that govern classical parallel computation, implying no generic asymptotic time or space advantage from \"being neuromorphic.\" The central difference is energy: Because neuromorphic execution is fully event-driven, energy scales with realized activity rather than scheduled work. This produces conditional advantages when computation is expressed with sparse, decaying, or heterogeneous traces relative to the circuit structure. The resulting picture is that neuromorphic computing is best understood as a trace-sensitive architecture: Its advantages arise not from neural implementation or spike-based representations alone but from computations whose realized activity is substantially smaller than their instantiated interaction structure.",
         "venue": "Science Advances",
@@ -48773,6 +48800,15 @@
     ],
     "Surrogate Gradient": [
       {
+        "first_author": "Koy Chong Ng Kee Kwong",
+        "title": "Learning complex temporal dependencies via local synaptic plasticity",
+        "abstract": "The ability to extract and exploit temporal structure across diverse tasks is central to human cognition. Neuroscientists have typically relied on recurrent neural networks (RNNs) trained with backpropagation through time (BPTT) when modelling neural and behavioural processes such as decision-making and motor control. However, this algorithm has limited biological plausibility, hence the computational principles underlying efficient learning of temporal dependencies remain unresolved. Here, we investigate temporal predictive coding (tPC), a recently proposed framework that extends predictive coding to the temporal domain while preserving local Hebbian update rules. We analyse and extend tPC to establish its relationship with several influential computational models of learning in RNNs, including BPTT, reservoir computing, and eligibility propagation (e-prop). We first demonstrate structurally equivalent weight update rules between tPC and tBPTT1, a variant of BPTT in which gradients are propagated only one time step into the past. We then show that tPC can leverage reservoir dynamics to encode short-range temporal context, and simultaneously sculpt neural trajectories in state space to support downstream readout. We further demonstrate that hierarchical recurrent dynamics can facilitate learning of more complex temporal dependencies, while additionally conferring robustness to strong distractors. Finally, we show that tPC networks can be augmented with biologically inspired eligibility traces to solve temporally extended context-dependent tasks. Together, these results reveal that relatively simple recurrent networks governed by local plasticity can support temporal learning in more complex settings than previously appreciated.",
+        "venue": "PLoS Computational Biology",
+        "link": "https://doi.org/10.1371/journal.pcbi.1014545",
+        "published": "2026-12-22",
+        "is_arxiv": false
+      },
+      {
         "first_author": "Mohammadnavid Ghader",
         "title": "Federated Learning with Locally Learned Spiking Neural Networks",
         "abstract": "Federated learning (FL) enables collaborative model training across distributed clients while keeping local data decentralized, making it attractive for privacy-sensitive and resource-constrained applications. However, conventional FL approaches predominantly rely on backpropagation-based artificial neural networks, which can impose substantial computational requirements on edge devices. Spiking Neural Networks (SNNs) offer an energy-efficient alternative by processing information through sparse, event-driven neuronal activity. However, the use of non-backpropagation-based SNN learning algorithms does not typically result in models with high accuracy. On the other hand, employing SNNs trained using global backpropagation algorithms can incur substantial computational and operational costs. This paper presents a federated learning framework with layer-wise locally learned spiking neural networks, in which client-side model training is performed using local learning mechanisms without requiring conventional end-to-end backpropagation. Each participating client independently updates its local SNN using information available at the corresponding layers or neurons and periodically communicates the resulting model parameters or updates to a central server for aggregation. This approach combines the decentralized learning paradigm of FL with the event-driven and potentially energy-efficient computation of SNNs, while reducing the dependence on global gradient propagation. The proposed framework is evaluated on spiking benchmark datasets and the experimental results demonstrate the effectiveness of integrating local-learning-based SNNs into federated learning frameworks and underscore their potential for enabling computationally efficient decentralized learning on resource-constrained edge devices.",
@@ -60872,6 +60908,15 @@
         "venue": "Journal of nano research",
         "link": "https://doi.org/10.4028/www.scientific.net/jnanor",
         "published": "2026-12-09",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Jeong Yoon Jang",
+        "title": "Prognostic Value of AI-Enabled Electrocardiography for All-Cause Mortality and Major Adverse Cardiovascular Events: Systematic Review and Meta-Analysis",
+        "abstract": "BACKGROUND: Cardiovascular disease (CVD) kills ~20 million people annually, yet identifying who is at the highest risk early enough to act is difficult in routine practice. The 12-lead electrocardiogram (ECG) is inexpensive, universally available, and quick, but conventional physician interpretation captures only part of its prognostic signal. AI-enabled electrocardiogram (AI-ECG) analysis has shown promise for predicting cardiovascular (CV) outcomes, yet published estimates of its accuracy remain fragmented across different populations, AI architectures, and outcome definitions. OBJECTIVE: This study aimed to quantify the pooled prognostic discrimination of AI-ECG models for all-cause mortality, CV mortality, and composite major adverse cardiovascular events (MACE) and to examine sources of between-study heterogeneity. METHODS: We conducted a systematic review and meta-analysis of studies evaluating AI-ECG analysis for CV prognostication (PubMed, Embase, Cochrane CENTRAL, Web of Science, and IEEE Xplore; January 2015-June 2026). Eligible studies applied AI-ECG models to predict all-cause mortality, CV mortality, or MACE in adults with at least 6 months of follow-up (or a prespecified mortality endpoint in randomized trials). Risk of bias (ROB) was assessed using the Prediction Model Risk of Bias Assessment Tool+AI signaling questions. Fixed-horizon areas under the receiver operating characteristic curve (AUROCs) and survival concordance indices (C-indices) were pooled separately on the logit scale, and hazard ratios (HRs) on the log scale, using DerSimonian-Laird random-effects models with 95% prediction intervals (PIs). RESULTS: In total, 11 studies published between 2020 and 2025 in six countries were included. For all-cause mortality, the pooled fixed-horizon AUROC was 0.848 (95% CI 0.805-0.884; 95% PI 0.556-0.962; I2=99.9%; n=4, 36.4%, studies) and the pooled C-index was 0.821 (95% CI 0.723-0.890; n=2, 18.2%, studies). For CV mortality, 1 (9.1%) study reported an AUROC of 0.832 and 2 (18.2%) reported pooled C-indices (0.864, 95% CI 0.796-0.912). In an exploratory synthesis of study-specific high- versus low-risk categories, the pooled HR for long-term all-cause mortality was 1.86 (95% CI 1.56-2.21; 95% PI 0.89-3.88; I2=81.6%; n=4, 36.4%, studies). MACE was not pooled. Among unchanged models with external validation, discrimination was maintained in some external cohorts and lower in others: AI-ECG Risk Estimator C-index 0.775 (95% CI 0.773-0.776) versus 0.762-0.773 in two external cohorts; ECG-surv C-index 0.860 vs 0.813; and ECG-MACE AUROC 0.890 vs 0.830. Of the 11 studies, 1 (9.1%) was at low overall ROB; the remaining 10 (90.9%) were at high risk, mainly because calibration was not assessed or censored participants were excluded. CONCLUSIONS: AI-ECG models showed good discrimination for long-term mortality in the populations in which they were developed, but heterogeneity was extreme, PIs were wide, nearly all studies were at high ROB, and performance in external cohorts was inconsistent. Local validation that includes calibration is needed before an AI-ECG model is deployed in a new clinical setting.",
+        "venue": "Journal of Medical Internet Research",
+        "link": "https://doi.org/10.2196/105695",
+        "published": "2026-12-03",
         "is_arxiv": false
       },
       {
@@ -79241,6 +79286,15 @@
         "link": "https://arxiv.org/abs/2612.23091v1",
         "published": "2026-12-14T07:15:48Z",
         "is_arxiv": true
+      },
+      {
+        "first_author": "Jinyao Shen",
+        "title": "An Integrating Review of the Qiansui System: Design, Field and Rank Hypotheses, Criteria, and What the Measurements Refused",
+        "abstract": "This review integrates four bodies of work that grew together in one repository: the design of a two-part system (a spiking network instance embodied on a handheld, and a host layer supplying its world, records and speech); three pre-registered hypotheses about what carries structure in a spiking network (two fields, rank coherence, phase coherence); six criteria for judging whether a run is merely persistent or also rich; and the verification regime that decides which claims may enter a conclusion. We report measured numbers, negative results and corrections of earlier readings under one organising principle: a claim enters a conclusion only if it points to a file and a field, has criteria fixed in advance, and does not rest on uncalibrated quantities. Under that principle several claims previously labelled supported are downgraded, two are withdrawn, and one new topological test (vortex unbinding) is added. Correction in this version: the network scale is stated correctly. The full-scale instance is N = 94 x 94 = 8836 (four pools of 2209); the detailed 600-epoch case study is a reduced N = 1024 instance, because a full-scale run costs about twenty times more per epoch. All reported numbers are unchanged. Correction: the cost attribution in this version is measured, not assumed. A two-epoch profile puts 14.33 s in the step routine and under 0.02 s in every instrument combined, so the earlier statement that instrumentation dominates an awake epoch is withdrawn; the limit on repeated verification is the step routine. All other numbers are unchanged.",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "link": "https://doi.org/10.5281/zenodo.24487543",
+        "published": "2026-11-24",
+        "is_arxiv": false
       },
       {
         "first_author": "Janna Steinebach",
@@ -104717,6 +104771,15 @@
     ],
     "Multimodal Learning": [
       {
+        "first_author": "Piotr Pawłowski",
+        "title": "Image-to-Map Absolute Visual Localization for UAVs: A Review of Advances and Approaches",
+        "abstract": "This review analyzes image-to-map absolute Visual Localization (ItM AVL), focusing on how onboard imagery is matched to onboard reference maps to recover global position or pose. Representative solutions published since 2014 are examined at the pipeline level and analyzed within a three-axis Design Space covering Viewpoint Assumptions, Computational Approach, and integration with Relative Visual Localization (RVL). The analysis shows that ItM AVL has reached meter-level accuracy in many practical settings, while RVL integration improves trajectory consistency and supports long-range operation. Recent research is dominated by DL-enhanced systems, in which learned image representations, feature extraction, matching, and similarity prediction complement geometric estimation. Hierarchical coarse-to-fine pipelines have emerged as a common design pattern. However, comparison remains limited by custom datasets, heterogeneous experimental conditions, and inconsistent reporting. Future progress should therefore focus on standardized benchmarking, robustness to multiple environmental and appearance variations, multimodal reference data, and hybrid architectures that exploit deep learning primarily for perception while retaining interpretable geometric state estimation.",
+        "venue": "Applied Sciences",
+        "link": "https://doi.org/10.3390/app162312047",
+        "published": "2026-12-04",
+        "is_arxiv": false
+      },
+      {
         "first_author": "Fei Bi",
         "title": "Artificial intelligence-based cyber-resilient architecture of wearable fitness and sports performance monitoring under adversarial sensor attacks",
         "abstract": "Artificial intelligence (AI)-enabled wearable systems provide continuous activity, physiological, and sports-performance monitoring; however, their increasing dependence on connected sensors, wireless communication, edge computing, and learned decision models introduces vulnerabilities to sensor spoofing, data tampering, poisoning, unauthorized access, communication disruption, and adversarial manipulation. This study proposes a cyber-resilient edge–cloud AI architecture for wearable fitness and sports monitoring in which security is incorporated into the sensing-to-decision pipeline rather than treated as an external network-level component. A reproducible adversarial threat-modelling procedure is further introduced in which malicious samples are generated only after participant-level partitioning, preventing leakage between clean and attacked observations. The threat model covers sensor spoofing, data tampering, replay, packet-loss/denial-of-service, training-data poisoning, unauthorized access, and gradient-based FGSM and PGD adversarial perturbations. The framework is evaluated on the PAMAP2 multimodal wearable dataset and the real-world WISDM activity dataset using subject-independent validation. Activity-recognition accuracy reaches 96.8% on PAMAP2 and 95.9% on WISDM, compared with 93.4% and 92.1%, respectively, for the reported baseline. For cyber-threat detection, the framework achieves 97.1% overall accuracy, 0.97 precision, 0.97 recall, and 0.97 F1-score, with a false-positive rate of 0.02 and approximately 24 ms detection latency. The hybrid edge–cloud configuration reduces mean processing latency from 128 ms for cloud-only processing to 87 ms, corresponding to an approximately 32% reduction, while maintaining scalability beyond edge-only execution. Under severe simulated tampering at 70% data integrity, activity accuracy remains 93.8% and threat detection 95.2%, with only a 2.5% performance reduction.",
@@ -115763,6 +115826,17 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Oxygen Collisions Lhc": [
+      {
+        "first_author": "Sabin Thapa",
+        "title": "Comprehensive study of Υ (n S) production in oxygen+oxygen collisions at the LHC",
+        "abstract": "Bottomonium production is studied in O + O collisions at √sNN = 5.36 TeV, including both cold nuclear-matter (CNM) effects and final-state interactions in a short-lived quark-gluon plasma. The CNM baseline is calculated using the EPPS21 nuclear parton distribution functions together with coherent energy loss and transverse-momentum broadening. Hot-medium effects are evaluated with two transport approaches coupled to the same centrality-resolved 3+1D aHydroQP background: the QTRAJ-NLO open-quantum-system calculation, implemented with the QTraj code, and TAMU-NP rates from nonperturbative T-matrix approach, including primordial suppression and regeneration. The CNM effects give a moderate, state-independent suppression, dominated by the nPDF modification, while energy loss and transverse-momentum broadening contribute at the few-percent level. Both transport approaches predict a sequential suppression pattern, RAA[Υ(1S)] > RAA[Υ(2S)] > RAA[Υ(3S)], with the strongest suppression around midrapidity in central collisions. The hot-matter suppression is similar in the two approaches for the ground state but stronger for the excited for TAMU-NP due to the larger reaction rates. However, regeneration in TAMU-NP is significant for all 3 states and leads to a larger net yield for the ground-state than in QTRAJ, while it is similar for the excited states. Since the CNM factor is common to all states, double ratios emphasize the relative hot-medium suppression, with residual CNM sensitivity from phase-space and centrality averaging. Our results support the conclusion that O + O collisions at the LHC can produce a short-lived QGP capable of modifying bottomonium yields.",
+        "venue": "Physical Review D",
+        "link": "https://doi.org/10.1103/9vws-pq2c",
+        "published": "2026-12-22",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Theory Phonon Angular": [
       {
         "first_author": "Mamoru Matsuo",
@@ -115796,6 +115870,17 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Onset Deconfinement": [
+      {
+        "first_author": "Marek Gaździcki",
+        "title": "Baryon fluctuation signatures of the onset of deconfinement",
+        "abstract": "We compare the collision-energy dependence of proton-number fluctuations in two limiting equilibrium regimes: an ideal hadron resonance gas below the onset-of-deconfinement region and an ideal quark-gluon plasma above it. The markedly different limiting-phase results suggest an anomalous, non-monotonic variation of the proton-number cumulant ratios across the onset of deconfinement in heavy-ion collisions at the nucleon-pair centre-of-mass energy s N N ≃ 8 –12 GeV. The transition region itself is not modelled. Consequently, the calculation does not predict the detailed shape, sharpness, or precise position of the extrema within this interval. The effect originates from the change in the properties of the effective degrees of freedom between confined and deconfined matter. The proposed interpretation relates the collision-energy dependence of proton fluctuations to the previously observed anomalies in hadron production, and it yields semi-quantitative predictions for the limiting phases without introducing parameters adjusted to the fluctuation data.",
+        "venue": "Nuclear Physics B",
+        "link": "https://doi.org/10.1016/j.nuclphysb.2026.117763",
+        "published": "2026-12-19",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Nilpotent Loops": [
       {
         "first_author": "Fariha Iftikhar",
@@ -115814,6 +115899,17 @@
         "abstract": "We highlight some of the STAR Collaboration’s results on heavy-ion collisions from the past year, addressing many open questions related to the strong interaction under extreme conditions. Topics presented include jet and quarkonium modification in quark–gluon plasma (QGP); collective dynamics of QGP constituents; low-energy and small-sized collisions; and vector meson production from ultraperipheral, photonic ion collisions. Lastly, we end with a conclusion and outlook toward the data-analysis era. Abstract Published by the Jagiellonian University 2026 authors",
         "venue": "Acta Physica Polonica B Proceedings Supplement",
         "link": "https://doi.org/10.5506/aphyspolbsupp.19.5-a28",
+        "published": "2026-12-18",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Genome Annotation": [
+      {
+        "first_author": "Laëtitia Lagoutte",
+        "title": "A single-nucleus atlas of the adult laying hen liver reveals transcriptional heterogeneity and enhanced transcript detection through enriched genome annotation",
+        "abstract": "The liver of laying hens supports both systemic metabolism and reproduction through the synthesis of egg yolk precursors, yet its cellular diversity at the adult stage remains poorly characterized. Here, we generated a single-nucleus RNA sequencing atlas from frozen liver samples of eight 90-week-old laying hens and evaluated how genome annotation influences transcript detection and the characterization of cellular heterogeneity. Using the Ensembl reference annotation, we retained 117,263 nuclei and identified the major hepatic cell populations, including hepatocytes, endothelial cells, cholangiocytes, mesenchymal cells, and diverse immune populations. Lineage-specific subclustering revealed hepatocyte transcriptional states associated with lipogenesis, interferon responses, coagulation, and other metabolic programs. Endothelial populations displayed sinusoidal and vascular signatures, while the immune compartment included T and B cells, Kupffer-like macrophages, and additional myeloid profiles. Some subclusters exhibited mixed lineage-associated signatures and were interpreted cautiously. Examination of mammalian zonation-associated markers did not reveal a clear porto-central transcriptional pattern, although spatial data are required to assess the anatomical organization of these populations. An enriched annotation incorporating additional protein-coding and long non-coding RNA gene models increased gene and unique molecular identifier (UMI) detection while largely preserving major cell-population assignments. Within-lineage cluster partitions differed between annotation workflows, particularly among hepatocytes and endothelial cells, although annotation effects could not be separated from technical clustering variability. However, the enriched annotation facilitated marker detection and interpretation by recovering missing genes such as TAT, resolving fused gene models such as CYP2C23a and CYP2C23b, and assigning informative gene symbols to previously unnamed models such as ZP1. Together, this atlas provides a cellular reference for the liver of adult laying hens and demonstrates the value of comprehensive genome annotation for characterizing transcriptional heterogeneity in avian single-nucleus datasets.",
+        "venue": "Genomics",
+        "link": "https://doi.org/10.1016/j.ygeno.2026.111351",
         "published": "2026-12-18",
         "is_arxiv": false
       }
@@ -115913,6 +116009,17 @@
         "link": "https://doi.org/10.5281/zenodo.24946789",
         "published": "2026-12-16",
         "is_arxiv": false
+      }
+    ],
+    "Topic: Linearly Polarized": [
+      {
+        "first_author": "Ji-Yuan Liu",
+        "title": "Spin polarization in Breit-Wheeler pair production by linearly polarized vortex photons",
+        "abstract": "The spin of a lepton produced by two photons can probe coherence between incident momenta even when each momentum component of each photon is linearly polarized. We study this effect in tree-level Breit-Wheeler pair production. Two linearly polarized plane waves give zero single-lepton polarization at every outgoing momentum. For two ideal Bessel photons of equal transverse momentum magnitude, shifting both angular momentum projections along a common axis by the same integer leaves the relative phase of the two incident paths unchanged. In normalized wave packets, pairs of unequal radii can reach the same final state and acquire different phases under this shift. The varying polarization vectors on the two cones weight the transverse spin-triplet amplitudes differently. Their interference favors one of the two parallel-spin outcomes. For coincident packets with equal projections, reversing both projections interchanges these outcomes and reverses the electron and positron polarizations. In an example with MeV photons the polarization along the common axis reaches 83.6% on the angular grid. Integrating over all relative directions in a finite bin of pair four-momentum gives 52.6% polarization for each lepton and a probability of $5.85\\times10^{-8}$ per incident pair. The packets with unit projections retain 69% of the yield of packets with zero projections and identical momentum spectra and local polarizations. The absolute probability of parallel spins increases, with a ratio of 5.33 between the favored and disfavored orientations. Spin-resolved pair production thus distinguishes azimuthal phases that are invisible in the equal-radius limit.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2612.25741",
+        "published": "2026-12-16",
+        "is_arxiv": true
       }
     ],
     "Topic: Fixed Point": [
@@ -116773,6 +116880,17 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Relativistic Viscous Hydrodynamic": [
+      {
+        "first_author": "Kevin P. Pala",
+        "title": "Causality of jets coupled to relativistic viscous hydrodynamic simulations",
+        "abstract": "Jets produced in high-energy nuclear collisions transfer energy and momentum to the medium they traverse, which generates a non-trivial hydrodynamic response. In this work, we investigate these jet-medium interactions using the newly developed multi-stage simulation framework NuclearConfectionery, with CCAKE 2.0 as its hydrodynamic core. CCAKE 2.0 provides a fully relativistic viscous hydrodynamic description of the medium, enabling (3+1)-dimensional evolution with all conserved charges (baryon number, strangeness, and electric charge). Jets are coupled to the fluid in real time through source terms in the conservation equations. For 0-5% O+O collisions at $\\sqrt{s_{NN}}=5.36$ TeV, we study how two energy-loss scenarios, with path-length exponents $z=1$ and $z=2$ in the BBMG parametrization, change the inverse Reynolds and Knudsen numbers and the nonlinear causality constraints in the fluid around the jets. We find that the fraction of this fluid that is guaranteed to be causal drops by up to about one half for $z=2$ and one quarter for $z=1$, and that this fluid becomes indeterminate rather than acausal.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2612.07796",
+        "published": "2026-12-04",
+        "is_arxiv": true
+      }
+    ],
     "Topic: Radial Flow": [
       {
         "first_author": "Yago Bea",
@@ -117017,17 +117135,6 @@
         "abstract": "",
         "venue": "Neural Networks",
         "link": "https://doi.org/10.1016/j.neunet.2026.110050",
-        "published": "2026-12-01",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Onset Deconfinement": [
-      {
-        "first_author": "M. Gaździcki",
-        "title": "Baryon fluctuation signatures of the onset of deconfinement",
-        "abstract": "We compare the collision-energy dependence of proton-number fluctuations in two limiting equilibrium regimes: an ideal hadron resonance gas below the onset-of-deconfinement region and an ideal quark-gluon plasma above it. The markedly different limiting-phase results suggest an anomalous, non-monotonic variation of the proton-number cumulant ratios across the onset of deconfinement in heavy-ion collisions at the nucleon-pair centre-of-mass energy s N N ≃ 8 –12 GeV. The transition region itself is not modelled. Consequently, the calculation does not predict the detailed shape, sharpness, or precise position of the extrema within this interval. The effect originates from the change in the properties of the effective degrees of freedom between confined and deconfined matter. The proposed interpretation relates the collision-energy dependence of proton fluctuations to the previously observed anomalies in hadron production, and it yields semi-quantitative predictions for the limiting phases without introducing parameters adjusted to the fluctuation data.",
-        "venue": "Nuclear Physics B",
-        "link": "https://doi.org/10.1016/j.nuclphysb.2026.117763",
         "published": "2026-12-01",
         "is_arxiv": false
       }
@@ -117709,13 +117816,13 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Genome Annotation": [
+    "Topic: Systemic Tau Discrete": [
       {
-        "first_author": "Laëtitia Lagoutte",
-        "title": "A single-nucleus atlas of the adult laying hen liver reveals transcriptional heterogeneity and enhanced transcript detection through enriched genome annotation",
-        "abstract": "The liver of laying hens supports both systemic metabolism and reproduction through the synthesis of egg yolk precursors, yet its cellular diversity at the adult stage remains poorly characterized. Here, we generated a single-nucleus RNA sequencing atlas from frozen liver samples of eight 90-week-old laying hens and evaluated how genome annotation influences transcript detection and the characterization of cellular heterogeneity. Using the Ensembl reference annotation, we retained 117,263 nuclei and identified the major hepatic cell populations, including hepatocytes, endothelial cells, cholangiocytes, mesenchymal cells, and diverse immune populations. Lineage-specific subclustering revealed hepatocyte transcriptional states associated with lipogenesis, interferon responses, coagulation, and other metabolic programs. Endothelial populations displayed sinusoidal and vascular signatures, while the immune compartment included T and B cells, Kupffer-like macrophages, and additional myeloid profiles. Some subclusters exhibited mixed lineage-associated signatures and were interpreted cautiously. Examination of mammalian zonation-associated markers did not reveal a clear porto-central transcriptional pattern, although spatial data are required to assess the anatomical organization of these populations. An enriched annotation incorporating additional protein-coding and long non-coding RNA gene models increased gene and unique molecular identifier (UMI) detection while largely preserving major cell-population assignments. Within-lineage cluster partitions differed between annotation workflows, particularly among hepatocytes and endothelial cells, although annotation effects could not be separated from technical clustering variability. However, the enriched annotation facilitated marker detection and interpretation by recovering missing genes such as TAT, resolving fused gene models such as CYP2C23a and CYP2C23b, and assigning informative gene symbols to previously unnamed models such as ZP1. Together, this atlas provides a cellular reference for the liver of adult laying hens and demonstrates the value of comprehensive genome annotation for characterizing transcriptional heterogeneity in avian single-nucleus datasets.",
-        "venue": "Genomics",
-        "link": "https://doi.org/10.1016/j.ygeno.2026.111351",
+        "first_author": "Johel Padilla",
+        "title": "From Systemic Tau and the Discrete Extramental Clock to Directed Allostatic Physics-Informed Ordinal AI and Scar-Free Neuromorphic Self-Repair: A Machine-Checked Synthesis",
+        "abstract": "Review Article & Machine-Checked Paradigm Synthesis. Predicting, diagnosing, and repairing non-stationary coupled systems across neuroscience, geophysics, and physiology is obstructed by three structural blind spots in contemporary machine learning and dynamical-systems theory: (i) opposing-channel algebraic cancellation (kappa = 1), where balanced excitatory-inhibitory or windward-leeward shifts annihilate signed global means while internal topology fractures; (ii) clock-and-baseline confounding, where wall-clock sampling, missing-sensor (NaN) interpolation, and moving allostatic setpoints fool critical-slowing-down (Scheffer CSD) indicators and induce permanent parameter or baseline scars during acute crises; and (iii) the Downstream Amplifier Illusion, where passive downstream integrators exhibit far larger variance than a weakening upstream root u*, misdirecting interventions toward victims rather than sources. This Review synthesizes the complete mathematical, algorithmic, and empirical architecture developed in the Systemic Tau (tau_s), Discrete Extramental Clock (RECD), PIO-Cortical-OS, and Physics-Informed Ordinal AI (PIO-AI) research program. Across 11 formal Lean 4.14.0 modules comprising 93 primary machine-checked theorems (110 total theorem declarations including helper lemmas, 0 sorry, zero custom axioms) and six cryptographically pre-registered empirical packages (MANIFEST.sha256; B = 100,000 paired permutations, 95% BCa CIs, Holm alpha = 0.05; 37/48 contrasts confirmed and 11 exact physical boundaries mapped), we trace how two parallel branches—weight-free neuromorphic continual self-repair (10.5281/zenodo.24570193 -> 10.5281/zenodo.24605263 -> 10.5281/zenodo.24659394) and dual-clock continuous-discrete differential operators (10.5281/zenodo.24670307 -> 10.5281/zenodo.24691393 -> 10.5281/zenodo.24692968 -> 10.5281/zenodo.24695324)—converge in Directed Multi-Lag Allostatic PIO-ODEs and EPI-PIO (10.5281/zenodo.24705650), yielding unified operational laws C1-C7 under strict Summa Tau Sistemica (Tomus I-IV) ontological separation and Plane-A non-clinical governance (10.5281/zenodo.23636825).",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "link": "https://doi.org/10.5281/zenodo.24706591",
         "published": "2026-12-01",
         "is_arxiv": false
       }
@@ -117733,22 +117840,11 @@
     ],
     "Topic: Triple Star": [
       {
-        "first_author": "T. Borkovits",
+        "first_author": "Tamás Borkovits",
         "title": "Eight new triply eclipsing triple star systems",
         "abstract": "Aims. We have identified numerous triply eclipsing hierarchical triple star systems from observations made with the space telescope TESS. We can potentially determine the dynamical and astrophysical parameters with high precision for many of these systems, in some cases even without the use of radial velocity data. We report here the comprehensive study of eight new triply eclipsing triple star systems taken from this larger sample: TICs 77177148, 220456364, 232874003, 306690194, 343763382, 358795247, 379084660, and 385933895. Methods. In addition to the photometric data from the TESS observations, we obtained supplementary ground-based photometric measurements and radial velocity measurements for some of the systems. The eclipse-timing variation curves extracted from the TESS data and from the ground-based follow-up data, the photometric light curves, radial velocity data, and the spectral energy distribution are combined in a complex photodynamical analysis to yield the stellar and orbital parameters for all of the investigated systems. Results. The outer periods are in the range of 63–294 days, including the currently sixth tightest known triple system, TIC 385933895 with an outer to inner period ratio of 9.82. We find that all of the triples are nearly coplanar, with mutual inclination angles of ≲2.5°. Despite this flatness, we still detect eclipse depth variations in TIC 220456364 that are induced by orbital plane precession. Moreover, we find that TIC 358795247 is likely a (2+1)+1-type hierarchical quadruple system. Finally, we make some statistical assessments of a number of the orbital elements, stellar parameters, and distances of these systems.",
         "venue": "Astronomy and Astrophysics",
         "link": "https://doi.org/10.1051/0004-6361/202662981",
-        "published": "2026-12-01",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Systemic Tau Discrete": [
-      {
-        "first_author": "Johel Padilla",
-        "title": "From Systemic Tau and the Discrete Extramental Clock to Directed Allostatic Physics-Informed Ordinal AI and Scar-Free Neuromorphic Self-Repair: A Machine-Checked Synthesis",
-        "abstract": "Review Article & Machine-Checked Paradigm Synthesis. Predicting, diagnosing, and repairing non-stationary coupled systems across neuroscience, geophysics, and physiology is obstructed by three structural blind spots in contemporary machine learning and dynamical-systems theory: (i) opposing-channel algebraic cancellation (kappa = 1), where balanced excitatory-inhibitory or windward-leeward shifts annihilate signed global means while internal topology fractures; (ii) clock-and-baseline confounding, where wall-clock sampling, missing-sensor (NaN) interpolation, and moving allostatic setpoints fool critical-slowing-down (Scheffer CSD) indicators and induce permanent parameter or baseline scars during acute crises; and (iii) the Downstream Amplifier Illusion, where passive downstream integrators exhibit far larger variance than a weakening upstream root u*, misdirecting interventions toward victims rather than sources. This Review synthesizes the complete mathematical, algorithmic, and empirical architecture developed in the Systemic Tau (tau_s), Discrete Extramental Clock (RECD), PIO-Cortical-OS, and Physics-Informed Ordinal AI (PIO-AI) research program. Across 11 formal Lean 4.14.0 modules comprising 93 primary machine-checked theorems (110 total theorem declarations including helper lemmas, 0 sorry, zero custom axioms) and six cryptographically pre-registered empirical packages (MANIFEST.sha256; B = 100,000 paired permutations, 95% BCa CIs, Holm alpha = 0.05; 37/48 contrasts confirmed and 11 exact physical boundaries mapped), we trace how two parallel branches—weight-free neuromorphic continual self-repair (10.5281/zenodo.24570193 -> 10.5281/zenodo.24605263 -> 10.5281/zenodo.24659394) and dual-clock continuous-discrete differential operators (10.5281/zenodo.24670307 -> 10.5281/zenodo.24691393 -> 10.5281/zenodo.24692968 -> 10.5281/zenodo.24695324)—converge in Directed Multi-Lag Allostatic PIO-ODEs and EPI-PIO (10.5281/zenodo.24705650), yielding unified operational laws C1-C7 under strict Summa Tau Sistemica (Tomus I-IV) ontological separation and Plane-A non-clinical governance (10.5281/zenodo.23636825).",
-        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-        "link": "https://doi.org/10.5281/zenodo.24706591",
         "published": "2026-12-01",
         "is_arxiv": false
       }
@@ -118078,6 +118174,17 @@
         "venue": "Materials Horizons",
         "link": "https://doi.org/10.1039/d0mh01451f",
         "published": "2020-12-17",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Quadratic Integrate-And-Fire Neuron": [
+      {
+        "first_author": "Eric Jahns",
+        "title": "Discretized quadratic integrate-and-fire neuron model for deep spiking neural networks",
+        "abstract": "",
+        "venue": "Neural Networks",
+        "link": "https://doi.org/10.1016/j.neunet.2026.109952",
+        "published": "2026-11-27",
         "is_arxiv": false
       }
     ],
@@ -118778,17 +118885,6 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Quadratic Integrate-And-Fire Neuron": [
-      {
-        "first_author": "Eric Jahns",
-        "title": "Discretized quadratic integrate-and-fire neuron model for deep spiking neural networks",
-        "abstract": "",
-        "venue": "Neural Networks",
-        "link": "https://doi.org/10.1016/j.neunet.2026.109952",
-        "published": "2026-11-27",
-        "is_arxiv": false
-      }
-    ],
     "Topic: Sources Exact Solution": [
       {
         "first_author": "Bence Szentkuti",
@@ -118953,6 +119049,17 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Six Criteria": [
+      {
+        "first_author": "Jinyao Shen",
+        "title": "Persistence and Richness: Six Criteria for a Spiking Network Instance, and One Confound That Hid the Difference",
+        "abstract": "A network that keeps running is usually judged by that fact alone. We argue that persistence and richness are two different measurements, that they can trade against each other, and that one of them can silently mask the other. Working with a 1024-neuron spiking instance that runs for 600 epochs per run, we fix six criteria in advance (activity, dimensionality, spectral entropy, dominance, branching ratio, input share) and apply them to fifteen archived instances. Richness was present earlier in the project and has since collapsed (median dimensionality up to 7.0 then, 1.0–1.5 now): the system did not fail to reach a rich regime, it left one. An experiment that appeared to show a homeostatic controller terminating a run was in fact measuring the instance's low-power idle state: under an authority that lets the instance request idling, 89–100% of epochs are idle and the active firing rate is healthy. We also withdraw the \"starvation\" reading of the metabolic ledger: E is monotone in distance from the operating centre (3/3), and a silent run shows maximum E. Every arm is a single seed; the controls that separate \"cannot persist\" from \"will not stay active\" are registered in the repository with criteria written in advance. Correction in this version: the network scale is stated correctly. The full-scale instance is N = 94 x 94 = 8836 (four pools of 2209); the detailed 600-epoch case study is a reduced N = 1024 instance, because a full-scale run costs about twenty times more per epoch. All reported numbers are unchanged.",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "link": "https://doi.org/10.5281/zenodo.24487002",
+        "published": "2026-11-24",
+        "is_arxiv": false
+      }
+    ],
     "Topic: Faddeev Faddeev--Yakubovsky Equations": [
       {
         "first_author": "Rimantas Lazauskas",
@@ -118962,28 +119069,6 @@
         "link": "https://doi.org/10.48550/arxiv.2611.31783",
         "published": "2026-11-24",
         "is_arxiv": true
-      }
-    ],
-    "Topic: Defocus Wavefront": [
-      {
-        "first_author": "D. Neumann",
-        "title": "Euclid: Precise inference of the defocus wavefront error from image diffraction spike measurements",
-        "abstract": "The success of the Euclid cosmological weak lensing measurements requires exquisite knowledge of the point spread function (PSF) shape. Defocus wavefront errors induce variations in PSF size that directly bias inferred galaxy shapes. We present a rapid, model-independent estimator of the Euclid visible instrument defocus based on measuring subpixel shifts in diffraction spikes from bright stars, arising from the non-mirror-symmetric placement of the telescope spiders. This estimate requires no a priori PSF model and can be directly inferred from individual survey exposures within seconds. We express defocus as the secondary mirror displacement along the optical axis, Δ z, achieving a per-exposure precision of σ(Δ z) = 0.022, . This sensitivity resolves thermally induced shifts, typically 0.1--0.3$, corresponds to field-averaged secondary mirror displacements exceeding łangle Δ z_ ̊angle = (0.0683 ± 0.0024), in standard Euclid Wide Survey images, corresponding to a peak-to-valley optical-path difference of qty 0.75 and enables tracking of the temporal evolution and field-of-view variations when combining exposures within periods of stability. Since July 2024, the Euclid telescope has been exceptionally stable, while changes to defocus are effectively homogeneous across the field of view. By correlating defocus with PSF size, we find that the Euclid DR3 requirement of a fractional PSF size bias of łeft|Δ R_ ^2/R_ ^2̊ight|<10^ PSF PSF -3 thr Our estimator provides a robust real-time monitoring tool, supplies a stringent prior for computationally intensive PSF model fitting, and is applicable not only to the Euclid telescope, but to other telescopes whose spider vanes are not mirror-symmetrically arranged.",
-        "venue": "Astronomy and Astrophysics",
-        "link": "https://doi.org/10.1051/0004-6361/202661629",
-        "published": "2026-11-23",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Elliptic-Flow Splitting": [
-      {
-        "first_author": "Yu‐Jie Huang",
-        "title": "D 0 − D s + elliptic-flow splitting under event-shape engineering: A probe of sequential charm hadronization",
-        "abstract": "Recent work has proposed sequential hadronization of open-charm hadrons in the quark-gluon plasma, wherein more tightly bound species such as D s + form earlier near 1.2 T c and D 0 forms later at T c. That work showed that this mechanism naturally reverses the sign of the D 0 − D s + elliptic-flow splitting Δ v 2 ≡ v 2 (D 0) − v 2 (D s +) relative to the conventional simultaneous baseline. In this work, we demonstrate that event-shape engineering (ESE) provides a sharper discrimination between the two pictures than inclusive measurements alone. By selecting large- q 2 and small- q 2 events in 0–10% and 30–50% centrality classes in Pb–Pb collisions at s NN = 5.02 TeV, we show that the geometry-driven enhancement of charm-meson v 2 can be separated from the hadronization-time response: the positive Δ v 2 (D 0 − D s +) at intermediate p T in the sequential scenario grows systematically with q 2, while the corresponding response slope χ reveals a species-dependent hierarchy χ (D 0) > χ (D s +) that is robust against the overall flow normalization and absent in the simultaneous baseline. In the simultaneous case, the splitting is near zero or negative and does not follow the same geometry scaling. Notably, the semicentral 30–50% class emerges as the optimal window, because the nonmonotonic interplay between quark-gluon plasma lifetime and initial eccentricity maximizes the late-stage flow conversion. The q 2 ratios of the D s + / D 0 yield ratio remain close to unity, supporting that the splitting is a dynamical flow effect rather than a chemical yield modification. These results suggest Δ v 2 (D 0 − D s +) and the response slope",
-        "venue": "Physical Review D",
-        "link": "https://doi.org/10.1103/bjgq-58yt",
-        "published": "2026-11-23",
-        "is_arxiv": false
       }
     ],
     "Topic: Elliptic Problems": [
@@ -120925,6 +121010,28 @@
         "venue": "UTS ePRESS (University of Technology Sydney)",
         "link": "https://openalex.org/W3081406688",
         "published": "2020-01-01",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Defocus Wavefront": [
+      {
+        "first_author": "D. Neumann",
+        "title": "Euclid: Precise inference of the defocus wavefront error from image diffraction spike measurements",
+        "abstract": "The success of the Euclid cosmological weak lensing measurements requires exquisite knowledge of the point spread function (PSF) shape. Defocus wavefront errors induce variations in PSF size that directly bias inferred galaxy shapes. We present a rapid, model-independent estimator of the Euclid visible instrument defocus based on measuring subpixel shifts in diffraction spikes from bright stars, arising from the non-mirror-symmetric placement of the telescope spiders. This estimate requires no a priori PSF model and can be directly inferred from individual survey exposures within seconds. We express defocus as the secondary mirror displacement along the optical axis, Δ z, achieving a per-exposure precision of σ(Δ z) = 0.022, . This sensitivity resolves thermally induced shifts, typically 0.1--0.3$, corresponds to field-averaged secondary mirror displacements exceeding łangle Δ z_ ̊angle = (0.0683 ± 0.0024), in standard Euclid Wide Survey images, corresponding to a peak-to-valley optical-path difference of qty 0.75 and enables tracking of the temporal evolution and field-of-view variations when combining exposures within periods of stability. Since July 2024, the Euclid telescope has been exceptionally stable, while changes to defocus are effectively homogeneous across the field of view. By correlating defocus with PSF size, we find that the Euclid DR3 requirement of a fractional PSF size bias of łeft|Δ R_ ^2/R_ ^2̊ight|<10^ PSF PSF -3 thr Our estimator provides a robust real-time monitoring tool, supplies a stringent prior for computationally intensive PSF model fitting, and is applicable not only to the Euclid telescope, but to other telescopes whose spider vanes are not mirror-symmetrically arranged.",
+        "venue": "Astronomy and Astrophysics",
+        "link": "https://doi.org/10.1051/0004-6361/202661629",
+        "published": "2026-11-23",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Elliptic-Flow Splitting": [
+      {
+        "first_author": "Yu‐Jie Huang",
+        "title": "D 0 − D s + elliptic-flow splitting under event-shape engineering: A probe of sequential charm hadronization",
+        "abstract": "Recent work has proposed sequential hadronization of open-charm hadrons in the quark-gluon plasma, wherein more tightly bound species such as D s + form earlier near 1.2 T c and D 0 forms later at T c. That work showed that this mechanism naturally reverses the sign of the D 0 − D s + elliptic-flow splitting Δ v 2 ≡ v 2 (D 0) − v 2 (D s +) relative to the conventional simultaneous baseline. In this work, we demonstrate that event-shape engineering (ESE) provides a sharper discrimination between the two pictures than inclusive measurements alone. By selecting large- q 2 and small- q 2 events in 0–10% and 30–50% centrality classes in Pb–Pb collisions at s NN = 5.02 TeV, we show that the geometry-driven enhancement of charm-meson v 2 can be separated from the hadronization-time response: the positive Δ v 2 (D 0 − D s +) at intermediate p T in the sequential scenario grows systematically with q 2, while the corresponding response slope χ reveals a species-dependent hierarchy χ (D 0) > χ (D s +) that is robust against the overall flow normalization and absent in the simultaneous baseline. In the simultaneous case, the splitting is near zero or negative and does not follow the same geometry scaling. Notably, the semicentral 30–50% class emerges as the optimal window, because the nonmonotonic interplay between quark-gluon plasma lifetime and initial eccentricity maximizes the late-stage flow conversion. The q 2 ratios of the D s + / D 0 yield ratio remain close to unity, supporting that the splitting is a dynamical flow effect rather than a chemical yield modification. These results suggest Δ v 2 (D 0 − D s +) and the response slope",
+        "venue": "Physical Review D",
+        "link": "https://doi.org/10.1103/bjgq-58yt",
+        "published": "2026-11-23",
         "is_arxiv": false
       }
     ],
