@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-25T00:24:46.509287+00:00",
+  "generated_at_utc": "2026-12-26T00:24:50.351995+00:00",
   "sources": [
     "OpenAlex",
     "arXiv"
   ],
-  "total_papers": 30858,
+  "total_papers": 30864,
   "categories": {
     "LLM": [
       {
@@ -20237,6 +20237,15 @@
         "link": "https://doi.org/10.61877/ijmrp.v3i7.293",
         "published": "2027-07-25",
         "is_arxiv": false
+      },
+      {
+        "first_author": "Yuchen Yuan",
+        "title": "Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding",
+        "abstract": "Scientific sensing tasks such as seismic inversion stream raw waveforms from distributed sensor arrays at rates that saturate the wireless uplink of a centralized workflow. A recent hardware-physics co-guided distributed design closes this bandwidth wall by deploying a compact convolutional neural network (CNN) encoder per edge node, but shifts the binding constraint from communication to per-node energy. Shrinking the CNN on a general-purpose edge CPU does not recover the energy budget: sparsity at the algorithm level cuts latency, not watts. Energy proportionality instead requires a primitive whose output is inherently sparse and a substrate whose power scales with that sparsity. We therefore replace the dense CNN encoder with a spiking neural network of leaky integrate-and-fire neurons that fire only at threshold crossings (spikes as needed) on a neuromorphic substrate charging synaptic operations per spike, not per clock tick. On the 10 OpenFWI benchmarks the SNN encoder retains 94.1% of CNN reconstruction quality at 8.5% average firing rate. On an 8-receiver Loihi 2 deployment the chip running the spike-driven stages consumes 17.7 mJ per inference, about 9x below the matched-receiver Raspberry Pi 5 baseline of 162 mJ (31x in dynamic energy alone); with the host-side stem and readout and the host-neurocore link included, the complete node consumes 48 mJ, 3.4x below the Pi 5 node (5.6x in dynamic energy), at a latency well within the acquisition window. Beyond energy, the same LIF membrane attenuates sensor noise before it can reach the spike threshold, so the encoder surpasses the CNN baseline on all 10 datasets under 10 dB sensor noise. The substrate-agnostic decoder admits any CNN/SNN mix, within a few pp of the all-CNN baseline on easy-to-moderate scenes, enabling both gradual migration across the array and per-window mode switching within a node as field conditions evolve.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.40014v1",
+        "published": "2026-12-23T21:40:06Z",
+        "is_arxiv": true
       },
       {
         "first_author": "Kamal Sai Malla",
@@ -82414,6 +82423,15 @@
     "Medical Diagnosis": [
       {
         "first_author": "Venkatesh Swaminathan",
+        "title": "Maya-Vaidya P16 (Atiyoga): Too loud to play: in a spiking network where some neurons will not stop firing, extra practice protects a learnt tune when energy is short and spoils it when energy is plentiful",
+        "abstract": "Maya-Vaidya P16: Atiyoga (अतियोग; Sanskrit for “overuse”, one of the three causes of disease named in the Caraka Saṃhitā; used here as a label only) asks a simple question in a model. Skills practised for years, such as playing a familiar tune, often outlast newer memories in dementia, and a common reading is that practice makes a memory safe. When a network that has learnt a tune grows old, does extra practice protect the tune? A network of spiking neurons (model nerve cells that signal with brief pulses) learnt a 15-note keyboard tune, either just well enough to play it (8 practice runs) or far beyond that (40 runs). A hand-wired chain of 400 groups of neurons kept time and never learnt. The network was then aged in three ways, alone and together: links between neurons were removed, a few neurons were made “undead” so that they fired without stopping, and the shared energy that powers every link was cut. 30 fresh networks, two tunes, 18,000 test plays, pure NumPy on a CPU. The paper is written in plain language for any reader with a college science background. (1) The same extra practice helped when energy was short and harmed when energy was plentiful. With 2.5% of neurons undead and 10% spare energy, the order score for Ode to Joy (1 means every note in the right order) rose from 0.53 (just learnt) to 1.00 (over-practised), in 30 of 30 networks. With no energy limit it fell from 0.62 to 0.53, in 29 of 30 networks. A second tune did the same (0.54 to 0.87, and 0.89 to 0.75). (2) Without undead neurons, extra practice never harmed, at any energy level tried. (3) The cause was link strength. Practice strengthens the links, energy scales them, and undead neurons send noise through them, so the tune plays best at a middle strength: too weak and notes go missing, too strong and wrong notes break in. Weakening the over-practised links by one common factor removed most of the harm and most of the help. Reported against itself. The study was pre-registered: 28 tests were fixed in writing (LOCK_02, 22 December 2026) before the 30 fresh networks were run, and all 28 held. Confounds stated plainly: the flip was confirmed at one dose of undead neurons (2.5%); when energy is short, the order of the notes survives but most of their timing does not; the clock is wired by hand and never learns; only two practice levels were tested; under a steeper energy rule, part of the help came through the clock and not through the learnt links; and most cited papers were read from their records or abstracts, each marked in the reference list. No biological novelty is claimed. This is a reproducible signature within THIS architecture under THIS protocol — Property, not Law (scope-lock per Maya-Meta P2, DOI 10.5281/zenodo.20621503). Try it. Open the toolkit in your web browser, with its plain-language FAQ; nothing to install. In the toolkit you can play a tune, watch the network learn it, age the network and hear the result. It runs the paper’s own model inside your browser, and no number in the paper comes from it. Reproducibility: the code, every network of every condition, both locks, the equations, the adversary pass and a reproduction test suite are kept together in the IPNL repository for this paper. The repository is private; access is available on request. MEDICAL ADVISORY: a model result only — NOT a medical device, NOT clinical decision support, NOT medical advice, and not a claim about any patient, and not advice about practice, music or care for any person. For medical emergencies in India: 112. Series: Part of the Maya-Vaidya Series — neuromorphic AI for clinical neuroscience. India-first. The “undead” neurons and the shared energy supply come from P14 (Raktabīja, concept DOI 10.5281/zenodo.25011404) and P15 (Mātṛkā, concept DOI 10.5281/zenodo.25129793). Links: GitHub Repository | Full Series Index — immanispraeses.com | Code and data: private repository, available on request — research@immanispraeses.com Venkatesh Swaminathan · Candidate for M.Sc. (Data Science and AI), BITS Pilani · founder@immanispraeses.comImmanis Praeses Niralamba Learning Labs, Bengaluru, India · Immanis Praeses Niralamba Learning Labs Private Limited · CIN U72100KA2026PTC227157 · Udyam UDYAM-KR-02-0138043 · DPIIT-recognised startup, certificate DIPP291539 · ORCID: 0000-0002-3315-7907 · Canary: MayaNexusVS2026NLL_BengaluruContinuing the work published as Nexus Learning Labs, 2025–2026.",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "link": "https://doi.org/10.5281/zenodo.25569187",
+        "published": "2026-12-24",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Venkatesh Swaminathan",
         "title": "Maya-Vaidya P15 (Mātṛkā): Strike before they turn: in spiking networks that share one energy supply, defenders that rest neurons in their last days protect better than perfect aim after the fall",
         "abstract": "Maya-Vaidya P15: Mātṛkā (मातृका; Sanskrit for “the Mothers”, the goddesses who fight Raktabīja beside Kālī in the Devī Māhātmya; used here as a label only) asks what makes a defender good in a network that is failing. In Maya-Vaidya P14, spiking neurons that ran out of energy stayed on as “undead”, still firing into their neighbours and still drawing a shared supply, and outbreaks followed. This work asks a narrow question in a model: when defenders must find harmful neurons from their firing alone and pay for every look and action from the shared supply, does it matter more when they act or how well they aim? The substrate is P14’s world, unchanged: four “islands” of 300 leaky integrate-and-fire neurons sharing one supply along a chain. New: a squad of 15 defenders per island inspects up to 150 neurons a night and either brakes a neuron (silences it for 3 nights) or removes it. 40 fresh seeds per arm, 96 arms, 3,840 worlds, pure NumPy/SciPy on a CPU. (1) Acting before the turn beats perfect aim after it. With 5% spare supply, a squad that brakes any neuron firing above twice its island’s healthy rate left the worst island 2.9% fallen (1 outbreak in 40 worlds). A reference squad with perfect aim, acting on every undead neuron from the night it turns, left 45.1% (19 outbreaks) when it braked and 40.0% (17) when it removed; no defence left 82.4% (33). Early braking against late perfect aim: −42.2 points (95% CI −56.1 to −28.5; two-sided Wilcoxon signed-rank, paired by seed, Holm p = 5.8 × 10⁻⁷). (2) Fast firing is the warning. Of the living neurons the firing rule picked, 87.7% fell within 3 nights, against 13.3% of their island-mates (3,303 picks; higher in 40 of 40 seeds). (3) Waiting costs. Perfect-aim removal lost more with every night of delay after the turn: at 5%, 40.0% with no lag and 70.7% with 8 nights (Holm p = 5.0 × 10⁻⁶). (4) Eager removal destroys the network it guards. Removing every neuron above 1.5 times the healthy rate broke out in 40 of 40 worlds at every supply; braking at the same eagerness, in 0. (5) Aim matters too: random removal at the same count lost 37.8% against 2.4% at 10% (Holm p = 2.6 × 10⁻⁷). Reported against itself. The squads, predictions and kill conditions were fixed in writing before any run (LOCK_01, 12 December 2026). The triviality kill condition (K2) fired on the discovery seeds: a fixed firing-rate rule already matched the perfect-aim squad. As the lock required, the study was re-centred on timing and cost, and five new predictions were frozen (LOCK_02, 15 December 2026) before the confirmation seeds were touched. All five held. Of the six original predictions, five failed and one held at one supply only: no sweet spot in eagerness for the learning squad (P1); as supply falls, the range of settings that beat no defence widens for the learning squad’s removal instead of narrowing (P2); removal beats braking in two slow-squad comparisons (P3, by its kill condition); learning from the consequences of actions adds nothing to a fixed rule, and a squad trained on shuffled consequences learns almost the same weights (P4, cosine 0.94–0.999); a signal of energy stress adds nothing (P5); targeted removal beats blind clearance at 5% but not at 10% (P6). No biological novelty is claimed. Microglia brake overactive neurons and remove stressed ones, removal can cause harm, and immunology separates resistance from tolerance; these are parallels, not claims. What this adds is a pre-registered test, in spiking networks that share energy, of timing against aim and braking against removal, with protection, friendly fire and cost measured together. Confounds stated plainly: one small world (four islands of 300 neurons, 60 nights); fast firing before the fall is the model’s own rule; every action takes effect the next night, the perfect-aim squad’s too; costs and squad size were not varied in confirmation; the study was re-centred after a kill condition fired; and cited findings were read through tool summaries or abstracts, not word by word. Scope-lock per Maya-Meta P2 (DOI 10.5281/zenodo.20621503): a reproducible signature within THIS architecture under THIS protocol — Property, not Law. Try it. Open the interactive dashboard in your web browser, with its plain-language FAQ; nothing to download. It shows every arm of the confirmation run and every locked test from the results files, and computes nothing new. Reproducibility: the code, every seed of every arm, the per-arm results, both locks, the equations, the adversary pass and a reproduction test suite are kept together in the IPNL repository for this paper. The repository is private; access is available on request. MEDICAL ADVISORY: a model result only — NOT a medical device, NOT clinical decision support, NOT medical advice, and not a claim about any patient or any chip. No drug or treatment is evaluated. For medical emergencies in India: 112. Series: Part of the Maya-Vaidya Series — neuromorphic AI for clinical neuroscience. India-first. P15 builds on the world of P14 (Raktabīja, concept DOI 10.5281/zenodo.25011404), which builds on P13 (Raktapa, concept DOI 10.5281/zenodo.24784064) and P12 (Nidāna, concept DOI 10.5281/zenodo.24712416). Links: GitHub Repository | Full Series Index — immanispraeses.com | Code and data: private repository, available on request — research@immanispraeses.com Venkatesh Swaminathan · Candidate for M.Sc. (Data Science and AI), BITS Pilani · founder@immanispraeses.comImmanis Praeses Niralamba Learning Labs, Bengaluru, India · Immanis Praeses Niralamba Learning Labs Private Limited · CIN U72100KA2026PTC227157 · Udyam UDYAM-KR-02-0138043 · DPIIT-recognised startup, certificate DIPP291539 · ORCID: 0000-0002-3315-7907 · Canary: MayaNexusVS2026NLL_BengaluruContinuing the work published as Nexus Learning Labs, 2025–2026.",
         "venue": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -95758,6 +95776,15 @@
       }
     ],
     "Reinforcement Learning": [
+      {
+        "first_author": "Aris Karampelas Timotijevic",
+        "title": "NeuroCIM - Neuromorphic-Controlled Intelligent Metasurfaces: Architecture, Design, and Research Challenges",
+        "abstract": "Reconfigurable intelligent surfaces (RISs) can turn the wireless propagation environment into a programmable resource; yet, most RIS prototypes still struggle to follow mobile users. The bottleneck is rarely the metasurface itself, whose tunable elements settle within a few to about a hundred nanoseconds, but the control unit that has to sense the channel, infer a new configuration, and drive hundreds of elements, often by running energy-hungry neural networks on microcontrollers, field-programmable gate arrays, or graphics processors. This article presents NeuroCIM (neuromorphic-controlled intelligent metasurface), an architecture in which a neuromorphic processing unit (NPU) takes over the inference of the central RIS controller and closes the sense-infer-actuate loop with event-driven spiking neural networks (SNNs) and spiking reinforcement learning (SRL). We identify four use cases, namely hyper-reliable links for mobile users, coverage expansion, secure connectivity, and sensing-assisted operation, relate them to Internet of Things (IoT) deployments and to the IMT-2030 usage scenarios, and detail the building blocks of the architecture: a reconfigurable metasurface, a modular switching circuit of daisy-chained tiles, and a physics-aware SNN/SRL software stack designed to predict the positions of mobile users and blockers. An indicative estimate for channel-based user positioning, the first of these functions that we evaluate, suggests that a convolutional SNN needs about a quarter of the inference energy of an equally sized convolutional neural network, at about twice its positioning error. We close with the open challenges toward deployable neuromorphic-controlled intelligent metasurfaces.",
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2612.40393v1",
+        "published": "2026-12-24T06:03:21Z",
+        "is_arxiv": true
+      },
       {
         "first_author": "Reinier Willem Vos",
         "title": "Spiking neural network initialization for scale-invariant stabilization at any spike rate",
@@ -117298,6 +117325,17 @@
         "is_arxiv": false
       }
     ],
+    "Topic: Bjorken Background": [
+      {
+        "first_author": "M. Haddadi Moghaddam",
+        "title": "Exact resistive electromagnetic fields on a Bjorken background: general solution, late-time attractor, and field-driven longitudinal acceleration in quark-gluon plasma",
+        "abstract": "We present the general exact solution of the resistive Maxwell equations for transverse electromagnetic fields on a fixed Bjorken background, for arbitrary initial rapidity profiles (the fluid response is treated to linear order). Each mode is a combination of Kummer functions of $στ$, with coefficients from a closed-form Wronskian. At late times the solution approaches the attractor $b_y=c_\\infty(η)/τ$, $e_x=-c_\\infty'(η)/(στ^2)$, with $c_\\infty(η)$ given by Gamma-function ratios of the initial data, reached only for $τ\\gg1/σ\\approx43$ fm, beyond the plasma lifetime. The solution extends and generalizes the separable accelerating-expansion solution of arXiv:2002.09752, whose Maxwell part has the same leading-term form as this attractor at late times, with the rapidity profile fixed by the initial conditions, and the integer-mode solutions of arXiv:1911.05455; it also extends to $σ\\proptoτ^{-a}$ ($a<1$). Coupling the exact fields to the linearized fluid, we isolate the field-driven longitudinal acceleration. For realistic initial fields at RHIC and LHC we find $|Y-η|\\le2.3\\times10^{-5}$ and $λ-1=(3.8$-$5.3)\\times10^{-6}$ at $τ=1$ fm, $η=1$; a nonlinear Cauchy evolution shows that, in this setup, the large rapidity deviation $Y-η$ of the separable solution comes mainly from the initial fluid state. At RHIC freeze-out the midrapidity $\\barΛ$-$Λ$ polarization splitting is 0.01-0.03% for $τ_{fo}=5$-10 fm, compatible with STAR, and 0.12% at 2.5 fm, 1.6-2.5$σ$ above the STAR value. The charge-odd directed-flow slope has the sign observed by STAR in peripheral collisions. For $τ_{fo}=5$-10 fm the splitting grows by a factor of 3-5 between $y=0$ and 3, whereas the separable profile gives a nearly flat splitting: a testable signature.",
+        "venue": "arXiv",
+        "link": "https://doi.org/10.48550/arxiv.2612.28546",
+        "published": "2026-12-17",
+        "is_arxiv": true
+      }
+    ],
     "Topic: Cell Shoot Atlas": [
       {
         "first_author": "Anita Giabardo",
@@ -117382,6 +117420,17 @@
         "abstract": "We present measurements of cumulants of the event-by-event net-proton distribution at mid-rapidity, and their ratios, up to the sixth order as a function of charged-particle multiplicity in 40 96 Zr+ 40 96 Zr and 44 96 Ru+ 44 96 Ru (isobar) collisions at a nucleon–nucleon center-of-mass energy ( s NN ) of 200 GeV. The data were collected by the STAR experiment, with a total of two billion events recorded for each collision system. The measurements are compared with those obtained from p + p and Au+Au collisions at the same center-of-mass energy. The higher-order cumulant ratios C 4 / C 2 and C 6 / C 2 show a decreasing trend with increasing charged-particle multiplicity in each of the collision systems, while C 5 / C 1 shows only a weak multiplicity dependence within uncertainties. The isobar results follow the dependence observed in the Au+Au data. The overall trend of the higher-order cumulant ratios is a progressive approach with increasing multiplicity, within uncertainties, toward predictions by Lattice Gauge Theory for thermalized QCD matter undergoing a crossover transition.",
         "venue": "Physics Letters B",
         "link": "https://doi.org/10.1016/j.physletb.2026.141175",
+        "published": "2026-12-14",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Designable Brain Organoid": [
+      {
+        "first_author": "Tomoya Duenki",
+        "title": "Nonlinear Scaling of Functional Properties in Designable Brain Organoid Networks",
+        "abstract": "The brain’s remarkable functional complexity arises from recurring neural circuit elements that are organized and interconnected across multiple scales. Understanding how these recurring elements collectively give rise to sophisticated network behavior requires experimental systems in which network architecture can be precisely controlled. Here, we develop a microfluidic high-density microelectrode array (HD-MEA) platform that enables the construction of designable brain organoid networks with defined connectivity and programmable topology. Using guided axonal connections, we generated networks of up to 18 interconnected organoids and systematically varied network scale and architecture. Increasing network size expanded the repertoire of coordinated activity approximately exponentially, while preserving reproducible local and network-wide organization. Network topology further shaped synchronization and activity propagation, with nodes exhibiting distinct functional roles according to their position and connectivity. Moreover, modular connectivity enabled consistent and spatially distinct responses to stimulation, enhancing the separability of stimulation-site representations across network modules. Simultaneous stimulation at multiple sites revealed nonlinear integration of convergent inputs, and a small subpopulation of superadditive units contributed substantially to the discrimination of input combinations. Thus, engineering inter-organoid connectivity could pave the way toward programmable neural dynamics in human neural systems in vitro.",
+        "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "link": "https://doi.org/10.64898/2026.12.11.773230",
         "published": "2026-12-14",
         "is_arxiv": false
       }
@@ -117883,6 +117932,26 @@
         "link": "https://doi.org/10.1103/q4lg-1jnj",
         "published": "2026-12-01",
         "is_arxiv": false
+      }
+    ],
+    "Topic: Beyond Linear Cubic": [
+      {
+        "first_author": "Andreas Kirchner",
+        "title": "Fluctuations of v2 versus fluctuations of e2: Beyond linear and cubic response",
+        "abstract": "Elliptic flow ($v_2$) is the most prominent signature of collective flow in heavy-ion collisions. Its event-by-event fluctuations are accurately measured in Pb+Pb collisions at the LHC. They originate from the early stages of the collision, and are usually understood in terms of linear response to the initial anisotropy $\\varepsilon_2$, with a small cubic correction. We reveal deviations from this scenario on the basis of extensive event-by-event hydrodynamic simulations. We analyze the hydrodynamic response order by order in the cumulant expansion of $\\varepsilon_2$ and $v_2$ fluctuations. We carry out this expansion in the \"intrinsic frame\" where the magnitude and direction of the impact parameter are fixed. We find that the asymmetry of $v_2$ fluctuations is opposite to that of $\\varepsilon_2$ fluctuations. We also find that the response to $\\varepsilon_2$ fluctuations is larger by $\\approx 10-20\\%$ than the response to the average geometry. This effect, which is not explained by the cubic response, increases the splitting between $v_2\\{2\\}$ and $v_2\\{4\\}$.",
+        "venue": "Physics Letters B",
+        "link": "https://doi.org/10.1016/j.physletb.2026.141290",
+        "published": "2026-12-01",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Andreas Kirchner",
+        "title": "Fluctuations of $v_2$ versus fluctuations of $\\varepsilon_2$: Beyond linear and cubic response",
+        "abstract": "Elliptic flow ($v_2$) is the most prominent signature of collective flow in heavy-ion collisions. Its event-by-event fluctuations are accurately measured in Pb+Pb collisions at the LHC. They originate from the early stages of the collision, and are usually understood in terms of linear response to the initial anisotropy $\\varepsilon_2$, with a small cubic correction. We reveal deviations from this scenario on the basis of extensive event-by-event hydrodynamic simulations. We analyze the hydrodynamic response order by order in the cumulant expansion of $\\varepsilon_2$ and $v_2$ fluctuations. We carry out this expansion in the \"intrinsic frame\" where the magnitude and direction of the impact parameter are fixed. We find that the asymmetry of $v_2$ fluctuations is opposite to that of $\\varepsilon_2$ fluctuations. We also find that the response to $\\varepsilon_2$ fluctuations is larger by $\\approx 10-20\\%$ than the response to the average geometry. This effect, which is not explained by the cubic response, increases the splitting between $v_2\\{2\\}$ and $v_2\\{4\\}$.",
+        "venue": "arXiv (Cornell University)",
+        "link": "https://doi.org/10.48550/arxiv.2610.26621",
+        "published": "2026-10-19",
+        "is_arxiv": true
       }
     ],
     "Topic: Triple Star": [
@@ -118954,75 +119023,6 @@
         "is_arxiv": false
       }
     ],
-    "Topic: Biology Quantum": [
-      {
-        "first_author": "Lea Gassab",
-        "title": "Quantum in biology, quantum for biology, and biology for quantum: mapping the evidence and the road ahead",
-        "abstract": "Quantum science and biology now intersect in three complementary directions: quantum in biology, quantum for biology, and biology for quantum. This review provides a structured narrative evidence map of that interface rather than an exhaustive catalogue or formal systematic review. For each topic, we ask what the mechanistic or technological claim is, which quantum resource is invoked, what the strongest experiments and models establish, which classical alternatives or engineering confounds remain competitive, and which tests or benchmarks would most strongly change confidence. A compact mathematical framework relates Hamiltonian couplings, environmental decoherence, barrier penetration, spin-dependent reaction yields, and matched perturbations to biological observables. The most mature quantum-in-biology cases remain mechanistically constrained tunneling in some enzymatic hydrogen-transfer reactions and radical-pair spin chemistry as a viable framework for magnetoreception, whereas several higher-visibility topics remain suggestive but unresolved under physiological conditions. In quantum for biology, the central issue is whether quantum-enabled tools improve biological inference relative to strong classical baselines under realistic calibration, dose, throughput, and uncertainty constraints. In biology for quantum, the strongest claims arise when biomolecular structure or self-assembly measurably improves fabrication, integration, or robustness in quantum devices. Summary tables in the Appendix provide a compact cross-map view of the current evidence, major confounds, and the experiments or benchmarks most likely to discriminate between competing explanations.",
-        "venue": "Advances in Physics: X",
-        "link": "https://doi.org/10.1080/23746149.2026.2753868",
-        "published": "2026-11-25",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Neutron Skin": [
-      {
-        "first_author": "Hui Zhang",
-        "title": "Probing the neutron skin with extreme collision geometries in heavy-ion collisions",
-        "abstract": "Understanding how protons and neutrons are located differently in an atomic nucleus can provide fundamental information on nuclear structure and have far-reaching implications for astrophysics. A precise determination of this important difference, often quantified by the so-called neutron skin thickness, is challenging both theoretically and experimentally. Here we show a category of observables in heavy-ion collisions could directly access the neutron skin by leveraging extreme collision geometries. In super-central collisions, the neutrons in the skin have an appreciable probability of missing the bulk collisions and flying down the collision beam pipeline, thus becoming countable by dedicated detectors there. In peripheral collisions, the nucleons in the overlapping collision zone are dominantly from the neutron skin and induce a measurable isospin asymmetry. These observables are demonstrated by quantitative simulations to have robust sensitivity for constraining the thickness of both 208 Pb and 48 Ca nuclei. The asymmetric collision between 48 Ca and 40 Ca nuclei is found to be a unique and powerful way for probing the neutron skin.",
-        "venue": "Physical Review Letters",
-        "link": "https://doi.org/10.1103/6sjz-g7hs",
-        "published": "2026-11-25",
-        "is_arxiv": false
-      },
-      {
-        "first_author": "Mengqi Ding",
-        "title": "Neutron skin and its effects in heavy-ion collisions",
-        "abstract": "Neutron skin is an exotic phenomena in unstable nuclei. The various effects in nuclear reactions caused by the neutron skin and also its relation with the properties of nuclear structure are reviewed in this article. Based on numerous studies with theoretical models, strong correlations have been found between the neutron skin thickness and neutron removal cross section, neutron/proton yield ratio, t/\\ch{^3He} yield ratio, neutron-proton momentum difference, isoscaling parameter, photon production, reaction cross sections for neutron induced reactions, charge-changing cross sections difference of mirror nuclei, astrophysical $S$-factor, and other quantities in nuclear reactions induced by neutron-rich nuclei. Moreover, the relationships between neutron skin thickness and some properties of nuclear structure, such as $α$-cluster formation, $α$ decay, nuclear surface, nuclear temperature, and proton radii difference of mirror nuclei, have also been investigated. It also has been shown that the neutron skin plays a crucial role in relativistic heavy-ion collisions. Experimentally, an unstable nucleus with neutron skin can be generated by radioactive nuclear beam facilities, and the thickness of neutron skin could be extracted by measuring the sensitive probes, which further helps giving stringent constraints on the equation of state of asymmetric nuclear matter and properties of neutron stars.",
-        "venue": "arXiv (Cornell University)",
-        "link": "https://doi.org/10.48550/arxiv.2409.07059",
-        "published": "2024-09-11",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "Wilke van der Schee",
-        "title": "Hard probes in isobar collisions as a probe of the neutron skin",
-        "abstract": "We present an estimate of the yield of hard probes expected for collisions of the isobars $^{96}_{44}$Ru and $^{96}_{40}$Zr at collision energies reachable at RHIC and the LHC\\@. These yields are proportional to the number of binary nucleon-nucleon interactions, which is characteristically different due to the presence of the large neutron skin in $^{96}_{40}$Zr. This provides an independent opportunity to measure the difference between the neutron skin of $^{96}_{44}$Ru and $^{96}_{40}$Zr, which can provide an important constraint on the Equation of State of cold neutron-rich matter.",
-        "venue": "arXiv (Cornell University)",
-        "link": "https://doi.org/10.48550/arxiv.2307.11836",
-        "published": "2023-07-21",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "Giuliano Giacalone",
-        "title": "Determination of the neutron skin of $^{208}$Pb from ultrarelativistic nuclear collisions",
-        "abstract": "Emergent bulk properties of matter governed by the strong nuclear force give rise to physical phenomena across vastly different scales, ranging from the shape of atomic nuclei to the masses and radii of neutron stars. They can be accessed on Earth by measuring the spatial extent of the outer skin made of neutrons that characterises the surface of heavy nuclei. The isotope $^{208}$Pb, owing to its simple structure and neutron excess, has been in this context the target of many dedicated efforts. Here, we determine the neutron skin from measurements of particle distributions and their collective flow in $^{208}$Pb+$^{208}$Pb collisions at ultrarelativistic energy performed at the Large Hadron Collider, which are sensitive to the overall size of the colliding $^{208}$Pb ions. By means of state-of-the-art global analysis tools within the hydrodynamic model of heavy-ion collisions, we infer a neutron skin $Δr_{np}=0.217\\pm0.058$ fm, consistent with nuclear theory predictions, and competitive in accuracy with a recent determination from parity-violating asymmetries in polarised electron scattering. We establish thus a new experimental method to systematically measure neutron distributions in the ground state of atomic nuclei.",
-        "venue": "arXiv (Cornell University)",
-        "link": "https://doi.org/10.48550/arxiv.2305.00015",
-        "published": "2023-04-28",
-        "is_arxiv": true
-      },
-      {
-        "first_author": "H. Xu",
-        "title": "Determine the neutron skin type by relativistic isobaric collisions",
-        "abstract": "The effects of neutron skin on the multiplicity (Nch) and eccentricity (ϵ2) in relativistic 4496Ru+4496Ru and 4096Zr+4096Zr collisions at sNN=200 GeV are investigated with the Trento model. It is found that the Ru+Ru/Zr+Zr ratios of the Nch distributions and ϵ2 in mid-central collisions are exquisitely sensitive to the neutron skin type (skin vs. halo). The state-of-the-art calculations by energy density functional theory (DFT) favor the halo-type neutron skin and can soon be confronted by experimental data. It is demonstrated that the halo-type density can serve as a good surrogate for the DFT density, and thus can be efficiently employed to probe nuclear deformities by using elliptic flow data in central collisions. We provide hereby a proof-of-principle venue to simultaneously determine the neutron skin type, thickness, and nuclear deformity.",
-        "venue": "Physics Letters B",
-        "link": "https://doi.org/10.1016/j.physletb.2021.136453",
-        "published": "2021-06-17",
-        "is_arxiv": false
-      }
-    ],
-    "Topic: Ixpe Extp": [
-      {
-        "first_author": "Fayez Abu-Ajamieh",
-        "title": "Detectability of Magnetar-Induced Vacuum Birefringence with IXPE and eXTP",
-        "abstract": "We analyze finite-field vacuum birefringence from magnetars and its implications for X-ray polarization measurements with IXPE and eXTP. We adopt a realistic spatially-varying magnetic field profile for magnetars and use the one-loop refractive indices, without expanding in B/B c, to calculate the differential time delay and accumulated phase between the two photon polarization eigenmodes. Including the extended magnetosphere enhances the time delay by a factor of 1.2–1.7 relative to a constant-field estimate and can yield delays approaching the microsecond scale for the strongest catalogued magnetar fields. We also study the evolution of the polarization state in a varying projected magnetic field using the Stokes-vector precession equation, derive the corresponding adiabaticity condition and polarization-limiting radius, and recover the fixed-eigenaxis expressions used in our catalog analysis as a controlled limit. We calculate the Stokes parameters for catalogued magnetar fields and investigate the effects of instrumental response and energy averaging. The fixed-eigenaxis phase oscillations average away over realistic X-ray energy bands, so the resulting polarization-measurement sensitivity does not by itself establish the detectability of vacuum birefringence. A quantitative prediction for an individual magnetar, however, additionally requires a source-specific treatment of the emission mechanism, viewing geometry, plasma environment, and magnetospheric scattering, which we do not tackle in this study.",
-        "venue": "International Journal of Modern Physics A",
-        "link": "https://doi.org/10.1142/s0217751x27500114",
-        "published": "2026-11-25",
-        "is_arxiv": false
-      }
-    ],
     "Topic: Elliptic Problems": [
       {
         "first_author": "Zhaodong Xu",
@@ -119098,6 +119098,75 @@
         "link": "https://arxiv.org/abs/2611.37384v1",
         "published": "2026-11-27T12:50:51Z",
         "is_arxiv": true
+      }
+    ],
+    "Topic: Biology Quantum": [
+      {
+        "first_author": "Lea Gassab",
+        "title": "Quantum in biology, quantum for biology, and biology for quantum: mapping the evidence and the road ahead",
+        "abstract": "Quantum science and biology now intersect in three complementary directions: quantum in biology, quantum for biology, and biology for quantum. This review provides a structured narrative evidence map of that interface rather than an exhaustive catalogue or formal systematic review. For each topic, we ask what the mechanistic or technological claim is, which quantum resource is invoked, what the strongest experiments and models establish, which classical alternatives or engineering confounds remain competitive, and which tests or benchmarks would most strongly change confidence. A compact mathematical framework relates Hamiltonian couplings, environmental decoherence, barrier penetration, spin-dependent reaction yields, and matched perturbations to biological observables. The most mature quantum-in-biology cases remain mechanistically constrained tunneling in some enzymatic hydrogen-transfer reactions and radical-pair spin chemistry as a viable framework for magnetoreception, whereas several higher-visibility topics remain suggestive but unresolved under physiological conditions. In quantum for biology, the central issue is whether quantum-enabled tools improve biological inference relative to strong classical baselines under realistic calibration, dose, throughput, and uncertainty constraints. In biology for quantum, the strongest claims arise when biomolecular structure or self-assembly measurably improves fabrication, integration, or robustness in quantum devices. Summary tables in the Appendix provide a compact cross-map view of the current evidence, major confounds, and the experiments or benchmarks most likely to discriminate between competing explanations.",
+        "venue": "Advances in Physics: X",
+        "link": "https://doi.org/10.1080/23746149.2026.2753868",
+        "published": "2026-11-25",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Neutron Skin": [
+      {
+        "first_author": "Hui Zhang",
+        "title": "Probing the neutron skin with extreme collision geometries in heavy-ion collisions",
+        "abstract": "Understanding how protons and neutrons are located differently in an atomic nucleus can provide fundamental information on nuclear structure and have far-reaching implications for astrophysics. A precise determination of this important difference, often quantified by the so-called neutron skin thickness, is challenging both theoretically and experimentally. Here we show a category of observables in heavy-ion collisions could directly access the neutron skin by leveraging extreme collision geometries. In super-central collisions, the neutrons in the skin have an appreciable probability of missing the bulk collisions and flying down the collision beam pipeline, thus becoming countable by dedicated detectors there. In peripheral collisions, the nucleons in the overlapping collision zone are dominantly from the neutron skin and induce a measurable isospin asymmetry. These observables are demonstrated by quantitative simulations to have robust sensitivity for constraining the thickness of both 208 Pb and 48 Ca nuclei. The asymmetric collision between 48 Ca and 40 Ca nuclei is found to be a unique and powerful way for probing the neutron skin.",
+        "venue": "Physical Review Letters",
+        "link": "https://doi.org/10.1103/6sjz-g7hs",
+        "published": "2026-11-25",
+        "is_arxiv": false
+      },
+      {
+        "first_author": "Mengqi Ding",
+        "title": "Neutron skin and its effects in heavy-ion collisions",
+        "abstract": "Neutron skin is an exotic phenomena in unstable nuclei. The various effects in nuclear reactions caused by the neutron skin and also its relation with the properties of nuclear structure are reviewed in this article. Based on numerous studies with theoretical models, strong correlations have been found between the neutron skin thickness and neutron removal cross section, neutron/proton yield ratio, t/\\ch{^3He} yield ratio, neutron-proton momentum difference, isoscaling parameter, photon production, reaction cross sections for neutron induced reactions, charge-changing cross sections difference of mirror nuclei, astrophysical $S$-factor, and other quantities in nuclear reactions induced by neutron-rich nuclei. Moreover, the relationships between neutron skin thickness and some properties of nuclear structure, such as $α$-cluster formation, $α$ decay, nuclear surface, nuclear temperature, and proton radii difference of mirror nuclei, have also been investigated. It also has been shown that the neutron skin plays a crucial role in relativistic heavy-ion collisions. Experimentally, an unstable nucleus with neutron skin can be generated by radioactive nuclear beam facilities, and the thickness of neutron skin could be extracted by measuring the sensitive probes, which further helps giving stringent constraints on the equation of state of asymmetric nuclear matter and properties of neutron stars.",
+        "venue": "arXiv (Cornell University)",
+        "link": "https://doi.org/10.48550/arxiv.2409.07059",
+        "published": "2024-09-11",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Wilke van der Schee",
+        "title": "Hard probes in isobar collisions as a probe of the neutron skin",
+        "abstract": "We present an estimate of the yield of hard probes expected for collisions of the isobars $^{96}_{44}$Ru and $^{96}_{40}$Zr at collision energies reachable at RHIC and the LHC\\@. These yields are proportional to the number of binary nucleon-nucleon interactions, which is characteristically different due to the presence of the large neutron skin in $^{96}_{40}$Zr. This provides an independent opportunity to measure the difference between the neutron skin of $^{96}_{44}$Ru and $^{96}_{40}$Zr, which can provide an important constraint on the Equation of State of cold neutron-rich matter.",
+        "venue": "arXiv (Cornell University)",
+        "link": "https://doi.org/10.48550/arxiv.2307.11836",
+        "published": "2023-07-21",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "Giuliano Giacalone",
+        "title": "Determination of the neutron skin of $^{208}$Pb from ultrarelativistic nuclear collisions",
+        "abstract": "Emergent bulk properties of matter governed by the strong nuclear force give rise to physical phenomena across vastly different scales, ranging from the shape of atomic nuclei to the masses and radii of neutron stars. They can be accessed on Earth by measuring the spatial extent of the outer skin made of neutrons that characterises the surface of heavy nuclei. The isotope $^{208}$Pb, owing to its simple structure and neutron excess, has been in this context the target of many dedicated efforts. Here, we determine the neutron skin from measurements of particle distributions and their collective flow in $^{208}$Pb+$^{208}$Pb collisions at ultrarelativistic energy performed at the Large Hadron Collider, which are sensitive to the overall size of the colliding $^{208}$Pb ions. By means of state-of-the-art global analysis tools within the hydrodynamic model of heavy-ion collisions, we infer a neutron skin $Δr_{np}=0.217\\pm0.058$ fm, consistent with nuclear theory predictions, and competitive in accuracy with a recent determination from parity-violating asymmetries in polarised electron scattering. We establish thus a new experimental method to systematically measure neutron distributions in the ground state of atomic nuclei.",
+        "venue": "arXiv (Cornell University)",
+        "link": "https://doi.org/10.48550/arxiv.2305.00015",
+        "published": "2023-04-28",
+        "is_arxiv": true
+      },
+      {
+        "first_author": "H. Xu",
+        "title": "Determine the neutron skin type by relativistic isobaric collisions",
+        "abstract": "The effects of neutron skin on the multiplicity (Nch) and eccentricity (ϵ2) in relativistic 4496Ru+4496Ru and 4096Zr+4096Zr collisions at sNN=200 GeV are investigated with the Trento model. It is found that the Ru+Ru/Zr+Zr ratios of the Nch distributions and ϵ2 in mid-central collisions are exquisitely sensitive to the neutron skin type (skin vs. halo). The state-of-the-art calculations by energy density functional theory (DFT) favor the halo-type neutron skin and can soon be confronted by experimental data. It is demonstrated that the halo-type density can serve as a good surrogate for the DFT density, and thus can be efficiently employed to probe nuclear deformities by using elliptic flow data in central collisions. We provide hereby a proof-of-principle venue to simultaneously determine the neutron skin type, thickness, and nuclear deformity.",
+        "venue": "Physics Letters B",
+        "link": "https://doi.org/10.1016/j.physletb.2021.136453",
+        "published": "2021-06-17",
+        "is_arxiv": false
+      }
+    ],
+    "Topic: Ixpe Extp": [
+      {
+        "first_author": "Fayez Abu-Ajamieh",
+        "title": "Detectability of Magnetar-Induced Vacuum Birefringence with IXPE and eXTP",
+        "abstract": "We analyze finite-field vacuum birefringence from magnetars and its implications for X-ray polarization measurements with IXPE and eXTP. We adopt a realistic spatially-varying magnetic field profile for magnetars and use the one-loop refractive indices, without expanding in B/B c, to calculate the differential time delay and accumulated phase between the two photon polarization eigenmodes. Including the extended magnetosphere enhances the time delay by a factor of 1.2–1.7 relative to a constant-field estimate and can yield delays approaching the microsecond scale for the strongest catalogued magnetar fields. We also study the evolution of the polarization state in a varying projected magnetic field using the Stokes-vector precession equation, derive the corresponding adiabaticity condition and polarization-limiting radius, and recover the fixed-eigenaxis expressions used in our catalog analysis as a controlled limit. We calculate the Stokes parameters for catalogued magnetar fields and investigate the effects of instrumental response and energy averaging. The fixed-eigenaxis phase oscillations average away over realistic X-ray energy bands, so the resulting polarization-measurement sensitivity does not by itself establish the detectability of vacuum birefringence. A quantitative prediction for an individual magnetar, however, additionally requires a source-specific treatment of the emission mechanism, viewing geometry, plasma environment, and magnetospheric scattering, which we do not tackle in this study.",
+        "venue": "International Journal of Modern Physics A",
+        "link": "https://doi.org/10.1142/s0217751x27500114",
+        "published": "2026-11-25",
+        "is_arxiv": false
       }
     ],
     "Recurrent Networks": [
@@ -126271,17 +126340,6 @@
         "abstract": "The field of Deep Inelastic Scattering is introduced with particular reference to the High Energy Ring Accelerator HERA. The formalism of the Quark Parton Model and its extension in perturbative Quantum Chromodynamics is outlined, defining the concept of a Parton Distribution Function. The HERA data on inclusive and semi-inclusive processes are reviewed with particular emphasis on results at low x and low Q 2 . Their theoretical imterpretation in terms of conventional QCD DGLAP evolution and its extension to BFKL evolution in the low-x regime is explored together with the possibility of the onset of a new non-linear regime which may lead to gluon saturation. The focus then moves to diffractive processes both quasi-elastic and diffractive dissociation, where more detailed hints of saturation are found.",
         "venue": "arXiv (Cornell University)",
         "link": "https://doi.org/10.48550/arxiv.2610.26393",
-        "published": "2026-10-19",
-        "is_arxiv": true
-      }
-    ],
-    "Topic: Beyond Linear Cubic": [
-      {
-        "first_author": "Andreas Kirchner",
-        "title": "Fluctuations of $v_2$ versus fluctuations of $\\varepsilon_2$: Beyond linear and cubic response",
-        "abstract": "Elliptic flow ($v_2$) is the most prominent signature of collective flow in heavy-ion collisions. Its event-by-event fluctuations are accurately measured in Pb+Pb collisions at the LHC. They originate from the early stages of the collision, and are usually understood in terms of linear response to the initial anisotropy $\\varepsilon_2$, with a small cubic correction. We reveal deviations from this scenario on the basis of extensive event-by-event hydrodynamic simulations. We analyze the hydrodynamic response order by order in the cumulant expansion of $\\varepsilon_2$ and $v_2$ fluctuations. We carry out this expansion in the \"intrinsic frame\" where the magnitude and direction of the impact parameter are fixed. We find that the asymmetry of $v_2$ fluctuations is opposite to that of $\\varepsilon_2$ fluctuations. We also find that the response to $\\varepsilon_2$ fluctuations is larger by $\\approx 10-20\\%$ than the response to the average geometry. This effect, which is not explained by the cubic response, increases the splitting between $v_2\\{2\\}$ and $v_2\\{4\\}$.",
-        "venue": "arXiv (Cornell University)",
-        "link": "https://doi.org/10.48550/arxiv.2610.26621",
         "published": "2026-10-19",
         "is_arxiv": true
       }
